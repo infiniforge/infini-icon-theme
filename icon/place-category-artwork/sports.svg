@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+<title>Sports — eight-panel basketball</title>
+<desc>Hand-drawn vector study of the basketball photographed by Reisio, Wikimedia Commons File:Basketball.png (public domain).</desc>
+<defs>
+ <radialGradient id="leather" cx="31%" cy="25%" r="80%"><stop stop-color="#efa564"/><stop offset=".4" stop-color="#da7a36"/><stop offset=".78" stop-color="#b95122"/><stop offset="1" stop-color="#87391c"/></radialGradient>
+ <pattern id="pebble" width="8" height="7" patternUnits="userSpaceOnUse"><path d="M2 1.2a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2m4 3.5a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2" fill="#5b2d19" opacity=".16"/><path d="M1.3 1.1h1.2M5.3 4.6h1.2" stroke="#ffd7a3" stroke-width=".7" opacity=".28"/></pattern>
+ <clipPath id="ball"><circle cx="160" cy="160" r="150"/></clipPath>
+</defs>
+<circle cx="160" cy="160" r="150" fill="url(#leather)"/>
+<circle cx="160" cy="160" r="150" fill="url(#pebble)"/>
+<g clip-path="url(#ball)" fill="none" stroke-linecap="round">
+ <!-- Four great-circle seams projected onto the photographed sphere. -->
+ <g stroke="#f6b574" stroke-width="9" opacity=".48" transform="translate(1 2)">
+  <path d="M158 9C91 17 48 93 56 190S95 291 112 303M12 177C76 205 243 202 309 163M27 91C12 168 72 174 139 128S233 50 266 56M27 240C81 203 132 250 179 273S251 294 273 260"/>
+ </g>
+ <g stroke="#231c18" stroke-width="6">
+  <path d="M158 9C91 17 48 93 56 190S95 291 112 303"/>
+  <path d="M12 177C76 205 243 202 309 163"/>
+  <path d="M27 91C12 168 72 174 139 128S233 50 266 56"/>
+  <path d="M27 240C81 203 132 250 179 273S251 294 273 260"/>
+ </g>
+</g>
+<circle cx="160" cy="160" r="150" fill="none" stroke="#080808" stroke-width="5"/>
+</svg>

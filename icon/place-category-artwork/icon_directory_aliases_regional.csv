@@ -1,0 +1,226 @@
+filename,description,canonical,aliases
+health.svg,Final artwork: Health: simplified anatomical human heart.,health,healthandfitness,fitness,exercise,wellness,healthfitness
+medical.svg,Final artwork: Medical: binaural stethoscope.,medical,medicine,healthcare
+photography.svg,Final artwork: Photography: DSLR camera and zoom lens.,photography,photos,photographs,camera
+purchase.svg,Final artwork: Shopping: folded paper carrier bag with flat handles.,purchase,store,buy,shopping,shops
+music.svg,Final artwork: Music: padded over-ear headphones.,music,audio,songs,tunes,albums,musicandaudio,musicgames
+art.svg,Final artwork: Art: wooden painting palette.,art,design,artwork,artanddesign
+automotive.svg,Final artwork: Automotive: compact hatchback in side profile.,automotive,auto,cars,vehicles,autoandvehicles
+books.svg,Final artwork: Books: open volume viewed obliquely from above.,books,reference,ebooks,reading,booksandreference
+business.svg,Final artwork: Business: leather briefcase with document and pen.,business,enterprise
+comics.svg,Final artwork: Comics: BANG inside a halftone impact burst.,comics,manga,graphicnovels
+education.svg,Final artwork: Education: academic mortarboard and tassel.,education,learning,study
+events.svg,Final artwork: Events: detachable ticket with perforated stub.,events,tickets
+finance.svg,"Final artwork: Finance: loose overlapping dollar, euro and yen banknotes with a dense coin scatter.",finance,financial,banking,investing,money
+sports.svg,Final artwork: Sports: eight-panel basketball.,sports,athletics,sportsgames
+tools.svg,Final artwork: Tools: open-end steel wrench.,tools,utilities,utility
+weather.svg,Final artwork: Weather: sun behind a cumulus cloud.,weather,forecast,meteorology
+ai.svg,Final artwork: AI: layered artificial neural network.,ai,artificialintelligence,ml,machinelearning,deeplearning,llm,llms,neuralnetworks,generativeai,aiagents
+nintendo.svg,Final artwork: official Nintendo logo in corporate; simplified solid red pill in corporate alternates.,nintendo
+sega.svg,Final artwork: official Sega logo in corporate; simplified representation in corporate alternates.,sega
+sony.svg,Final artwork: official Sony logo in corporate; simplified orange diamond in corporate alternates.,sony
+microsoft.svg,Final artwork: official Microsoft logo in corporate; simplified representation in corporate alternates.,microsoft
+atari.svg,Final artwork: official Atari logo in corporate; simplified representation in corporate alternates.,atari
+commodore.svg,Final artwork: official Commodore logo in corporate; simplified representation in corporate alternates.,commodore,cbm
+nec.svg,Final artwork: official NEC logo in corporate; simplified representation in corporate alternates.,nec
+snk.svg,Final artwork: official SNK logo in corporate; simplified representation in corporate alternates.,snk
+bandai.svg,Final artwork: official Bandai logo in corporate; simplified representation in corporate alternates.,bandai
+panasonic.svg,Final artwork: official Panasonic logo in corporate; simplified representation in corporate alternates.,panasonic
+philips.svg,Final artwork: official Philips logo in corporate; simplified representation in corporate alternates.,philips
+magnavox.svg,Final artwork: simplified wordless gold M emblem for Magnavox in corporate alternates.,magnavox
+coleco.svg,Final artwork: official Coleco logo in corporate; simplified representation in corporate alternates.,coleco
+mattel.svg,Final artwork: simplified wordless red starburst for Mattel in corporate alternates.,mattel
+fairchild.svg,Final artwork: simplified nested-diamond emblem for Fairchild in corporate alternates.,fairchild
+amstrad.svg,Final artwork: official Amstrad logo in corporate; simplified representation in corporate alternates.,amstrad
+sinclair.svg,Final artwork: official Sinclair logo in corporate; simplified representation in corporate alternates.,sinclair
+acorn.svg,Final artwork: simplified wordless acorn emblem for Acorn in corporate alternates.,acorn
+sharp.svg,Final artwork: official Sharp logo in corporate; simplified representation in corporate alternates.,sharp
+tandy.svg,Final artwork: official Tandy logo in corporate; simplified representation in corporate alternates.,tandy,radioshack
+apple.svg,Final artwork: official Apple logo in corporate; simplified representation in corporate alternates.,apple
+ibm.svg,Final artwork: official IBM logo in corporate; simplified representation in corporate alternates.,ibm
+capcom.svg,Final artwork: official Capcom logo in corporate; simplified representation in corporate alternates.,capcom
+konami.svg,Final artwork: official Konami logo in corporate; simplified representation in corporate alternates.,konami
+namco.svg,Final artwork: official Namco logo in corporate; simplified representation in corporate alternates.,namco
+taito.svg,Final artwork: official Taito logo in corporate; simplified representation in corporate alternates.,taito
+sammy.svg,Final artwork: simplified wordless three-circle emblem for Sammy in corporate alternates.,sammy
+vtech.svg,Final artwork: simplified violet V emblem with orange dot for VTech in corporate alternates.,vtech
+epoch.svg,Final artwork: simplified wordless circular compass-star emblem for Epoch in corporate alternates.,epoch
+nokia.svg,Final artwork: official Nokia logo in corporate; simplified representation in corporate alternates.,nokia
+casio.svg,Final artwork: official Casio logo in corporate; simplified representation in corporate alternates.,casio
+intellivisionentertainment.svg,Final artwork: simplified three-button panel emblem for Intellivision Entertainment in corporate alternates.,intellivisionentertainment
+valve.svg,Final artwork: official Valve logo in corporate; simplified representation in corporate alternates.,valve
+nes.svg,Final artwork: Nintendo Entertainment System: original controller.,nes,famicom,fc,nintendoentertainmentsystem,familycomputer,familycomputersystem,nintendofamilycomputer,nintendofamicom,nintendones
+snes.svg,Final artwork: Super Nintendo: original PAL controller.,snes,sfc,supernintendo,superfamicom,supernes,supernintendoentertainmentsystem,nintendosuperfamicom,nintendosupernes,superfamilycomputer,nintendosnes
+n64.svg,Final artwork: Nintendo 64: original grey controller.,n64,nintendo64,nintendon64,ultra64
+gamecube.svg,"Final artwork: Nintendo GameCube: original indigo controller, frontal view.",gamecube,gc,ngc,nintendogamecube,nintendogc,nintendongc,panasonicq
+wii.svg,Final artwork: Nintendo Wii: original Wii Remote and Nunchuk.,wii,nintendowii
+wiiu.svg,"Final artwork: Nintendo Wii U: original black Premium GamePad, complete frontal view.",wiiu,nintendowiiu
+switch.svg,Final artwork: Nintendo Switch: original neon Joy-Con pair in standard grip.,switch,nsw,nintendoswitch
+gameboy.svg,Final artwork: Game Boy: original DMG-01.,gameboy,gb,nintendogameboy,nintendogb,gameboypocket,gameboylight
+gbc.svg,Final artwork: Game Boy Color: Atomic Purple.,gbc,gameboycolor,nintendogameboycolor,nintendogbc,gameboycolour
+gba.svg,Final artwork: Game Boy Advance handheld laid flat in a complete front-facing view.,gba,gameboyadvance,nintendogameboyadvance,nintendogba,gameboyadvancesp,gameboymicro
+virtualboy.svg,Final artwork: Nintendo Virtual Boy: original twin D-pad controller with battery pack.,virtualboy,vb,nintendovirtualboy
+nds.svg,Final artwork: Nintendo DS Lite: measured photographic view.,nds,ds,nintendods,nintendodslite,dslite,nintendonds
+dsi.svg,Final artwork: Nintendo DSi XL: measured photographic view.,dsi,nintendodsi,dsixl,dsill,nintendodsixl,nintendodsill
+3ds.svg,"Final artwork: Nintendo 3DS: original aqua blue, open.",3ds,n3ds,nintendo3ds,2ds,nintendo2ds,newnintendo3ds,new3ds,3dsxl,3dsll,nintendo3dsxl,nintendo3dsll,newnintendo3dsxl,newnintendo3dsll,newnintendo2dsxl,newnintendo2dsll,2dsxl,2dsll
+gameandwatch.svg,"Final artwork: Nintendo Game & Watch: intact original Ball AC-01, full frontal view.",gameandwatch,gamewatch,nintendogameandwatch,nintendogamewatch
+pokemonmini.svg,Final artwork: Nintendo Pokémon Mini: blue original model with frosted translucent exterior and hidden internals.,pokemonmini,pokemini,nintendopokemonmini
+mastersystem.svg,Final artwork: Sega Master System: original Control Pad without screw-in thumbstick.,mastersystem,sms,markiii,segamastersystem,segamarkiii,segasms,segamastersystemii,mastersystemii,segapowerbase
+genesis.svg,Final artwork: Original six-button Sega Genesis controller in a complete front-facing view.,genesis,megadrive,segagenesis,segamegadrive,md,megadriveii,genesisii,segamegadriveii,segagenesisii,megadrive2,genesis2,segamegadrive2,segagenesis2,megajet,seganomad,genesisnomad
+saturn.svg,Final artwork: Sega Saturn: Japanese Mk II white six-button controller.,saturn,segasaturn,segass
+dreamcast.svg,Final artwork: Sega Dreamcast: original HKT-7700 controller.,dreamcast,dc,segadreamcast
+gamegear.svg,Final artwork: Sega Game Gear handheld laid flat in a complete front-facing view.,gamegear,gg,segagamegear
+ps1.svg,Final artwork: Sony PlayStation: original gray digital controller SCPH-1080.,ps1,psx,playstation,playstation1,sonyplaystation,sonyplaystation1,sonyps1,psone,sonypsone,sonypsx
+ps2.svg,Final artwork: Sony PlayStation 2: black DualShock 2 controller.,ps2,playstation2,sonyplaystation2,sonyps2
+ps3.svg,Final artwork: Sony PlayStation 3: black wireless DualShock 3 controller.,ps3,playstation3,sonyplaystation3,sonyps3
+ps4.svg,Final artwork: Sony PlayStation 4: original black DualShock 4 controller.,ps4,playstation4,sonyplaystation4,sonyps4
+ps5.svg,Final artwork: Sony PlayStation 5: original white and black DualSense controller.,ps5,playstation5,sonyplaystation5,sonyps5
+psp.svg,Final artwork: Original PlayStation Portable handheld laid flat in a complete front-facing view.,psp,playstationportable,sonypsp,sonyplaystationportable,pspgo,pspstreet
+psvita.svg,Final artwork: Original PlayStation Vita handheld in a complete front-facing view.,psvita,vita,playstationvita,sonyplaystationvita,sonypsvita,playstationtv,pstv,psvitatv,playstationvitatv
+pocketstation.svg,"Final artwork: Sony PocketStation: original opaque white memory-card handheld, frontal view.",pocketstation,sonypocketstation
+xbox.svg,"Final artwork: Microsoft Xbox: original Duke controller, complete front elevated view.",xbox,originalxbox,microsoftxbox
+xbox360.svg,Final artwork: Microsoft Xbox 360: original white wireless controller.,xbox360,microsoftxbox360
+xboxone.svg,"Final artwork: Microsoft Xbox One: original 2013 wireless controller, complete diagonal view.",xboxone,microsoftxboxone,xboxones,xboxonex
+xboxseries.svg,"Final artwork: Microsoft Xbox Series X and S: original model 1914 Shock Blue controller, frontal view.",xboxseries,xboxseriesx,xboxseriess,microsoftxboxseries,microsoftxboxseriesx,microsoftxboxseriess
+atari2600.svg,Final artwork: Atari 2600: original CX40 joystick.,atari2600,vcs,atarivcs,atarivideocomputersystem,videocomputersystem,atari2800,searsvideoarcade,searsvideoarcadeii,atari2600jr,2600
+atari5200.svg,Final artwork: Atari 5200: original CX52 joystick and numeric keypad.,atari5200,atari5200supersystem,atarisupersystem,5200
+atari7800.svg,Final artwork: Atari 7800: CX78 European controller.,atari7800,atari7800prosystem,atariprosystem,7800
+atari800.svg,Final artwork: Atari 800XL: cream and dark-brown representative of the Atari 8-bit family.,atari800,atari8bit,atari400,atari600xl,atari800xl,atari1200xl,atari65xe,atari130xe,atarixl,atarixe,atari8bitcomputers
+atarist.svg,Final artwork: Atari 1040ST: full photographed computer with SC1224 monitor and original mouse.,atarist,st,atariste,atarimegast,atarimegaste
+atarifalcon.svg,"Final artwork: Atari Falcon030: original grey chassis and dark German-layout keys, frontal reference.",atarifalcon,atarifalcon030
+atarilynx.svg,Final artwork: Atari Lynx II handheld laid flat in a complete front-facing view.,atarilynx,lynx,lynxii,atarilynxii
+atarijaguar.svg,"Final artwork: Atari Jaguar: original three-button PowerPad, frontal view.",atarijaguar,jaguar
+pcengine.svg,"Final artwork: NEC PC Engine: original white PI-PD001 controller, full front view.",pcengine,pce,turbografx16,tg16,necpcengine,necturbografx16,turbografx,tgx16,pcenginecoregrafx,coregrafx,coregrafxii,pcengineshuttle,pcenginegt,turboexpress,pcenginelt
+neogeocd.svg,Final artwork: SNK Neo Geo CD: original microswitch thumbstick gamepad.,neogeocd,ngcd,snkneogeocd,neogeocdz
+ngp.svg,Final artwork: Neo Geo Pocket: monochrome anthracite.,ngp,neogeopocket,snkneogeopocket
+ngpc.svg,Final artwork: Neo Geo Pocket Color: blue.,ngpc,neogeopocketcolor,snkneogeopocketcolor,neogeopocketcolour
+wonderswan.svg,Final artwork: WonderSwan: original smoke black.,wonderswan,ws,bandaiwonderswan
+wonderswancolor.svg,Final artwork: Bandai SwanCrystal: opaque blue representative of the WonderSwan Color family.,wonderswancolor,wsc,bandaiwonderswancolor,wonderswancolour,swancrystal
+3do.svg,Final artwork: 3DO Interactive Multiplayer: original GoldStar GDO-101M controller.,3do,3dointeractivemultiplayer,panasonic3do,goldstar3do,sanyo3do
+cdi.svg,"Final artwork: Philips CD-i: official three-button gamepad, matte gray variant.",cdi,philipscdi,compactdiscinteractive,philipscompactdiscinteractive
+colecovision.svg,Final artwork: ColecoVision: original controller with short silver-capped joystick and keypad.,colecovision,colecovisionconsole
+intellivision.svg,Final artwork: Mattel Intellivision: original brown controller with metal disc and gold keypad.,intellivision,mattelintellivision,intellivisionii,searssupervideoarcade
+supervision.svg,"Final artwork: Watara Supervision: original hinged-screen handheld, full angled view.",supervision,watarasupervision,quickshotsupervision
+gamate.svg,"Final artwork: Bit Corporation Gamate G1002: complete front view, with independently inspected control details.",gamate,bitcorporationgamate
+gamecom.svg,"Final artwork: Tiger Game.com: original two-tone handheld, grid touchscreen and stored stylus.",gamecom,tigergamecom
+ngage.svg,"Final artwork: Nokia N-Gage: original silver gaming phone, complete front view.",ngage,nokiangage,ngageqd
+gp32.svg,"Final artwork: Game Park GP32: original cream handheld with olive controls, full angled view.",gp32,gameparkgp32
+gp2x.svg,"Final artwork: GamePark Holdings GP2X F100: original black handheld, full angled view.",gp2x,gameparkholdingsgp2x
+playdate.svg,"Final artwork: Panic Playdate: original yellow handheld with extended crank, complete frontal view.",playdate,panicplaydate
+steamdeck.svg,"Final artwork: Valve Steam Deck: original LCD model, complete front view and inactive screen.",steamdeck,valvesteamdeck
+amiga.svg,Final artwork: Amiga: Commodore A500.,amiga,commodoreamiga
+c64.svg,"Final artwork: Commodore 64: original breadbin case, dark keyboard and gray function keys.",c64,commodore64
+c128.svg,Final artwork: Commodore 128: original flat C128 with expanded controls and numeric keypad.,c128,commodore128
+vic20.svg,"Final artwork: Commodore VIC-20: original ivory case with tan function keys, independent reference.",vic20,commodorevic20,vic1001,commodorevic1001,vc20,commodorevc20
+plus4.svg,"Final artwork: Commodore Plus/4: dark compact case, white keyboard and separate cursor arrows.",plus4,c16,commodoreplus4,commodore16,commodorec16,commodore116,c116
+pet.svg,"Final artwork: Commodore PET 2001: integrated CRT and cassette, rebuilt with consistent shared reference planes.",pet,commodorepet,pet2001,commodorepet2001
+zxspectrum.svg,"Final artwork: Sinclair ZX Spectrum: original 48K rubber-key model, full elevated view.",zxspectrum,speccy,sinclairzxspectrum,zxspectrum48k,zxspectrum128k,zxspectrumplus,zxspectrumplus2,zxspectrumplus3
+zx81.svg,Final artwork: Sinclair ZX81: original black membrane-keyboard wedge.,zx81,sinclairzx81,timexsinclair1000,ts1000
+zx80.svg,"Final artwork: Sinclair ZX80: original white case, raised vent housing and blue membrane keyboard.",zx80,sinclairzx80
+amstradcpc.svg,Final artwork: Amstrad CPC 464: integral cassette keyboard and photographed color CRT configuration.,amstradcpc,cpc,schneidercpc,schneideramstradcpc,amstradcpc464,amstradcpc664,amstradcpc6128
+dreamcastvmu.svg,"Final artwork: Sega Dreamcast VMU: original opaque white unit, removable cap off, complete connector visible.",dreamcastvmu,vmu,segavmu,segadreamcastvmu,visualmemoryunit
+emulation.svg,Proposal: A quad flat-pack processor chip with gull-wing leads and a green grid of binary digits.,emulation,emu,emulators
+images.svg,Proposal: Three overlapping photographs with distinct landscape scenes.,images,graphics,pictures,illustrations
+beauty.svg,Proposal: Warm bright red lips paired with an angled lipstick tube.,beauty,makeup,cosmetics
+communication.svg,"Proposal: A residential satellite dish with reflector, feed arm, receiver, mounting bracket, and radio waves.",communication,communications,messaging,chat
+dating.svg,"Proposal: Two curvy, overlapping pink and red love hearts.",dating,relationships,matchmaking
+entertainment.svg,Proposal: Open red theater curtains framing an empty stage under warm spotlights.,entertainment,amusement
+food.svg,"Proposal: A carefully layered hamburger with toasted bun, lettuce, and grilled patty.",food,drink,cooking,recipes,restaurants,foodanddrink
+home.svg,"Proposal: A welcoming white cottage with a pitched tiled roof, framed windows, and front door.",home,house,houseandhome,realestate
+libraries.svg,Proposal: A row of books as if stacked on the Shelf ,libraries,library,demo,demos,librariesanddemo
+lifestyle.svg,Proposal: A comfortable reading chair beside a leafy houseplant and small lamp.,lifestyle,living
+maps.svg,Proposal: A folded road map with a clearly placed red location pin and route line.,maps,navigation,gps,mapsandnavigation
+news.svg,"Proposal: A folded newspaper with headline bars, columns, and a lead photograph panel.",news,magazines,newspapers,newsandmagazines
+parenting.svg,Proposal: Protective adult and child hands arranging bright wooden building blocks.,parenting,childcare
+personalization.svg,Proposal: A paintbrush crossing a fan of color swatches and a small settings control.,personalization,personalisation,customization,themes
+productivity.svg,"Proposal: A checked task sheet with pencil, calendar tab, and neatly organized notes.",productivity,office
+social.svg,Proposal: Three connected profile medallions arranged as a recognizable social network.,social,socialmedia,socialnetworking
+travel.svg,"Proposal: A compact travel suitcase with luggage tag, passport, and small globe.",travel,tourism,local,travelandlocal
+video.svg,Proposal: A striped film clapperboard overlapping a short curling filmstrip.,video,videos,movies,films,videoplayersandeditors
+projects.svg,"Proposal: An open project folder carrying code brackets, a gear, and a drafting ruler.",projects,development,dev,programming,coding,source,src,repositories,repos
+games.svg,"Proposal: A polished modern game controller with directional pad, sticks, and four face buttons.",games,gaming,videogames
+action.svg,Proposal: A dramatic explosion behind a running boot and bold motion streaks.,action,actiongames
+adventure.svg,"Proposal: A weathered treasure map with compass, dotted route, and mountain landmark.",adventure,adventures
+arcade.svg,"Proposal: An upright arcade cabinet with illuminated marquee, screen, joystick, and buttons.",arcade,coinop
+board.svg,"Proposal: A checkerboard corner with pawns, a die, and a small stack of game pieces.",board,boardgames
+card.svg,Proposal: A fanned hand of playing cards showing several suits and ranks.,card,cardgames
+casino.svg,"Proposal: A roulette wheel with ball, playing chips, and a pair of dice. ",casino,gambling
+casual.svg,Proposal: A friendly match-three grid of colorful gems with a relaxed sparkle treatment.,casual,casualgames
+educational.svg,"Proposal: An alphabet block, pencil, and open exercise book with a simple equation.",educational,educationalgames
+puzzle.svg,Proposal: Four interlocking jigsaw pieces with clearly measured tabs and sockets.,puzzle,puzzles
+racing.svg,Proposal: A racing helmet beside a checkered flag and angled tire with speed lines.,racing,driving
+rpg.svg,Proposal: A fantasy sword and shield beside a small twenty-sided die.,rpg,roleplaying,jrpg,arpg
+simulation.svg,"Proposal: A cockpit control panel with gauges, switches, and a horizon display.",simulation,sim,sims
+strategy.svg,Proposal: Chess knight and rook positioned over a tactical grid with directional arrows.,strategy,rts,tbs
+trivia.svg,"Proposal: A question card with a large question mark, answer buttons, and a buzzer.",trivia,quiz,quizzes
+word.svg,Proposal: Interlocking letter tiles spelling a short word on a small tile rack.,word,wordgames
+platformer.svg,"Proposal: A character-free arrangement of brick platforms, a spring, coin, and finish flag.",platformer,platformers
+shooter.svg,Proposal: A space fighter firing toward a target reticle with energetic projectile trails.,shooter,fps,tps,shmup
+fighting.svg,Proposal: Two padded fighting gloves colliding with a compact impact burst.,fighting,fighters
+rhythm.svg,Proposal: A drum pad and musical notes aligned to a pulsing beat track.,rhythm,rhythmgames
+console.svg,Proposal: A recognizable home console and dedicated controller shown together.,console,consoles
+handheld.svg,"Proposal: A complete portable game system with screen, directional control, and face buttons.",handheld,handhelds,portable
+computer.svg,"Proposal: A compact desktop computer with monitor, keyboard, mouse, and visible ports.",computer,computers
+fds.svg,Proposal: The original red-and-cream Famicom Disk System RAM Adapter controller and disk drive.,fds,famicomdisksystem,familycomputerdisksystem,familycomputerdiskdrivesystem,nintendofamicomdisksystem,nintendofds,nintendofamilycomputerdisksystem
+satellaview.svg,Proposal: The Super Famicom Satellaview base unit with its distinctive front bay and controls.,satellaview,bsx,nintendosatellaview,superfamicomsatellaview,bssatellaview,bsxsatellaview
+sufamiturbo.svg,Proposal: A Bandai Sufami Turbo cartridge adapter with its two labeled cartridge slots.,sufamiturbo,sufami,bandaisufamiturbo,superfamicomsufamiturbo
+n64dd.svg,Proposal: The Nintendo 64DD magnetic disk drive base with a matching Nintendo 64 controller.,n64dd,64dd,nintendo64dd,nintendo64diskdrive
+switch2.svg,Proposal: The original Nintendo Switch 2 controller configuration using its documented Joy-Con variant.,switch2,nintendoswitch2
+sg1000.svg,Proposal: The original Sega SG-1000 rectangular joystick controller with red action buttons.,sg1000,segasg1000,segagame1000,sg1000ii,segasg1000ii,segamarki,segamarkii
+sc3000.svg,Proposal: A Sega SC-3000 computer with its compact dark keyboard chassis and cartridge slot.,sc3000,segasc3000,sc3000h,segasc3000h,segacomputer3000
+segacd.svg,Proposal: The Sega CD Model 1 front-loading add-on paired with its matching Genesis base.,segacd,megacd,segamegacd,segacd2,megacd2,segacdii,megacdii,genesiscdx,segacdx,multimega,segamultimega,wondermega,jvcxeye
+sega32x.svg,Proposal: The Sega 32X mushroom-shaped cartridge add-on shown from a clear three-quarter view.,sega32x,32x,super32x,segasuper32x,genesis32x,segagenesis32x,megadrive32x,segamegadrive32x,mega32x
+segapico.svg,"Proposal: The Sega Pico learning console opened to show its drawing tablet, pen, and page controls.",segapico,pico,kidscomputerpico,segakidscomputerpico
+jaguarcd.svg,Proposal: The Atari Jaguar CD top-loading add-on mounted above an Atari Jaguar console.,jaguarcd,atarijaguarcd
+atarixegs.svg,Proposal: The Atari XEGS detachable keyboard computer with its original joystick and light gun.,atarixegs,xegs,atarixegamesystem,xegamesystem
+pcenginecd.svg,Proposal: The documented PC Engine CD-ROM² interface unit with console and disc drive assembled.,pcenginecd,pcecd,turbografxcd,tgcd,necpcenginecd,pcenginecdrom,pcenginecdrom2,cdrom2,supercdrom2,pcenginesupercdrom2,turboduo,necturboduo,pcengineduo,pcengineduor,pcengineduorx
+supergrafx.svg,Proposal: The NEC PC Engine SuperGrafx controller with its distinctive dark shell and orange accents.,supergrafx,sgx,pcenginesupergrafx,necsupergrafx,necpcenginesupergrafx
+pcfx.svg,Proposal: The NEC PC-FX six-button controller with its characteristic rounded rectangular body.,pcfx,necpcfx
+neogeo.svg,Proposal: The original Neo Geo AES arcade stick with red buttons and ball-top joystick.,neogeo,aes,mvs,snkneogeo,neogeoaes,neogeomvs,snkneogeoaes,snkneogeomvs
+odyssey.svg,Proposal: A Magnavox Odyssey controller with its twin rotary dials and tethered cable.,odyssey,magnavoxodyssey
+odyssey2.svg,"Proposal: The Magnavox Odyssey² joystick with its square base, tall stick, and red action button.",odyssey2,videopac,magnavoxodyssey2,philipsvideopac,philipsvideopacg7000,videopacg7000,g7000,philipsvideopacc52,philipsc52,videopacc52,odessei2,o2,videopacg7200,videopacg7400,videopacplus,jopac,brandtjopac,radiolajet25,schneider7000,sierag7000
+channelf.svg,"Proposal: A Fairchild Channel F hand controller with triangular grip, cap, and eight-way motion control.",channelf,fairchildchannelf,channelfsystemii,fairchildvideoentertainmentsystem,videoentertainmentsystem,ves,sabavideoplay,grandstandvideoentertainmentcomputer,admangrandstandvideoentertainmentcomputer,itttelematchprocessor,nordmendecolorteleplay,barcochallenger,dumonvideoplay,dumontvideoplay,emersonvideoplay,luxorvideoentertainmentsystem,luxorvideoentertainmentcomputer,luxortvdatorspel
+vectrex.svg,Proposal: The complete Vectrex tabletop console with integrated portrait display and docked controller.,vectrex,gcevectrex,miltonbradleyvectrex,bandaivectrex
+pandora.svg,"Proposal: The OpenPandora clamshell handheld opened to show its keyboard, screen, nubs, and gaming controls.",pandora,openpandora
+evercade.svg,Proposal: The original white Evercade handheld in a complete front-facing view.,evercade
+ouya.svg,"Proposal: The original Ouya controller with its touchpad, sticks, directional pad, and four labeled buttons.",ouya
+amigacd32.svg,Proposal: The original Amiga CD32 controller with its distinctive boomerang body and colored buttons.,amigacd32,cd32,commodoreamigacd32
+amigacdtv.svg,Proposal: The Commodore CDTV infrared remote with its numeric keypad and circular directional control.,amigacdtv,cdtv,commodorecdtv
+amstradpcw.svg,"Proposal: An Amstrad PCW 8256 with integrated monochrome display, separate keyboard, and disk drive.",amstradpcw,schneiderpcw,amstradjoyce,schneiderjoyce
+msx.svg,Proposal: A documented first-generation MSX computer with integrated keyboard and cartridge slots.,msx,msx1
+msx2.svg,"Proposal: A documented MSX2 computer with its characteristic keyboard, cursor cluster, and cartridge bays.",msx2
+msx2plus.svg,Proposal: A representative MSX2+ computer with expanded keyboard and dual cartridge slots.,msx2plus
+msxturbor.svg,Proposal: A Panasonic FS-A1GT MSX turbo R computer with its low-profile keyboard chassis.,msxturbor
+x68000.svg,"Proposal: A Sharp X68000 twin-tower computer with matching keyboard, mouse, and display.",x68000,sharpx68000,sharpx68000series
+x1.svg,Proposal: A representative Sharp X1 computer keyboard unit with its matching display and cassette deck.,x1,sharpx1,sharpx1series
+pc88.svg,"Proposal: An NEC PC-8801 computer with separate keyboard, dual disk drives, and period display.",pc88,necpc88,pc8801,necpc8801,pc8800series
+pc98.svg,"Proposal: An NEC PC-9801 desktop with separate keyboard, dual disk drives, and period monitor.",pc98,necpc98,pc9801,necpc9801,pc9821,necpc9821,pc9800series
+fmtowns.svg,"Proposal: A Fujitsu FM Towns desktop tower with vertical CD-ROM drive, keyboard, and mouse.",fmtowns,fujitsufmtowns,fmtownsmarty,fujitsufmtownsmarty
+apple2.svg,Proposal: An Apple IIe computer with its integrated beige keyboard case and period monitor.,apple2,appleii,appleiie,appleiic,appleiiplus,apple2plus
+apple2gs.svg,"Proposal: An Apple IIGS desktop with separate keyboard, mouse, monitor, and distinctive case vents.",apple2gs,appleiigs
+macintosh.svg,"Proposal: The original compact Macintosh with integrated display, keyboard, and single-button mouse.",macintosh,mac,classicmac
+dos.svg,"Proposal: A period IBM-compatible PC showing a DOS command prompt, keyboard, and floppy drive.",dos,msdos,pcdos,freedos
+tandy1000.svg,Proposal: A Tandy 1000 desktop computer with its original keyboard and RGB monitor.,tandy1000
+trs80.svg,Proposal: A TRS-80 Model I keyboard computer beside its monochrome display and expansion interface.,trs80
+coco.svg,Proposal: A TRS-80 Color Computer 2 with its compact white keyboard case and cartridge door.,coco,colorcomputer
+bbc.svg,Proposal: A BBC Micro Model B with its brown keyboard case and red function-key row.,bbc,bbcmicro,acornbbcmicro,bbcmicrocomputer
+acornarchimedes.svg,"Proposal: An Acorn Archimedes A3000 with integrated keyboard chassis, mouse, and period monitor.",acornarchimedes,archimedes
+acornelectron.svg,Proposal: The Acorn Electron compact cream computer with dark keyboard and rear expansion edge.,acornelectron,electron
+ti99.svg,Proposal: A TI-99/4A computer with silver-and-black keyboard case and cartridge bay.,ti99,ti994a,texasinstrumentsti994a,ti994
+oric.svg,Proposal: An Oric Atmos with its black-and-red keyboard and compact wedge-shaped case.,oric,oricatmos,oric1
+samcoupe.svg,"Proposal: The SAM Coupé computer with its light gray wedge case, colored keys, and side disk drive.",samcoupe,mgtsamcoupe
+mame.svg,Proposal: A classic arcade cabinet with visible control panel and a subtle multi-machine emulation motif.,mame
+fbneo.svg,Proposal: An arcade control panel and exposed board stack representing FinalBurn Neo emulation.,fbneo,finalburnneo,fba,finalburnalpha
+cps1.svg,"Proposal: A simple red steel pipe laid across a short brick street motif, referencing Final Fight without characters. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",cps1,capcomplaysystem
+cps2.svg,"Proposal: A compact angular blue fighter craft with a few clean concentric shield arcs, referencing Giga Wing. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",cps2
+cps3.svg,"Proposal: A pair of bold crossed energy streaks with a small impact spark, referencing the fast clashes of Street Fighter III: 3rd Strike without depicting people. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",cps3
+naomi.svg,"Proposal: A small yellow taxi with a checker stripe and roof sign, referencing Crazy Taxi. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",naomi,seganaomi
+naomi2.svg,"Proposal: Two simple red and blue boxing gloves meeting at a compact impact flash, referencing Virtua Fighter 4 without depicting people. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",naomi2,seganaomi2
+atomiswave.svg,"Proposal: A clean blue dolphin silhouette leaping through one curling wave, referencing Dolphin Blue. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",atomiswave,sammyatomiswave
+model1.svg,"Proposal: A low, angular red open-wheel race car in a simple three-quarter view, referencing Virtua Racing. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",model1,segamodel1
+model2.svg,"Proposal: Two compact pistols aimed toward a small circular target, referencing Virtua Cop without depicting people. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",model2,segamodel2
+model3.svg,"Proposal: A simple angular starfighter silhouette with a few trailing stars, referencing Star Wars Trilogy Arcade without a character or detailed scene. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",model3,segamodel3
+triforce.svg,"Proposal: A streamlined futuristic hover racer with three short colored speed trails, referencing F-Zero AX. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",triforce,segatriforce
+chihiro.svg,"Proposal: A compact shotgun silhouette beside a simple green claw mark, referencing The House of the Dead III without depicting a person or monster. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",chihiro,segachihiro
+hikaru.svg,"Proposal: A streamlined winged aircraft with two simple booster arcs, referencing Planet Harriers without characters or background scenery. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",hikaru,segahikaru
+taitotypex.svg,"Proposal: Two compact red and blue fighting gloves with a small impact spark, referencing The King of Fighters 2002 Unlimited Match without depicting people. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",taitotypex

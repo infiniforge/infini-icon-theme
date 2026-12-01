@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">CLOUD</title>
+  <defs>
+    <linearGradient id="directory-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <path d="M53 82h25a9 9 0 0 0 1-18 15 15 0 0 0-28-2 10 10 0 0 0 2 20z" fill="url(#directory-light)" stroke="#18324a" stroke-width="3" stroke-linejoin="round"/>
+</svg>

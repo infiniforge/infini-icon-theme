@@ -1,0 +1,85 @@
+match_type,match_value,base_icon,overlay_image,label,description
+extension,bin,cdrom,,BIN,Generic binary or CD image
+extension,cue,cdrom,,CUE,Generic cue sheet
+extension,iso,cdrom,,ISO,Generic CD-ROM image
+extension,cdr,cdrom,,CDR,Generic CD-ROM image
+extension,chd,cdrom,,CHD,Compressed disc image
+extension,gcm,cdrom,,GCM,Generic game disc image
+mime,application/octet-stream,binary,,BIN,Generic binary MIME fallback
+mime,application/x-cue,cdrom,,CUE,Generic cue sheet
+mime,application/x-iso9660-image,cdrom,,ISO,Generic CD-ROM image
+mime,application/x-cd-image,cdrom,,DISC,Generic CD image
+extension,gen,binary,genesis.svg,GEN,Sega Genesis ROM
+extension,smd,binary,genesis.svg,GEN,Sega Genesis ROM
+mime,application/x-genesis-rom,binary,genesis.svg,GEN,Sega Genesis ROM
+extension,sfc,binary,snes.svg,SNES,Super Nintendo ROM
+extension,smc,binary,snes.svg,SNES,Super Nintendo ROM
+extension,swc,binary,snes.svg,SNES,Super Nintendo ROM
+extension,fig,binary,snes.svg,SNES,Super Nintendo ROM
+mime,application/x-snes-rom,binary,snes.svg,SNES,Super Nintendo ROM
+extension,nes,binary,nes.svg,NES,Nintendo Entertainment System ROM
+mime,application/x-nes-rom,binary,nes.svg,NES,Nintendo Entertainment System ROM
+extension,gb,binary,gameboy.svg,GB,Game Boy ROM
+extension,gbc,binary,gameboy.svg,GB,Game Boy ROM
+extension,sgb,binary,gameboy.svg,GB,Game Boy ROM
+mime,application/x-gameboy-rom,binary,gameboy.svg,GB,Game Boy ROM
+extension,gba,binary,gba.svg,GBA,Game Boy Advance ROM
+extension,agb,binary,gba.svg,GBA,Game Boy Advance ROM
+extension,mb,binary,gba.svg,GBA,Game Boy Advance ROM
+mime,application/x-gba-rom,binary,gba.svg,GBA,Game Boy Advance ROM
+extension,nds,binary,nds.svg,NDS,Nintendo DS ROM
+extension,dsi,binary,nds.svg,NDS,Nintendo DS ROM
+mime,application/x-nintendo-ds-rom,binary,nds.svg,NDS,Nintendo DS ROM
+extension,n64,binary,n64.svg,N64,Nintendo 64 ROM
+extension,v64,binary,n64.svg,N64,Nintendo 64 ROM
+extension,z64,binary,n64.svg,N64,Nintendo 64 ROM
+mime,application/x-n64-rom,binary,n64.svg,N64,Nintendo 64 ROM
+extension,vb,binary,virtualboy.svg,VB,Nintendo Virtual Boy ROM
+extension,vboy,binary,virtualboy.svg,VB,Nintendo Virtual Boy ROM
+mime,application/x-virtual-boy-rom,binary,virtualboy.svg,VB,Nintendo Virtual Boy ROM
+extension,sms,binary,mastersystem.svg,SMS,Sega Master System ROM
+mime,application/x-sms-rom,binary,mastersystem.svg,SMS,Sega Master System ROM
+extension,gg,binary,gamegear.svg,GG,Sega Game Gear ROM
+extension,gamegear,binary,gamegear.svg,GG,Sega Game Gear ROM
+mime,application/x-gamegear-rom,binary,gamegear.svg,GG,Sega Game Gear ROM
+extension,lnx,binary,atarilynx.svg,LYNX,Atari Lynx ROM
+mime,application/x-atari-lynx-rom,binary,atarilynx.svg,LYNX,Atari Lynx ROM
+extension,j64,binary,atarijaguar.svg,JAG,Atari Jaguar ROM
+extension,abs,binary,atarijaguar.svg,JAG,Atari Jaguar executable
+mime,application/x-atari-jaguar-rom,binary,atarijaguar.svg,JAG,Atari Jaguar ROM
+mime,application/x-atari-jaguar-executable,binary,atarijaguar.svg,JAG,Atari Jaguar executable
+extension,gxb,binary,gp32.svg,GP32,Game Park GP32 executable
+extension,axf,binary,gp32.svg,GP32,Game Park GP32 executable
+extension,fxe,binary,gp32.svg,GP32,Encrypted Game Park GP32 executable
+mime,application/x-gp32-executable,binary,gp32.svg,GP32,Game Park GP32 executable
+mime,application/x-gp32-encrypted-executable,binary,gp32.svg,GP32,Encrypted Game Park GP32 executable
+extension,pce,binary,pcengine.svg,PCE,PC Engine ROM
+extension,sgx,binary,pcengine.svg,SGX,SuperGrafx ROM
+mime,application/x-pce-rom,binary,pcengine.svg,PCE,PC Engine ROM
+mime,application/x-supergrafx-rom,binary,pcengine.svg,SGX,SuperGrafx ROM
+extension,sg,binary,sg1000.svg,SG,Sega SG-1000 ROM
+extension,sc,binary,sg1000.svg,SG,Sega SG-1000 ROM
+extension,sg1000,binary,sg1000.svg,SG,Sega SG-1000 ROM
+mime,application/x-sega-sg1000-rom,binary,sg1000.svg,SG,Sega SG-1000 ROM
+extension,neo,binary,neogeocd.svg,NEO,Neo Geo ROM
+mime,application/x-neo-geo-neo,binary,neogeocd.svg,NEO,Neo Geo ROM
+extension,3do,cdrom,3do.svg,3DO,3DO disc image
+extension,opera,cdrom,3do.svg,3DO,3DO disc image
+mime,application/x-3do-opera-image,cdrom,3do.svg,3DO,3DO disc image
+extension,cdi,cdrom,dreamcast.svg,DC,Sega Dreamcast disc image
+extension,gdi,cdrom,dreamcast.svg,DC,Sega Dreamcast disc image
+mime,application/x-sega-dreamcast-disc,cdrom,dreamcast.svg,DC,Sega Dreamcast disc image
+mime,application/x-sega-saturn-disc,cdrom,saturn.svg,SAT,Sega Saturn disc image
+mime,application/x-sega-cd-image,cdrom,corporate alternates/sega.svg,SCD,Sega CD disc image
+mime,application/x-gamecube-disc-image,cdrom,gamecube.svg,GC,Nintendo GameCube disc image
+mime,application/x-wii-disc-image,cdrom,wii.svg,WII,Nintendo Wii disc image
+extension,d64,disk,c64.svg,C64,Commodore disk image
+extension,d71,disk,c64.svg,C64,Commodore disk image
+extension,d81,disk,c128.svg,C128,Commodore 128 disk image
+mime,application/x-commodore-d64,disk,c64.svg,C64,Commodore disk image
+mime,application/x-commodore-d71,disk,c64.svg,C64,Commodore disk image
+mime,application/x-commodore-d81,disk,c128.svg,C128,Commodore 128 disk image
+extension,atr,disk,atari800.svg,ATR,Atari 8-bit disk image
+mime,application/x-atari-atr,disk,atari800.svg,ATR,Atari 8-bit disk image
+mime,application/x-acorn-dfs-disk,disk,corporate alternates/acorn.svg,DFS,Acorn DFS disk image
+mime,application/x-apple2-disk-image,disk,corporate alternates/apple.svg,II,Apple II disk image

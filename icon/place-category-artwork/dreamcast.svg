@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 404">
+<title>Sega Dreamcast — original HKT-7700 controller</title>
+<desc>Hand-drawn study of the original controller, from Evan-Amos's public-domain Sega-Dreamcast-Controller-FL.jpg photograph on Wikimedia Commons. Empty expansion window; North American button colors.</desc>
+<defs>
+ <linearGradient id="shell" x1=".1" y1=".1" x2=".9" y2=".85"><stop stop-color="#fafaf4"/><stop offset=".5" stop-color="#e4e6df"/><stop offset=".82" stop-color="#c1c7bd"/><stop offset="1" stop-color="#969f93"/></linearGradient>
+ <linearGradient id="panel" x2=".5" y2="1"><stop stop-color="#d2d6cd"/><stop offset="1" stop-color="#f2f3ed"/></linearGradient>
+ <linearGradient id="recess" x2=".85" y2=".6"><stop stop-color="#747e70"/><stop offset=".5" stop-color="#b0b8a7"/><stop offset="1" stop-color="#e1e5d9"/></linearGradient>
+ <linearGradient id="stick" x2=".7" y2="1"><stop stop-color="#f2f3e9"/><stop offset=".7" stop-color="#c1c7b9"/><stop offset="1" stop-color="#969f8b"/></linearGradient>
+ <radialGradient id="red" cx=".3" cy=".25" r=".8"><stop stop-color="#ffb0a0"/><stop offset=".65" stop-color="#fa6552"/><stop offset="1" stop-color="#c5392b"/></radialGradient>
+ <radialGradient id="blue" cx=".3" cy=".25" r=".8"><stop stop-color="#8fd9ee"/><stop offset=".65" stop-color="#36a9dd"/><stop offset="1" stop-color="#126eaa"/></radialGradient>
+ <radialGradient id="green" cx=".3" cy=".25" r=".8"><stop stop-color="#c0f2d4"/><stop offset=".65" stop-color="#6ad6a2"/><stop offset="1" stop-color="#32a271"/></radialGradient>
+ <radialGradient id="yellow" cx=".3" cy=".25" r=".8"><stop stop-color="#fff29b"/><stop offset=".65" stop-color="#ffda20"/><stop offset="1" stop-color="#d9a20b"/></radialGradient>
+ <pattern id="grip" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".55" fill="#839177" opacity=".4"/></pattern>
+<mask id="open-slot" maskUnits="userSpaceOnUse" x="0" y="0" width="390" height="404"><rect width="390" height="404" fill="white"/><path d="M197 89 254 103 245 127 189 114Z" fill="black"/></mask>
+</defs>
+<g mask="url(#open-slot)" stroke="#080a08" stroke-linejoin="round" stroke-linecap="round">
+ <!-- Cord and ribbed strain relief below the front of the shell. -->
+ <path d="M174 292C167 333 149 353 119 380" fill="none" stroke-width="10"/><path d="M174 292C167 333 149 353 119 380" fill="none" stroke="#a1a1bd" stroke-width="6"/>
+ <path d="M165 284 184 289 176 319 158 314Z" fill="#aaaac0" stroke-width="1.5"/>
+ <path d="M161 300 180 305M159 307 178 312" fill="none" stroke="#575b6b" stroke-width="2.5"/>
+ <!-- The two sweeping handles are part of the original broad bowl-shaped shell. -->
+ <path d="M53 85Q62 58 92 56L137 55Q164 37 187 33Q225 25 255 38L290 58Q309 73 323 99L357 119Q368 124 369 143C375 207 351 297 325 342Q305 374 277 388Q266 393 262 379L258 333Q258 323 250 319C208 298 137 282 89 282Q79 281 73 289L48 326Q39 340 34 327C15 286 23 228 31 184Q38 132 53 85Z" fill="url(#shell)" stroke-width="3"/>
+ <path d="M51 324C66 290 77 275 91 273Q152 274 211 293L250 310M325 102C345 157 311 254 281 294Q273 309 275 375" fill="none" stroke="#f8fbf1" stroke-opacity=".55" stroke-width="2"/>
+ <path d="M70 273 113 198M244 249 258 329M111 194C155 261 242 266 300 215" fill="none" stroke="#a4afa0" stroke-width="1.8"/>
+ <path d="M112 192C156 258 241 263 298 213" fill="none" stroke="#f9fcf4" stroke-width="1.3"/>
+ <!-- Expansion aperture is genuinely transparent through its upper opening. -->
+ <path d="M187 33 158 117Q147 155 174 174C199 193 225 185 244 164Q260 148 266 116L290 59Q251 24 211 30Z" fill="url(#panel)" stroke="none"/>
+ <path d="M187 34 160 115Q147 151 171 170C200 195 230 182 245 161Q256 147 260 128L290 60" fill="none" stroke="#343e31" stroke-width="1.5"/>
+ <path d="M191 77Q198 72 207 75L253 88Q263 92 260 102L246 143Q243 151 231 150L184 138Q170 135 175 122Z" fill="url(#recess)" stroke="#b8c0b0" stroke-width="1.4"/>
+ <path d="M197 88 255 102 245 130 188 116Z" fill="#373f33" stroke="#4f5948" stroke-width="1.5"/>
+ <path d="M189 116 244 130 239 144 183 131Z" fill="#8c9681" stroke="#58634f" stroke-width="1"/>
+ <path d="M211 123 207 137M190 115 244 128" fill="none" stroke="#303b27" stroke-width="2"/>
+ <!-- Raised analog stick on the upper left; concave base and textured cap. -->
+ <ellipse cx="111" cy="96" rx="36" ry="32" transform="rotate(-21 111 96)" fill="url(#panel)" stroke="#bac3b1" stroke-width="1.3"/>
+ <ellipse cx="108" cy="90" rx="25" ry="23" fill="#7d8773" stroke="#626d59" stroke-width="1.5"/>
+ <path d="M93 87 89 99Q105 116 123 98L123 83Z" fill="url(#stick)" stroke="#9ba78e" stroke-width="1"/>
+ <ellipse cx="106" cy="85" rx="22" ry="23" transform="rotate(17 106 85)" fill="url(#stick)" stroke="#bcc7af" stroke-width="1"/>
+ <ellipse cx="106" cy="85" rx="20" ry="21" fill="url(#grip)" stroke="none"/>
+ <!-- Moulded four-way cross below the stick. -->
+ <path d="M108 141 122 145 118 159 132 163 128 178 114 174 110 191 96 187 100 173 85 169 89 154 103 158Z" fill="#66725b" stroke-width="1.7"/>
+ <path d="M106 138 120 142 116 156 130 160 126 173 112 169 108 186 94 182 98 168 83 164 87 151 101 155Z" fill="url(#stick)" stroke="#7f8c74" stroke-width="1.4"/>
+ <circle cx="107" cy="162" r="6" fill="#b5bfaa" stroke="none"/>
+ <!-- Original X/Y/B/A arrangement. Lettering is outlined geometry. -->
+ <circle cx="282" cy="166" r="13" fill="url(#yellow)" stroke-width="1.4"/>
+ <circle cx="318" cy="150" r="13" fill="url(#green)" stroke-width="1.4"/>
+ <circle cx="341" cy="184" r="13" fill="url(#blue)" stroke-width="1.4"/>
+ <circle cx="304" cy="200" r="13" fill="url(#red)" stroke-width="1.4"/>
+ <g fill="none" stroke-width="1.9">
+ <path d="M278 160 286 172M286 160 278 172" stroke="#c99808"/>
+ <path d="M314 144 318 150 322 144M318 150V157" stroke="#3da578"/>
+ <path d="M337 178V191H342Q348 190 343 184Q348 178 342 178ZM337 184H342" stroke="#187cb4"/>
+ <path d="M299 206 304 193 309 206M301 201H307" stroke="#c14333"/>
+ </g>
+ <path d="M183 233Q186 230 189 235L197 259Q199 265 194 264L170 258Q165 257 168 251Z" fill="url(#stick)" stroke-width="1.5"/>
+</g>
+<!-- The orange spiral is drawn as a continuous vector curve from the photographed emblem. -->
+<path d="M251 52C253 39 234 35 227 44 217 57 239 66 245 55 251 44 230 41 230 51 230 57 240 58 240 51 240 47 235 47 235 51" fill="none" stroke="#e45421" stroke-width="2" stroke-linecap="round"/>
+</svg>

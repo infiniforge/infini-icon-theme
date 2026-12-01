@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270">
+<title>Events — detachable ticket with perforated stub</title>
+<desc>Ticket shape and barcode placement follow the straight-on concert-ticket photograph Concert ticket (2852819026).jpg, Wikimedia Commons. The ticket design, event emblem, and marks are newly drawn. Source page: https://commons.wikimedia.org/wiki/File:Concert_ticket_%282852819026%29.jpg (CC BY 2.0).</desc>
+<defs>
+ <linearGradient id="ticket" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff7dc"/><stop offset=".55" stop-color="#e8d4ae"/><stop offset="1" stop-color="#c6a979"/></linearGradient>
+ <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#377e8d"/><stop offset="1" stop-color="#194e62"/></linearGradient>
+ <linearGradient id="accent" x2="0" y2="1"><stop stop-color="#f3ad52"/><stop offset="1" stop-color="#d45a3b"/></linearGradient>
+</defs>
+<g transform="rotate(-4 210 135)" stroke="#111416" stroke-linejoin="round">
+ <path d="M34 34q0-10 10-10h331q10 0 10 10v201q0 10-10 10H44q-10 0-10-10v-37q18-10 18-28 0-18-18-28V34Z" fill="url(#ticket)" stroke-width="5"/>
+ <path d="M65 45h213v177H65z" fill="#f8eed5" stroke-width="2.8"/>
+ <path d="M282 42v181" fill="none" stroke="#333b3b" stroke-width="2.3" stroke-dasharray="4 7"/>
+ <!-- stage lights and central event star -->
+ <path d="M92 72q-7-8-2-17 6-9 13-1 5 8-2 17Z" fill="url(#accent)" stroke-width="2.5"/>
+ <path d="M176 85q11-24 22 0l23 4-17 16 4 24-21-11-20 11 4-24-17-16Z" fill="url(#accent)" stroke-width="3"/>
+ <path d="M89 97h62m-61 12h50m-49 12h43" fill="none" stroke="url(#ink)" stroke-width="4" stroke-linecap="round"/>
+ <path d="M87 157h165" stroke="#b98e57" stroke-width="3"/>
+ <g fill="#6b9b9d" stroke-width="1.5"><rect x="90" y="175" width="22" height="23" rx="2"/><rect x="119" y="175" width="22" height="23" rx="2"/><rect x="148" y="175" width="22" height="23" rx="2"/><rect x="177" y="175" width="22" height="23" rx="2"/><rect x="206" y="175" width="22" height="23" rx="2"/></g>
+ <path d="M96 181v11m8-11v11m22-11v11m8-11v11m22-11v11m8-11v11m22-11v11m8-11v11m22-11v11m8-11v11" stroke="#f5e5bf" stroke-width="2"/>
+ <!-- detachable numbered stub rendered as bar pattern, no literal text -->
+ <path d="M298 67h60v130h-60z" fill="#dfccb0" stroke-width="2.6"/>
+ <path d="M307 82v54m7-54v54m5-54v54m10-54v54m4-54v54m8-54v54m6-54v54m-39 18h40m-40 8h28" stroke="#172126" stroke-width="2.6"/>
+ <path d="M308 160h11v16h-11zm20 0h18v16h-18z" fill="url(#accent)" stroke-width="1.7"/>
+ <path d="M73 57h31" stroke="#e9a44c" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>

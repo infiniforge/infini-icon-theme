@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">TRASH</title>
+  <defs>
+    <linearGradient id="directory-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <path d="M52 61h24l-2 26H54zM49 56h30M59 52h10M60 66v14m8-14v14" fill="url(#directory-light)" stroke="#18324a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

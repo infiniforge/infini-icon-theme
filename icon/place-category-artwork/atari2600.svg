@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 384">
+<title>Atari 2600 — original CX40 joystick</title>
+<desc>Individually drawn from Evan-Amos's public-domain photograph, Wikimedia Commons File:Atari-2600-Joystick.jpg. Black-ring variant, elevated front view.</desc>
+<defs>
+ <linearGradient id="top" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#626260"/><stop offset=".6" stop-color="#3d3e3c"/><stop offset="1" stop-color="#262725"/></linearGradient>
+ <linearGradient id="front" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#3f403e"/><stop offset=".5" stop-color="#292a28"/><stop offset="1" stop-color="#131413"/></linearGradient>
+ <linearGradient id="shaft"><stop stop-color="#242623"/><stop offset=".18" stop-color="#50514c"/><stop offset=".32" stop-color="#171916"/><stop offset=".8" stop-color="#11120f"/><stop offset="1" stop-color="#373934"/></linearGradient>
+ <linearGradient id="rubber" x2=".2" y2="1"><stop stop-color="#4e504a"/><stop offset=".45" stop-color="#181a17"/><stop offset="1" stop-color="#080a08"/></linearGradient>
+ <linearGradient id="button" x2=".3" y2="1"><stop stop-color="#ff794b"/><stop offset=".45" stop-color="#ff3e23"/><stop offset="1" stop-color="#bb1b0d"/></linearGradient>
+</defs>
+<g stroke="#080908" stroke-linejoin="round" stroke-linecap="round">
+ <!-- Cable exits behind the left edge of the housing. -->
+ <path d="M65 215 8 199" fill="none" stroke-width="8"/><path d="M65 213 8 197" fill="none" stroke="#62635e" stroke-width="2"/>
+ <path d="M13 247Q12 235 24 232L171 170Q180 166 192 171L337 230Q348 234 347 247L341 309Q340 321 328 327L193 378Q182 382 170 377L32 326Q21 322 20 309Z" fill="url(#front)" stroke-width="3.5"/>
+ <path d="M14 251 170 311Q182 315 194 311L346 251M20 290 171 348Q182 352 194 348L342 290" fill="none" stroke="#545550" stroke-opacity=".38" stroke-width="1.3"/>
+ <path d="M22 231 170 169Q181 164 193 169L338 230Q356 239 338 249L195 307Q182 313 168 307L23 251Q5 243 22 231Z" fill="url(#top)" stroke-width="3.5"/>
+ <path d="M23 240 170 298Q182 303 195 298L338 241" fill="none" stroke="#83847d" stroke-opacity=".4" stroke-width="1.3"/>
+ <!-- Raised annular direction plate and the adjoining fire-button pocket. -->
+ <path d="M94 224C103 199 138 188 180 188 235 188 278 210 278 237S235 283 181 283C137 283 110 273 95 254L58 252C32 252 31 226 55 223Z" fill="#30322f" stroke="#171915" stroke-width="1.6"/>
+ <ellipse cx="182" cy="236" rx="91" ry="43" fill="none" stroke="#818179" stroke-width="1.3"/>
+ <ellipse cx="182" cy="236" rx="86" ry="39" fill="none" stroke="#11130f" stroke-width="3" stroke-dasharray="6 5"/>
+ <!-- Concentric bellows narrow upward into the shaft. -->
+ <path d="M116 233C116 211 247 211 247 233L247 242C243 271 119 271 116 242Z" fill="url(#rubber)" stroke-width="2"/>
+ <ellipse cx="181.5" cy="233" rx="65.5" ry="27" fill="url(#rubber)" stroke="#66685f" stroke-width="1.2"/>
+ <path d="M128 222C128 204 235 204 235 222V234C230 257 131 257 128 234Z" fill="url(#rubber)" stroke-width="2"/>
+ <ellipse cx="181.5" cy="221" rx="53.5" ry="23" fill="url(#rubber)" stroke="#64665d" stroke-width="1.2"/>
+ <path d="M141 210C141 194 222 194 222 210V224C217 242 146 242 141 224Z" fill="url(#rubber)" stroke-width="2"/>
+ <ellipse cx="181.5" cy="210" rx="40.5" ry="18" fill="url(#rubber)" stroke="#66685e" stroke-width="1.2"/>
+ <path d="M154 195 157 22Q158 14 180 13 200 13 201 21L206 195C204 211 156 212 154 195Z" fill="url(#shaft)" stroke-width="3"/>
+ <path d="M163 30 161 188M193 30 198 190" fill="none" stroke="#797b70" stroke-opacity=".32" stroke-width="1.4"/>
+ <path d="M157 22 164 14 188 10 200 16 201 24 192 29 166 30Z" fill="#3c3e37" stroke-width="2"/>
+ <ellipse cx="179" cy="20" rx="12" ry="4" fill="#252720" stroke="#52544a" stroke-width=".8"/>
+ <ellipse cx="65" cy="237" rx="25" ry="12" fill="#12130f" stroke-width="1.5"/>
+ <path d="M43 232V239C47 253 86 252 87 238V232Z" fill="#bc200e" stroke-width="1.5"/>
+ <ellipse cx="65" cy="232" rx="22" ry="10" fill="url(#button)" stroke-width="1.7"/>
+ <path d="M49 230C55 224 70 223 79 229" fill="none" stroke="#ffb18b" stroke-opacity=".6" stroke-width="1.5"/>
+</g>
+</svg>

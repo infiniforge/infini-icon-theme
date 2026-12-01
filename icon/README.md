@@ -4,9 +4,27 @@ This directory contains editable SVG bases, reviewed assignments and theme tools
 The canonical generated artwork lives in `../default theme/`, which the app build
 reads directly. Python 3.9+ and its standard library are required.
 
+## Bundled icon storage
+
+The Android bundle uses build_icon_theme.py --compact-aliases: each distinct
+SVG is stored once under artwork/, while scalable logical names are relative
+ZIP symlinks. libinfiniui resolves those links during extraction and copies the
+target if the app filesystem cannot create a symlink. Ordinary exported theme
+archives keep materialized scalable icon files for broad archive compatibility.
+This avoids expanding duplicate SVG payloads for every alias in the APK.
+
+## Theme and style extension hooks
+
+The generators accept theme source/output and base directories, a freedesktop
+theme ID/name, an appearance profile, and a label palette. The current build
+registers only the existing default appearance and palette, so this keeps
+current artwork unchanged and does not add light/dark variants. Future profiles
+can be registered in scripts/icon_style.py; both icon generators consume the
+same resolved style values for SVG output and Kotlin fallback metadata.
+
 ## Regenerate icons
 
-Edit a base SVG in `bases/` (for example `bases/audio.svg`), then run:
+Edit a base SVG in `bases/`, then run:
 
 ```sh
 python3 scripts/generate_icons.py
@@ -41,8 +59,13 @@ The build also compiles the canonical base SVGs and artwork associations into th
 app, so runtime fallback icons use these bases without file or network reads.
 After editing the palette or generator bases, regenerate the source icons.
 
-The ten pictogram bases in `bases/` are the checked-in source artwork. Edit them
-directly, then use the theme-only generator above to refresh the icon collection.
+The pictogram bases in `bases/` are checked-in source artwork. The standalone
+folder badge SVGs in `place-category-artwork/folder-overlays/` are read directly
+by `scripts/build_icon_theme.py` when the app theme is packaged. The build emits
+scaled, 50%-opacity intermediates under
+`ui-android/build/generated/default-icon-theme/generated-overlays/` and creates
+both folder and category icons from each badge. Edits to those files do not
+require regenerating the default theme source files.
 
 `base-assignments.csv` stores a reviewed base-icon assignment for every file type,
 including its MIME type, inventory notes, source paths, and assignment rationale.
@@ -66,6 +89,42 @@ without changing reviewed file assignments. The import layout and ZIP are rebuil
 The new storage roles and theme override keys are documented in the
 [default theme](../default%20theme/README.md#storage-and-application-locations).
 
+## File icon overrides
+
+The file-icon-overrides.csv table maps either an extension or MIME type to a
+base SVG, optional overlay artwork, and display label. The builder composes the
+overlay onto the selected base and writes the scaled overlay intermediate under
+the same generated-overlays build directory. An empty overlay image produces a
+labeled base icon; a missing overlay is logged and falls back to that base.
+This table supplies the generic cdrom base for .bin, .cue, ISO and other disc
+images, plus architecture marks for registered ROM and system-specific disc
+MIME types. Unambiguous extensions with overlays replace their plain theme aliases
+with the stamped artwork. An extension mapped to multiple registered MIME records
+keeps its original alias and omits its extension stamp, so a detector-resolved MIME
+stamp can take priority. A specific MIME stamp wins when the extension supplies
+only a generic base, so detected system-specific disc formats can replace the
+generic ISO artwork. The generated Kotlin fallback also uses available overlay
+SVGs. These associations affect artwork only and do not perform format detection.
+
+The bases/cdrom.svg file supplies generic optical-disc imagery and is also
+available as the media-optical theme icon. Gradle tracks the bases directory and
+override CSV, so edits rebuild the packaged theme and its generated Kotlin
+fallback metadata.
+
+## Place, category, and emulator artwork
+
+`place-category-artwork/` contains CSV-indexed source SVGs used by
+`scripts/build_icon_theme.py`. It creates raw `category-<alias>` icons and
+50%-opacity `folder-<alias>` overlays. Matching registered binary or disk ROM
+formats receive a reduced architecture stamp. Company variants in `corporate/`
+serve place overlays; `corporate alternates/` supplies category and release art.
+When CSV artwork is absent, a matching `folder-overlays/` SVG supplies its folder
+and category aliases. Aliases matching a registered folder role always retain that
+role's full-size folder badge; extra CSV place aliases use the smaller 50%-opacity
+place artwork. If neither source exists, packaging logs the missing file and keeps
+the normal fallback. Draft files remain in
+`place-category-artwork/drafts/` and are ignored by the packager.
+
 ## Prepare the Freeicon submission bundle
 
 ```sh
@@ -81,6 +140,7 @@ handoff process. Upload is a manual contributor workflow.
 ## Contents
 
 - `bases/`: common pictograms, including the shared folder shape. Keep their SVG `viewBox` at `0 0 128 128`.
+- `place-category-artwork/folder-overlays/`: standalone SVG source for the built-in Home, Desktop, media, storage, and other folder badges. The packager layers these over `bases/folder.svg`.
 - `base-assignments.csv`: one explicit, traceable pictogram choice per supported file extension.
 - `scripts/`: deterministic generators and shared label palette; Python standard library only.
 - `../default theme/svg/`: source icons used directly by the app.

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 320">
+<title>Comics - BANG inside a halftone impact burst</title>
+<desc>Original comic sound effect illustration. The irregular burst contour, warm nested colors, and dot shading were informed by the inspected BANG word-art preview from FreeSVG, https://freesvg.org/1543314235 (listed public domain by the publisher). Letter shapes and burst paths are newly drawn; no reference artwork is embedded.</desc>
+<defs>
+ <linearGradient id="burst" x1=".12" y1=".05" x2=".82" y2=".95"><stop stop-color="#ff7760"/><stop offset=".48" stop-color="#eb4d3c"/><stop offset="1" stop-color="#c92c34"/></linearGradient>
+ <linearGradient id="inner" x1=".15" y1="0" x2=".8" y2="1"><stop stop-color="#fff09a"/><stop offset=".55" stop-color="#ffc94e"/><stop offset="1" stop-color="#ee8b37"/></linearGradient>
+ <pattern id="halftone" width="10" height="10" patternUnits="userSpaceOnUse">
+  <circle cx="2.2" cy="2.2" r="1.65" fill="#ae3430" opacity=".58"/>
+ </pattern>
+ <clipPath id="innerClip"><path d="M187 42 207 76 238 56 238 91 275 81 265 113 303 118 279 142 310 165 277 180 295 210 260 213 258 250 224 233 198 264 178 231 149 252 146 216 107 226 119 189 82 177 112 156 88 131 125 127 114 96 150 105 158 70 180 98Z"/></clipPath>
+</defs>
+<!-- jagged outer sound burst with uneven comic-book rays -->
+<path d="M185 12 207 50 250 20 250 64 309 43 294 88 354 88 322 128 377 157 324 179 351 224 301 229 307 284 254 260 224 310 188 269 150 299 139 255 82 275 96 228 41 238 68 194 12 178 59 149 18 111 76 106 62 57 115 76 135 28 166 62Z" fill="url(#burst)" stroke="#111315" stroke-width="5" stroke-linejoin="round"/>
+<path d="M187 42 207 76 238 56 238 91 275 81 265 113 303 118 279 142 310 165 277 180 295 210 260 213 258 250 224 233 198 264 178 231 149 252 146 216 107 226 119 189 82 177 112 156 88 131 125 127 114 96 150 105 158 70 180 98Z" fill="url(#inner)" stroke="#111315" stroke-width="4" stroke-linejoin="round"/>
+<!-- sparse Ben-Day dots shade the colored burst but leave the word clear -->
+<g clip-path="url(#innerClip)"><path d="M74 68h250v203H74z" fill="url(#halftone)" opacity=".78"/></g>
+<!-- short ray marks accent the impact without adding a badge or background -->
+<g fill="none" stroke="#151417" stroke-width="3.4" stroke-linecap="round">
+ <path d="m39 99 17 8m-28 24 20 4m-9 65 20-8m285-93-16 13m30 38-19 3m15 51-22-8m-76 100 2-19"/>
+</g>
+<!-- hand-built outlined lettering; no installed font or external font resource -->
+<g transform="rotate(-5 190 157)" fill="#fff8df" stroke="#151417" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill-rule="evenodd">
+ <path d="M50 116Q50 110 57 110H76Q102 110 102 132Q102 144 92 149Q107 154 107 172Q107 194 82 194H50Z M66 124V142H76Q86 142 86 133Q86 124 76 124Z M66 158V180H81Q91 180 91 169Q91 158 80 158Z"/>
+ <path d="M109 194 126 110H151L170 194H151L147 177H129L126 194Z M132 161H144L138 132Z"/>
+ <path d="M172 194 182 110H200L218 157 225 110H244L234 194H215L198 150 192 194Z"/>
+ <path d="M304 119Q294 109 277 109Q244 109 244 152Q244 195 277 195Q296 195 308 181V151H278V166H289V175Q285 181 277 181Q263 181 263 152Q263 123 277 123Q290 123 290 139H309Q308 126 304 119Z"/>
+ <path d="M318 110H338L334 170H320Z M319 179Q319 172 328 172Q337 172 337 180Q337 188 328 188Q319 188 319 179Z"/>
+</g>
+</svg>

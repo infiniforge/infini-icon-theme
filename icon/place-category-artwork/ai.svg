@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 300"><title>AI — layered artificial neural network</title><desc>Three input neurons, four hidden neurons, two output neurons. Topology studied from Cburnett’s Artificial neural network.svg on Wikimedia Commons; independently laid out and drawn.</desc><defs><radialGradient id="input" cx=".3" cy=".2" r=".9"><stop stop-color="#c1eef3"/><stop offset="1" stop-color="#4994ae"/></radialGradient><radialGradient id="hidden" cx=".3" cy=".2" r=".9"><stop stop-color="#c6cefa"/><stop offset="1" stop-color="#706cb8"/></radialGradient><radialGradient id="output" cx=".3" cy=".2" r=".9"><stop stop-color="#bce8cf"/><stop offset="1" stop-color="#429b7a"/></radialGradient></defs><g stroke-linecap="round">
+<path d="M42 65 175 30" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 65 175 30" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M42 65 175 110" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 65 175 110" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M42 65 175 190" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 65 175 190" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M42 65 175 270" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 65 175 270" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M42 150 175 30" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 150 175 30" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M42 150 175 110" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 150 175 110" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M42 150 175 190" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 150 175 190" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M42 150 175 270" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 150 175 270" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M42 235 175 30" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 235 175 30" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M42 235 175 110" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 235 175 110" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M42 235 175 190" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 235 175 190" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M42 235 175 270" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M42 235 175 270" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M175 30 308 110" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M175 30 308 110" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M175 30 308 190" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M175 30 308 190" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M175 110 308 110" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M175 110 308 110" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M175 110 308 190" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M175 110 308 190" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M175 190 308 110" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M175 190 308 110" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M175 190 308 190" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M175 190 308 190" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M175 270 308 110" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M175 270 308 110" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<path d="M175 270 308 190" fill="none" stroke="#080b12" stroke-width="3.8"/><path d="M175 270 308 190" fill="none" stroke="#8293ad" stroke-width="1.5"/>
+<circle cx="42" cy="65" r="23" fill="url(#input)" stroke="#080b12" stroke-width="3.5"/><path d="M29 57Q35 48 45 49" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.7"/>
+<circle cx="42" cy="150" r="23" fill="url(#input)" stroke="#080b12" stroke-width="3.5"/><path d="M29 142Q35 133 45 134" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.7"/>
+<circle cx="42" cy="235" r="23" fill="url(#input)" stroke="#080b12" stroke-width="3.5"/><path d="M29 227Q35 218 45 219" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.7"/>
+<circle cx="175" cy="30" r="23" fill="url(#hidden)" stroke="#080b12" stroke-width="3.5"/><path d="M162 22Q168 13 178 14" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.7"/>
+<circle cx="175" cy="110" r="23" fill="url(#hidden)" stroke="#080b12" stroke-width="3.5"/><path d="M162 102Q168 93 178 94" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.7"/>
+<circle cx="175" cy="190" r="23" fill="url(#hidden)" stroke="#080b12" stroke-width="3.5"/><path d="M162 182Q168 173 178 174" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.7"/>
+<circle cx="175" cy="270" r="23" fill="url(#hidden)" stroke="#080b12" stroke-width="3.5"/><path d="M162 262Q168 253 178 254" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.7"/>
+<circle cx="308" cy="110" r="23" fill="url(#output)" stroke="#080b12" stroke-width="3.5"/><path d="M295 102Q301 93 311 94" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.7"/>
+<circle cx="308" cy="190" r="23" fill="url(#output)" stroke="#080b12" stroke-width="3.5"/><path d="M295 182Q301 173 311 174" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.7"/>
+</g></svg>

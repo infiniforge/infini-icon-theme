@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">NETWORK STORAGE</title>
+  <defs>
+    <linearGradient id="directory-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect x="49" y="53" width="30" height="25" rx="3" fill="url(#directory-light)" stroke="#18324a" stroke-width="3"/><path d="M55 60h18m-18 6h12M64 79v8M47 87h34m-34-4v8m34-8v8" fill="none" stroke="#18324a" stroke-width="3" stroke-linecap="round"/><circle cx="73" cy="72" r="2" fill="#87d9a7"/>
+</svg>
