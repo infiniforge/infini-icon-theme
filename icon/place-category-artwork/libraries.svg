@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14.75 40.625 239.625 192.75">
+<title>Libraries — books on a shelf</title>
+<desc>A varied row of cloth-bound book spines and a leaning volume on a short wooden shelf, with small classification labels. Independently drawn vector; Photographic form reference: https://www.fox35orlando.com/news/colorado-library-receives-returned-book-more-than-a-century-overdue-things-happen</desc>
+<defs><linearGradient id="shelf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c69a63" /><stop offset="1" stop-color="#93663e" /></linearGradient><linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fadb7" /><stop offset="1" stop-color="#3c697e" /></linearGradient><linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cb6f57" /><stop offset="1" stop-color="#8b3c36" /></linearGradient><linearGradient id="green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#94aa77" /><stop offset="1" stop-color="#546f52" /></linearGradient><linearGradient id="tan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2c68b" /><stop offset="1" stop-color="#b88b52" /></linearGradient><linearGradient id="plum" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#aa829b" /><stop offset="1" stop-color="#68506c" /></linearGradient></defs>
+<g stroke="#171a19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16 210H253V226H16Z" fill="url(#shelf)" />
+<path d="M17 225H251V232H17Z" fill="#6e4b34" />
+<rect x="24" y="59" width="30" height="151" rx="3" fill="url(#blue)" />
+<rect x="56" y="42" width="34" height="168" rx="3" fill="url(#red)" />
+<rect x="92" y="72" width="23" height="138" rx="2" fill="url(#tan)" />
+<rect x="117" y="49" width="35" height="161" rx="3" fill="url(#green)" />
+<rect x="154" y="64" width="25" height="146" rx="2" fill="url(#plum)" />
+<g transform="translate(26 -6.5) rotate(-13 214 208)"><rect x="190" y="62" width="28" height="148" rx="3" fill="url(#tan)" />
+<path d="M194 74H214M194 196H214" fill="none" stroke="#805b34" stroke-width="2" />
+<rect x="195" y="155" width="17" height="25" rx="1" fill="#f2e2b9" stroke-width=".8" />
+<path d="M199 162H208M199 168H207" fill="none" stroke="#867657" stroke-width="1" />
+</g>
+<path d="M29 71H49M29 198H49M62 56H84M62 194H84M122 62H147M122 198H147M158 77H175M158 198H175" fill="none" stroke="#e4c98d" stroke-width="2" />
+<path d="M32 86V137M65 74V122M125 78V126M98 88V131M160 93V139" fill="none" stroke="#f2dca9" stroke-width="1.5" />
+<g fill="#f2e9cd" stroke="#6e6a53" stroke-width=".8"><rect x="29" y="163" width="20" height="22" rx="1" /><rect x="63" y="153" width="20" height="29" rx="1" /><rect x="96" y="163" width="15" height="21" rx="1" /><rect x="124" y="151" width="21" height="30" rx="1" /><rect x="158" y="161" width="17" height="23" rx="1" /></g>
+<path d="M33 170H44M33 175H42M67 161H79M67 167H78M128 159H141M128 166H138M161 169H171M99 170H107" fill="none" stroke="#7b7863" stroke-width="1" />
+</g>
+</svg>

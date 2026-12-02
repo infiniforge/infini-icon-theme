@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3.875 15.875 248.25 223.5">
+<title>Entertainment — open theatre stage</title>
+<desc>Open red velvet theatre curtains with gold ties and scalloped valance frame an empty wooden stage under warm spotlights. Independently drawn vector; Photographic form reference: https://www.mnstate.edu/academics/colleges-schools/spa/strawhat/about</desc>
+<defs><linearGradient id="velvet" x1="0" y1="0" x2="1" y2=".7"><stop offset="0" stop-color="#eb4c48" /><stop offset="0.5" stop-color="#a62134" /><stop offset="1" stop-color="#5c1829" /></linearGradient><linearGradient id="valance" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d83c43" /><stop offset="1" stop-color="#8f1c31" /></linearGradient><linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b88b53" /><stop offset="1" stop-color="#754b32" /></linearGradient><linearGradient id="backdrop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#28292d" /><stop offset="1" stop-color="#111c23" /></linearGradient></defs>
+<g stroke="#171a19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 26H242V222H14Z" fill="url(#backdrop)" />
+<path d="M13 189H243L251 229H5Z" fill="url(#wood)" />
+<path d="M8 228H248V238H8Z" fill="#785035" />
+<path d="M39 193 31 228M80 193 76 228M125 193V228M171 193 177 228M213 193 225 228M11 214H246" fill="none" stroke="#69482f" stroke-width="1.2" />
+<path d="M79 51 43 204 146 204Z" fill="#ffd695" fill-opacity=".15" stroke="none" />
+<path d="M177 51 111 204 211 204Z" fill="#ffca7e" fill-opacity=".17" stroke="none" />
+<ellipse cx="95" cy="203" rx="44" ry="7" fill="#f2c575" fill-opacity=".22" stroke="none" />
+<ellipse cx="164" cy="203" rx="44" ry="7" fill="#f2c575" fill-opacity=".22" stroke="none" />
+<path d="M14 29H81C77 80 60 116 42 133L51 210H14Z" fill="url(#velvet)" />
+<path d="M242 29H175C179 80 196 116 214 133L205 210H242Z" fill="url(#velvet)" />
+<path d="M25 42V199M39 44Q42 95 33 121L39 203M57 44Q60 94 42 125M231 42V199M217 44Q214 95 223 121L217 203M199 44Q196 94 214 125" fill="none" stroke="#f26a52" stroke-width="1.6" />
+<path d="M16 125 43 130 45 139 16 135ZM240 125 213 130 211 139 240 135Z" fill="#d9ad58" stroke-width="1.3" />
+<path d="M12 19H244V42Q214 65 180 43Q154 65 128 44Q103 65 76 43Q41 66 12 42Z" fill="url(#valance)" />
+<path d="M14 40Q43 60 76 41Q102 60 128 42Q154 60 180 41Q215 60 242 40" fill="none" stroke="#e6b76b" stroke-width="1.5" />
+<path d="M11 17H245V25H11Z" fill="#6e4333" />
+<g fill="#454846" stroke-width="1.3"><path d="M72 40 82 43 79 55 68 52Z" /><path d="M174 43 184 40 188 52 177 55Z" /></g>
+<path d="M69 53 78 56M178 56 187 53" fill="none" stroke="#ffdf9d" stroke-width="2.2" />
+</g>
+</svg>

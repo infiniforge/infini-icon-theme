@@ -7,12 +7,12 @@
       <stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/>
     </linearGradient>
   </defs>
-  <defs xmlns="http://www.w3.org/2000/svg"><linearGradient id="speaker" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#75d7b5" /><stop offset="1" stop-color="#218e79" /></linearGradient><linearGradient id="sound" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#377d6e" /><stop offset="1" stop-color="#205c56" /></linearGradient></defs>
-  <path xmlns="http://www.w3.org/2000/svg" d="M23 49h22l27-21v72L45 79H23z" fill="url(#speaker)" stroke="#000000" stroke-width="4" stroke-linejoin="round" />
-  <path xmlns="http://www.w3.org/2000/svg" d="M84 47q17 17 0 34M96 36q28 28 0 56" fill="none" stroke="url(#sound)" stroke-width="4.5" stroke-linecap="round" />
-  <path xmlns="http://www.w3.org/2000/svg" d="M30 55h13l19-15" fill="none" stroke="#e5fff4" stroke-width="2.5" stroke-linecap="round" opacity=".9" />
+  <g data-composition="base" transform="matrix(1.4027397 0 0 1.4027397 -29.457534 -25.775342)"><g xmlns="http://www.w3.org/2000/svg" data-overlay-artwork="original" opacity="1"><g><defs><linearGradient id="icon-base-speaker" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#75d7b5" /><stop offset="1" stop-color="#218e79" /></linearGradient><linearGradient id="icon-base-sound" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#377d6e" /><stop offset="1" stop-color="#205c56" /></linearGradient></defs>
+  <path d="M23 49h22l27-21v72L45 79H23z" fill="url(#icon-base-speaker)" stroke="#000000" stroke-width="4" stroke-linejoin="round" />
+  <path d="M84 47q17 17 0 34M96 36q28 28 0 56" fill="none" stroke="url(#icon-base-sound)" stroke-width="4.5" stroke-linecap="round" />
+  <path d="M30 55h13l19-15" fill="none" stroke="#e5fff4" stroke-width="2.5" stroke-linecap="round" opacity=".9" />
+</g></g></g>
 
-  
-  <rect x="5" y="96" width="118" height="27" rx="8" fill="#3d7373" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="64" y="115" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700">PLS</text>
+  <rect x="0.75" y="100.75" width="126.5" height="26.5" rx="8" fill="#3d7373" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5"/>
+  <text x="64" y="120" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700">PLS</text>
 </svg>

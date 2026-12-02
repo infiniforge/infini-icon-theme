@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12.5 10.625 231 222.75">
+<title>Home — white tiled-roof cottage</title>
+<desc>A welcoming white cottage with a terracotta pitched roof, chimney, framed blue windows and a green front door. Independently drawn vector; Photographic form reference: https://www.sykescottages.co.uk/cottage/North-York-Moors-Coast-Richmond/Appletree-Cottage-1117841.html</desc>
+<defs><linearGradient id="plaster" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8e6" /><stop offset="1" stop-color="#dfdcc6" /></linearGradient><linearGradient id="sidewall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8d3bd" /><stop offset="1" stop-color="#b7bba8" /></linearGradient><linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d88758" /><stop offset="1" stop-color="#a74d35" /></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#aacdd0" /><stop offset="1" stop-color="#5c9aa9" /></linearGradient><linearGradient id="door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#729a92" /><stop offset="1" stop-color="#3b706c" /></linearGradient></defs>
+<g stroke="#171a19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M180 15H197V72H180Z" fill="#b07a54" /><path d="M177 12H200V20H177Z" fill="#726453" />
+<path d="M182 28H195M182 39H195" fill="none" stroke="#e4b08a" stroke-width="1" />
+<rect x="29" y="106" width="198" height="117" fill="url(#plaster)" />
+<path d="M24 222H232V232H24Z" fill="#b4aa90" />
+<path d="M14 111 51 45H205L242 111Z" fill="url(#tile)" />
+<path d="M42.5909 60H213.409" fill="none" stroke="#773f31" stroke-width="1.2" /><path d="M33.0606 77H222.939" fill="none" stroke="#773f31" stroke-width="1.2" /><path d="M23.5303 94H232.47" fill="none" stroke="#773f31" stroke-width="1.2" /><path d="M66.4 46L36.8 110" fill="none" stroke="#e7a275" stroke-width="1.1" /><path d="M81.8 46L59.6 110" fill="none" stroke="#e7a275" stroke-width="1.1" /><path d="M97.2 46L82.4 110" fill="none" stroke="#e7a275" stroke-width="1.1" /><path d="M112.6 46L105.2 110" fill="none" stroke="#e7a275" stroke-width="1.1" /><path d="M128 46L128 110" fill="none" stroke="#e7a275" stroke-width="1.1" /><path d="M143.4 46L150.8 110" fill="none" stroke="#e7a275" stroke-width="1.1" /><path d="M158.8 46L173.6 110" fill="none" stroke="#e7a275" stroke-width="1.1" /><path d="M174.2 46L196.4 110" fill="none" stroke="#e7a275" stroke-width="1.1" /><path d="M189.6 46L219.2 110" fill="none" stroke="#e7a275" stroke-width="1.1" /><path d="M51 45H205M14 111H242" fill="none" stroke="#e4a075" stroke-width="2.5" />
+<path d="M15 112H241V118H15Z" fill="#716052" />
+<rect x="47" y="140" width="39" height="46" fill="#ece7d0" />
+<rect x="52" y="145" width="29" height="36" fill="url(#glass)" stroke-width="1.1" />
+<path d="M66.5 145V181M52 163H81" fill="none" stroke="#faf5df" stroke-width="2" />
+<path d="M44 187H89V192H44Z" fill="#a5afa0" stroke-width="1.1" /><rect x="170" y="140" width="39" height="46" fill="#ece7d0" />
+<rect x="175" y="145" width="29" height="36" fill="url(#glass)" stroke-width="1.1" />
+<path d="M189.5 145V181M175 163H204" fill="none" stroke="#faf5df" stroke-width="2" />
+<path d="M167 187H212V192H167Z" fill="#a5afa0" stroke-width="1.1" /><rect x="108" y="134" width="40" height="88" fill="#f5eed8" />
+<rect x="114" y="140" width="28" height="82" fill="url(#door)" stroke-width="1.2" />
+<rect x="119" y="146" width="18" height="26" fill="url(#glass)" stroke="#d3e1d3" stroke-width="1" />
+<path d="M119 181H137V212H119Z" fill="none" stroke="#9ab9a1" stroke-width="1" />
+<circle cx="137" cy="178" r="1.7" fill="#dbc27d" stroke-width=".7" />
+<path d="M104 222H152V231H104Z" fill="#c3b89d" />
+<path d="M33 219Q24 210 29 203Q23 194 34 193Q40 183 47 193Q59 190 61 201Q72 207 62 219Z" fill="#6a9356" stroke-width="1.1" />
+<path d="M193 219Q184 210 189 203Q183 194 194 193Q200 183 207 193Q219 190 221 201Q232 207 222 219Z" fill="#6a9356" stroke-width="1.1" /></g></svg>

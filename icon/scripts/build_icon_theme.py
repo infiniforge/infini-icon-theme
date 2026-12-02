@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Package canonical theme artwork and CSV-driven place/category icon assets.
 
-Does not regenerate or replace source art. Outputs an importable directory/ZIP;
-Gradle requests assets and Kotlin under build/.
+Does not replace source art. Directory compositions use the current CSV artwork,
+not cached directory SVGs. Gradle requests assets and Kotlin under build/.
 """
 from pathlib import Path
 import csv
@@ -15,8 +15,10 @@ import json
 import html
 from collections import Counter
 import xml.etree.ElementTree as ET
-from icon_style import DEFAULT_APPEARANCE, DEFAULT_PALETTE, resolve_icon_style
-from generate_icons import DIRECTORIES, load_folder_overlay, svg_for
+from icon_style import DEFAULT_APPEARANCE, DEFAULT_PALETTE, resolve_icon_style, LABEL_RECT, LABEL_BASELINE
+from svg_artwork import svg_overlay, artwork_document
+from generate_icons import load_directory_marker, svg_for
+from artwork_catalog import load_artwork_catalog, preferred_sources, normalized_alias
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "default theme"
@@ -30,123 +32,7 @@ SVG_NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG_NS)
 
 
-def normalized_alias(value):
-    return re.sub(r"[^a-z0-9]+", "", value.lower())
-
-
-def svg_overlay(source, source_name, x, y, width, height, opacity):
-    root = ET.fromstring(source)
-    if root.tag.rsplit("}", 1)[-1] != "svg":
-        raise ValueError("root element is not svg")
-    raw_view_box = root.attrib.get("viewBox", "").replace(",", " ").split()
-    if len(raw_view_box) == 4:
-        vx, vy, vw, vh = (float(value) for value in raw_view_box)
-    else:
-        def dimension(name):
-            value = root.attrib.get(name, "128")
-            match = re.match(r"[0-9.]+", value)
-            return float(match.group(0)) if match else 128.0
-        vx = vy = 0.0
-        vw, vh = dimension("width"), dimension("height")
-    if vw <= 0 or vh <= 0:
-        raise ValueError("SVG has an empty viewBox")
-    scale = min(width / vw, height / vh)
-    tx = x + (width - vw * scale) / 2 - vx * scale
-    ty = y + (height - vh * scale) / 2 - vy * scale
-    prefix = "icon-" + re.sub(r"[^a-zA-Z0-9_-]+", "-", Path(source_name).stem) + "-"
-    id_map = {element.attrib["id"]: prefix + element.attrib["id"]
-              for element in root.iter() if element.attrib.get("id")}
-    for element in root.iter():
-        for key, value in list(element.attrib.items()):
-            if key == "id":
-                element.attrib[key] = id_map.get(value, value)
-                continue
-            value = re.sub(r"url\(#([^)]+)\)", lambda match: f"url(#{id_map.get(match.group(1), match.group(1))})", value)
-            if value.startswith("#"):
-                value = "#" + id_map.get(value[1:], value[1:])
-            element.attrib[key] = value
-        if element.text:
-            for old_id, new_id in id_map.items():
-                element.text = element.text.replace(f"#{old_id}", f"#{new_id}")
-    children = "".join(ET.tostring(child, encoding="unicode") for child in root)
-    return (f'<g opacity="{opacity}" stroke-opacity="1" '
-            f'transform="matrix({scale:.8g} 0 0 {scale:.8g} {tx:.8g} {ty:.8g})">'
-            f"{children}</g>")
-
-
-def load_custom_icons():
-    if not ICON_ALIAS_CSV.is_file():
-        print(f"WARNING: icon alias CSV is missing: {ICON_ALIAS_CSV}; custom artwork will be skipped.", flush=True)
-        return []
-    output = []
-    with ICON_ALIAS_CSV.open(encoding="utf-8-sig", newline="") as source:
-        reader = csv.reader(source)
-        header = next(reader, [])
-        if len(header) < 3:
-            print(f"WARNING: icon alias CSV has no directory/category columns: {ICON_ALIAS_CSV}; custom artwork will be skipped.", flush=True)
-            return []
-        for line, fields in enumerate(reader, 2):
-            if not fields or not fields[0].strip():
-                continue
-            filename = fields[0].strip()
-            if Path(filename).name != filename or not filename.lower().endswith(".svg"):
-                print(f"WARNING: invalid icon filename at {ICON_ALIAS_CSV}:{line}: {filename!r}; skipping.", flush=True)
-                continue
-            aliases = list(dict.fromkeys(normalized_alias(value.strip()) for value in fields[2:] if value.strip()))
-            if not aliases:
-                print(f"WARNING: no directory/category aliases at {ICON_ALIAS_CSV}:{line} for {filename}; skipping.", flush=True)
-                continue
-            corporate = ICON_SOURCE / "corporate" / filename
-            alternate = ICON_SOURCE / "corporate alternates" / filename
-            special = corporate.exists() or alternate.exists()
-            place_path = corporate if special else ICON_SOURCE / filename
-            category_path = alternate if special else ICON_SOURCE / filename
-            place_data = None
-            category_data = None
-
-            def read_artwork(path, kind):
-                if not path.is_file():
-                    print(f"WARNING: missing icon artwork {path}; skipping its {kind} aliases and continuing with normal fallbacks.", flush=True)
-                    return None
-                try:
-                    data = path.read_bytes()
-                    ET.fromstring(data)
-                    return data
-                except Exception as error:
-                    print(f"WARNING: unusable icon artwork {path} ({error}); skipping its {kind} aliases and continuing with normal fallbacks.", flush=True)
-                    return None
-
-            if special:
-                place_data = read_artwork(place_path, "place")
-                category_data = read_artwork(category_path, "category/release")
-            else:
-                shared_path = place_path
-                folder_overlay_fallback = ICON_SOURCE / "folder-overlays" / filename
-                if not shared_path.is_file() and folder_overlay_fallback.is_file():
-                    print(
-                        f"INFO: using matching folder overlay {folder_overlay_fallback} "
-                        f"for missing place/category artwork {shared_path}.",
-                        flush=True,
-                    )
-                    shared_path = folder_overlay_fallback
-                shared_data = read_artwork(shared_path, "place/category")
-                place_data = category_data = shared_data
-            output.append({
-                "filename": filename,
-                "description": fields[1].strip() if len(fields) > 1 else "",
-                "aliases": aliases,
-                "special": special,
-                "place_data": place_data,
-                "category_data": category_data,
-                "architecture": not special and bool(re.search(
-                    r"controller|joystick|handheld|computer|gamepad|keyboard|crt|game\s*&\s*watch|memory[ -]card|gaming phone|interactive multiplayer|original .*unit|original .*model|chassis|cassette|nintendo|sega|sony|microsoft|atari|commodore|sinclair|neo.?geo|wonderswan|watara|coleco|mattel|magnavox|panasonic|philips|amstrad|acorn|tandy|game ?park|panic playdate|valve",
-                    (filename + " " + (fields[1] if len(fields) > 1 else "")).lower())),
-            })
-    return output
-
-
-
-def load_file_icon_overrides(base_source: Path = BASE_SOURCE):
+def load_file_icon_overrides(base_source: Path = BASE_SOURCE, artwork_source: Path = ICON_SOURCE):
     """Load explicit base/overlay associations for MIME types and extensions."""
     if not FILE_ICON_OVERRIDES.is_file():
         print(f"WARNING: file icon overrides are missing: {FILE_ICON_OVERRIDES}; using normal theme assignments.", flush=True)
@@ -200,7 +86,7 @@ def load_file_icon_overrides(base_source: Path = BASE_SOURCE):
                 if relative.is_absolute() or ".." in relative.parts:
                     print(f"WARNING: invalid overlay path at {FILE_ICON_OVERRIDES}:{line}: {overlay_value!r}; using base only.", flush=True)
                 else:
-                    candidate = ICON_SOURCE / relative
+                    candidate = artwork_source / relative
                     if not candidate.is_file():
                         if overlay_value not in reported_missing_art:
                             print(f"WARNING: missing file icon overlay {candidate}; using the base icon and continuing.", flush=True)
@@ -234,6 +120,8 @@ def main(argv=None):
                         help="Theme metadata and SVG source directory")
     parser.add_argument("--base-source", type=Path, default=BASE_SOURCE,
                         help="SVG pictogram base directory")
+    parser.add_argument("--artwork-dir", type=Path, default=ICON_SOURCE,
+                        help="Unified place/category source directory containing the alias CSV")
     parser.add_argument("--theme-id", default=THEME_ID,
                         help="Freedesktop theme ID for this package")
     parser.add_argument("--theme-name", default="InfiniFolder Default",
@@ -260,6 +148,14 @@ def main(argv=None):
     overlay_output_dir = (args.overlays_dir if args.overlays_dir else
                           args.assets_dir.parent / "generated-overlays" if args.assets_dir else
                           ROOT / "exports" / "generated-overlays")
+    base_output_dir = overlay_output_dir.parent / "generated-bases"
+    category_output_dir = overlay_output_dir.parent / "generated-categories"
+    for output in (base_output_dir, category_output_dir):
+        output.mkdir(parents=True, exist_ok=True)
+        for previous in output.glob("*.svg"):
+            previous.unlink()
+    for path in base_source.glob("*.svg"):
+        (base_output_dir / path.name).write_bytes(artwork_document(path.read_bytes(), path.name, style=style))
     overlay_output_dir.mkdir(parents=True, exist_ok=True)
     for previous in overlay_output_dir.glob("*.svg"):
         previous.unlink()
@@ -305,16 +201,43 @@ def main(argv=None):
         if replace or name not in aliases:
             aliases[name] = filename
 
+    custom_rows = load_artwork_catalog(args.artwork_dir)
+    directory_sources = preferred_sources(custom_rows)
+    directory_provenance = {}
     for row in rows:
         name = row["filename"]
         if Path(name).name != name or not name.endswith(".svg"):
             raise ValueError(f"Invalid artwork filename: {name}")
-        artwork[name] = (theme_source / "svg" / name).read_bytes()
+        role = row["identifier"].removeprefix("directory:")
+        source = directory_sources.get(normalized_alias(role))
+        if row["category"] == "directory_type" and (source is not None or role == "directory"):
+            # Legacy names such as directory-music are public aliases too.
+            # Compose them here so Gradle never depends on a prior manual
+            # generate_icons.py run to replace an old outline overlay.
+            base_name = Path(row["base_artwork"]).name
+            base_data = (base_source / base_name).read_bytes()
+            if role == "directory":
+                artwork[name] = artwork_document(base_data, base_name, style=style)
+            else:
+                marker = load_directory_marker(role, directory_sources, style=style)
+                artwork[name] = svg_for(row, base_data.decode("utf-8-sig"),
+                                        row["display_label"], marker, style=style).encode("utf-8")
+                directory_provenance[row["identifier"]] = {
+                    "filename": name,
+                    "source": source["filename"],
+                    "source_sha256": hashlib.sha256(source["place_data"]).hexdigest(),
+                    "base": base_name,
+                    "base_sha256": hashlib.sha256(base_data).hexdigest(),
+                }
+        else:
+            # Preserve reviewed file/URI artwork and custom directory artwork
+            # without an available CSV replacement, including missing-source
+            # fallbacks. This does not change type detection or assignments.
+            artwork[name] = (theme_source / "svg" / name).read_bytes()
         if not artwork[name]:
             raise ValueError(f"Empty artwork: {name}")
 
-    custom_rows = load_custom_icons()
-    file_overrides = load_file_icon_overrides(base_source)
+    file_overrides = load_file_icon_overrides(base_source, args.artwork_dir)
     cdrom_base_path = base_source / "cdrom.svg"
     if cdrom_base_path.is_file():
         artwork["base-fallback-cdrom.svg"] = cdrom_base_path.read_bytes()
@@ -322,18 +245,15 @@ def main(argv=None):
         alias("base-fallback-cdrom", "base-fallback-cdrom.svg")
     custom_directory_icons = {}
     custom_category_icons = {}
-    folder_overlay_dir = ICON_SOURCE / "folder-overlays"
-    folder_overlay_roles = {
-        normalized_alias(path.stem): re.sub(r"[^a-z0-9]+", "-", path.stem.lower()).strip("-")
-        for path in folder_overlay_dir.glob("*.svg")
-    }
     folder_base = (base_source / "folder.svg").read_text(encoding="utf-8")
+    overlay_size = 128.0 * style.overlay_scale
+    overlay_inset = (128.0 - overlay_size) / 2
     for custom in custom_rows:
         stem = normalized_alias(Path(custom["filename"]).stem) or "icon"
         if custom["place_data"] is not None:
             place_name = f"generated-place-{stem}.svg"
             overlay_name = f"place-{stem}.svg"
-            marker = svg_overlay(custom["place_data"], custom["filename"], 43, 40, 42, 42, f"{style.place_overlay_opacity:.4g}")
+            marker = svg_overlay(custom["place_data"], custom["filename"], overlay_inset, overlay_inset, overlay_size, overlay_size, style=style)
             write_overlay_source(overlay_name, marker)
             artwork[place_name] = svg_for({"category": "directory_type", "identifier": f"directory:{stem}"},
                                           folder_base, stem.upper(), marker, style=style).encode("utf-8")
@@ -342,12 +262,12 @@ def main(argv=None):
             custom["place_artwork"] = None
         if custom["category_data"] is not None:
             category_name = f"generated-category-{stem}.svg"
-            artwork[category_name] = custom["category_data"]
+            artwork[category_name] = artwork_document(custom["category_data"], custom["filename"], category=True, style=style)
             custom["category_artwork"] = category_name
             if custom["category_data"] != custom["place_data"]:
                 category_marker = svg_overlay(
                     custom["category_data"], f"category-{custom['filename']}",
-                    43, 40, 42, 42, f"{style.category_overlay_opacity:.4g}",
+                    overlay_inset, overlay_inset, overlay_size, overlay_size, style=style,
                 )
                 write_overlay_source(f"category-{stem}.svg", category_marker)
         else:
@@ -438,69 +358,38 @@ def main(argv=None):
         for name in names:
             alias(name, filename, replace=True)
 
-    # Every built-in folder badge also has a category icon. Iterate the source
-    # directory so added badge artwork automatically gets both logical icons.
-    registered_labels = dict(DIRECTORIES)
-    source_overlay_paths = sorted(folder_overlay_dir.glob("*.svg"))
-    source_roles = {path.stem for path in source_overlay_paths}
-    for missing_role in sorted(set(registered_labels) - source_roles):
-        print(f"WARNING: missing folder overlay {folder_overlay_dir / (missing_role + '.svg')}; its category and folder badge will use normal fallbacks.", flush=True)
-    for source_overlay_path in source_overlay_paths:
-        role = source_overlay_path.stem
-        role_key = normalized_alias(role)
-        role_slug = re.sub(r"[^a-z0-9]+", "-", role.lower()).strip("-") or "badge"
-        label = registered_labels.get(role, role.replace("-", " ").upper())
-        try:
-            source_overlay = source_overlay_path.read_bytes()
-            ET.fromstring(source_overlay)
-            marker = load_folder_overlay(role, opacity=style.folder_overlay_opacity, overlay_dir=folder_overlay_dir)
-        except Exception as error:
-            print(f"WARNING: unusable folder overlay {source_overlay_path} ({error}); category and folder badge will use normal fallbacks.", flush=True)
-            continue
-        category_name = f"generated-folder-category-{role_slug}.svg"
-        artwork[category_name] = source_overlay
-        category_logical = f"category-{role_slug}"
-        alias(category_logical, category_name, replace=True)
-        custom_category_icons[role_key] = category_logical
-        # Preserve a unique category alias even when a CSV category has the
-        # same short name, such as media, music, books, or camera.
-        badge_logical = f"category-folder-{role_slug}"
-        alias(badge_logical, category_name, replace=True)
-        custom_category_icons[f"folder{role_key}"] = badge_logical
-
-        write_overlay_source(f"folder-{role_slug}.svg", marker, include_directory_gradient=True)
-        generated_name = f"generated-folder-overlay-{role_slug}.svg"
-        artwork[generated_name] = svg_for(
-            {"category": "directory_type", "identifier": f"directory:{role_slug}"},
-            folder_base, label, marker, style=style,
-        ).encode("utf-8")
-        logical_names = [f"folder-{role_slug}", *groups.get(f"directory-{role}.svg", [])]
-        for name in logical_names:
-            alias(name, generated_name, replace=True)
-
-    # The source CSV drives raw category art and translucent place/folder art.
+    # All sources share this pass. Missing preferred art falls through to a
+    # later available CSV row; ordinary and outline artwork have no special path.
+    role_names = {
+        normalized_alias(row["identifier"].removeprefix("directory:")):
+            row["identifier"].removeprefix("directory:")
+        for row in rows if row["category"] == "directory_type"
+    }
+    for kind, field, prefix, registry in (
+        ("place_data", "place_artwork", "folder-", custom_directory_icons),
+        ("category_data", "category_artwork", "category-", custom_category_icons),
+    ):
+        for name, custom in preferred_sources(custom_rows, kind).items():
+            logical = prefix + role_names.get(name, name)
+            alias(logical, custom[field], replace=True)
+            registry[name] = logical
+            # Replace freedesktop names such as user-home with the same source.
+            if kind == "place_data" and name in role_names:
+                for legacy_name in groups.get(f"directory-{role_names[name]}.svg", []):
+                    alias(legacy_name, custom[field], replace=True)
+            if kind == "category_data" and custom["special"]:
+                alias("release-" + name, custom[field], replace=True)
+    # Explicit artwork aliases keep every source addressable, including alternates.
     for custom in custom_rows:
-        for name in custom["aliases"]:
-            if custom["place_artwork"] is not None:
-                # Registered folder roles have dedicated, full-size badge SVGs.
-                # Keep those aliases intact; custom CSV art is for additional
-                # place aliases, where it is rendered at the smaller place scale.
-                folder_role = folder_overlay_roles.get(name)
-                logical = "folder-" + (folder_role or name)
-                if folder_role is None:
-                    alias(logical, custom["place_artwork"], replace=True)
-                custom_directory_icons[name] = logical
-            if custom["category_artwork"] is not None:
-                logical = "category-" + name
-                alias(logical, custom["category_artwork"], replace=True)
-                custom_category_icons[name] = logical
-                if custom["special"]:
-                    alias("release-" + name, custom["category_artwork"], replace=True)
-        if custom["category_artwork"] is not None:
-            unique_key = "artwork" + normalized_alias(Path(custom["filename"]).stem)
-            unique_logical = "category-artwork-" + normalized_alias(Path(custom["filename"]).stem)
-            alias(unique_logical, custom["category_artwork"], replace=True)
-            custom_category_icons[unique_key] = unique_logical
+        stem = normalized_alias(Path(custom["filename"]).stem)
+        for field, prefix, registry in (
+            ("place_artwork", "folder-", custom_directory_icons),
+            ("category_artwork", "category-", custom_category_icons),
+        ):
+            if custom[field] is not None:
+                logical = prefix + "artwork-" + stem
+                alias(logical, custom[field], replace=True)
+                registry["artwork" + stem] = logical
 
     # Explicit CSV overrides compose a base icon with an optional architecture
     # badge. Ambiguous extensions defer to detector-resolved MIME artwork.
@@ -523,14 +412,14 @@ def main(argv=None):
             continue
         marker = ""
         if override["overlay_data"] is not None:
-            overlay_size = min(128.0 * style.file_overlay_scale, 96.0)
+            overlay_size = 128.0 * style.file_overlay_scale
             overlay_x = (128.0 - overlay_size) / 2
-            overlay_y = (96.0 - overlay_size) / 2
+            overlay_y = (128.0 - overlay_size) / 2
             marker = svg_overlay(
                 override["overlay_data"],
                 override["overlay_path"].name,
                 overlay_x, overlay_y, overlay_size, overlay_size,
-                f"{style.file_overlay_opacity:.4g}",
+                style=style,
             )
             overlay_key = normalized_alias(match_value.replace("/", "-"))
             overlay_filename = f"file-{match_type}-{overlay_key}.svg"
@@ -577,9 +466,16 @@ MinSize=16
 MaxSize=1024
 """
     files = {"index.theme": index.encode(), "metadata.csv": (theme_source / "metadata.csv").read_bytes()}
+    # Included in the content revision below: updated builds install into a new
+    # bundled-theme directory rather than reusing an earlier extracted package.
+    files["directory-artwork.json"] = (json.dumps(
+        {"version": 1, "directories": directory_provenance},
+        sort_keys=True, indent=2,
+    ) + "\n").encode("utf-8")
     symlink_entries = set()
-    if ICON_ALIAS_CSV.is_file():
-        files["icon/place-category-artwork/icon_directory_aliases_regional.csv"] = ICON_ALIAS_CSV.read_bytes()
+    alias_csv = args.artwork_dir / ICON_ALIAS_CSV.name
+    if alias_csv.is_file():
+        files["icon/place-category-artwork/icon_directory_aliases_regional.csv"] = alias_csv.read_bytes()
     if FILE_ICON_OVERRIDES.is_file():
         files["icon/file-icon-overrides.csv"] = FILE_ICON_OVERRIDES.read_bytes()
     if args.compact_aliases:
@@ -591,6 +487,9 @@ MaxSize=1024
             symlink_entries.add(link_name)
     else:
         files.update({f"scalable/{name}.svg": artwork[filename] for name, filename in aliases.items()})
+    for filename, data in artwork.items():
+        if filename.startswith(("generated-category-", "generated-folder-category-")):
+            (category_output_dir / filename).write_bytes(data)
     revision = hashlib.sha256()
     for name, data in sorted(files.items()):
         revision.update(name.encode() + b"\0" + hashlib.sha256(data).digest())
@@ -631,17 +530,19 @@ MaxSize=1024
     custom_place_source = ",\n".join(f'        {json.dumps(name)} to {json.dumps(icon)}'
                                            for name, icon in sorted(custom_directory_icons.items()))
     if not args.no_layout:
-        (theme_source / "index.theme").write_text(index, encoding="utf-8")
-        # Aliases are standard theme filenames, not a second copy of the art.
-        # ZIP exports below dereference them, so imports also work without symlinks.
-        scalable = theme_source / "scalable"
-        if scalable.exists():
-            if scalable.is_symlink():
-                raise ValueError("Generated scalable directory must not be a symlink")
-            shutil.rmtree(scalable)
-        scalable.mkdir()
-        for name, filename in sorted(aliases.items()):
-            (scalable / f"{name}.svg").symlink_to(Path("../svg") / filename)
+        layout_root = asset.parent / theme_id
+        if layout_root.is_symlink():
+            raise ValueError("Generated theme directory must not be a symlink")
+        if layout_root.exists():
+            shutil.rmtree(layout_root)
+        layout_root.mkdir(parents=True)
+        for name, data in sorted(files.items()):
+            target = layout_root / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            if name in symlink_entries:
+                target.symlink_to(data.decode("utf-8"))
+            else:
+                target.write_bytes(data)
     asset.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(asset, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
         for name, data in sorted(files.items(), key=lambda item: (item[0] != "index.theme", item[0])):
@@ -662,7 +563,9 @@ internal object BundledDefaultThemeInfo {{
     const val ID = {kotlin_theme_id}
     const val PREFERENCE_ID = "builtin:{theme_id}"
     const val NAME = {kotlin_theme_name}
-    const val REVISION = "{version}"
+    // Read through a getter: inlined constants can leave incremental consumers
+    // using an old extraction/cache key after only generated artwork changes.
+    val CONTENT_REVISION: String get() = "{version}"
     val EXTENSION_MIME_TYPES = mapOf(
 {extension_source}
     )
@@ -702,7 +605,7 @@ internal object BundledDefaultThemeInfo {{
             base_path = base_source / f"{name}.svg"
             if not base_path.is_file():
                 raise ValueError(f"Missing base artwork for generated fallback: {base_path}")
-            base_content[name] = base_path.read_text(encoding="utf-8-sig")
+            base_content[name] = (base_output_dir / f"{name}.svg").read_text(encoding="utf-8-sig")
         base_source = ",\n".join(
             f'        {kotlin_string(name)} to {kotlin_string(source)}'
             for name, source in sorted(base_content.items())
@@ -736,6 +639,12 @@ internal object BundledDefaultThemeInfo {{
 internal object BundledIconStyle {{
     const val APPEARANCE = "{style.appearance}"
     const val PALETTE = "{style.palette}"
+    const val LABEL_LEFT = {LABEL_RECT[0]:g}f
+    const val LABEL_TOP = {LABEL_RECT[1]:g}f
+    const val LABEL_RIGHT = {LABEL_RECT[0] + LABEL_RECT[2]:g}f
+    const val LABEL_BOTTOM = {LABEL_RECT[1] + LABEL_RECT[3]:g}f
+    const val LABEL_BASELINE = {LABEL_BASELINE:.1f}f
+    const val LABEL_STROKE_ALPHA = {round(style.overlay_outline_opacity * 255)}
     val BASE_SVGS = mapOf(
 {base_source}
     )

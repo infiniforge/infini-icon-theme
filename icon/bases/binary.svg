@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="13.25 15.25 101.5 80.75" data-composition-center="64 51.5" width="512" height="512">
   <defs>
     <linearGradient id="bezel" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#40515c"/><stop offset="1" stop-color="#1d2b34"/></linearGradient>
     <linearGradient id="screen" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#10251c"/><stop offset="1" stop-color="#050c09"/></linearGradient>

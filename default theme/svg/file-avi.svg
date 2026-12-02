@@ -7,12 +7,12 @@
       <stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/>
     </linearGradient>
   </defs>
-  <defs xmlns="http://www.w3.org/2000/svg"><linearGradient id="screen" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#b9dfff" /><stop offset="1" stop-color="#789fea" /></linearGradient></defs>
-  <rect xmlns="http://www.w3.org/2000/svg" x="15" y="25" width="98" height="70" rx="14" fill="url(#screen)" stroke="#000000" stroke-width="3.5" />
-  <path xmlns="http://www.w3.org/2000/svg" d="m54 43 29 17-29 17z" fill="#fff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
-  <path xmlns="http://www.w3.org/2000/svg" d="M25 34h18" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".8" />
+  <g data-composition="base" transform="matrix(1.2610837 0 0 1.2610837 -16.70936 -11.665025)"><g xmlns="http://www.w3.org/2000/svg" data-overlay-artwork="original" opacity="1"><g><defs><linearGradient id="icon-base-screen" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#b9dfff" /><stop offset="1" stop-color="#789fea" /></linearGradient></defs>
+  <rect x="15" y="25" width="98" height="70" rx="14" fill="url(#icon-base-screen)" stroke="#000000" stroke-width="3.5" />
+  <path d="m54 43 29 17-29 17z" fill="#fff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+  <path d="M25 34h18" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".8" />
+</g></g></g>
 
-  
-  <rect x="5" y="96" width="118" height="27" rx="8" fill="#8a4690" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="64" y="115" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700">AVI</text>
+  <rect x="0.75" y="100.75" width="126.5" height="26.5" rx="8" fill="#8a4690" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5"/>
+  <text x="64" y="120" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700">AVI</text>
 </svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="48.125 32.375 191.25 204"><title>Role-playing games — sword, shield and die</title><desc>A fantasy sword and metal-rimmed kite shield beside a small faceted twenty-sided die. Independently drawn vector; photographic form reference: https://www.celticwebmerchant.com/en/products/strengthened-norman-shield</desc><defs><linearGradient id="shield" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#93b9ad"/><stop offset="1" stop-color="#507e77"/></linearGradient><linearGradient id="metal" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#f0eee0"/><stop offset="1" stop-color="#a9b6ad"/></linearGradient><linearGradient id="leather" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#b98b61"/><stop offset="1" stop-color="#74513b"/></linearGradient><linearGradient id="die" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#edd099"/><stop offset="1" stop-color="#bb955e"/></linearGradient></defs><g stroke="#171a19" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M84 51Q140 32 198 51L192 137Q178 188 140 222Q101 191 90 137Z" fill="url(#metal)"/>
+<path d="M94 59Q140 43 188 59L182 134Q170 175 140 207Q110 178 100 134Z" fill="url(#shield)" stroke-width="1.5"/>
+<path d="M140 49V203M100 101H184" fill="none" stroke="#c0cdb6" stroke-width="4"/>
+<circle cx="140" cy="102" r="17" fill="url(#metal)" stroke-width="1.4"/>
+<circle cx="140" cy="102" r="10" fill="#b8c4b6" stroke-width="1"/>
+<g transform="translate(105 130) rotate(33)">
+<path d="M-7-84 0-115 7-84V24H-7Z" fill="url(#metal)"/>
+<path d="M0-89V20" fill="none" stroke="#7b9389" stroke-width="1.1"/>
+<path d="M-29 25Q0 16 29 25L26 35Q0 29-26 35Z" fill="url(#metal)"/>
+<rect x="-6" y="35" width="12" height="45" fill="url(#leather)"/>
+<path d="M-5 43 5 48M-5 54 5 59M-5 65 5 70" fill="none" stroke="#d9b27e" stroke-width="1.1"/>
+<path d="M0 80 9 88 0 98-9 88Z" fill="url(#metal)"/>
+</g>
+<path d="M210 172 238 188V219L210 235 182 219V188Z" fill="url(#die)"/>
+<path d="M210 184 226 214H194Z" fill="#e6c58b" stroke-width="1.2"/>
+<path d="M210 172V184M238 188 226 214M238 219 226 214M210 235 226 214M210 235 194 214M182 219 194 214M182 188 194 214" fill="none" stroke="#8d7850" stroke-width="1.1"/>
+<text x="210" y="209" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="11" fill="#574e3c" stroke="none">20</text></g></svg>

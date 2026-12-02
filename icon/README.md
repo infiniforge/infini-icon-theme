@@ -22,22 +22,25 @@ current artwork unchanged and does not add light/dark variants. Future profiles
 can be registered in scripts/icon_style.py; both icon generators consume the
 same resolved style values for SVG output and Kotlin fallback metadata.
 
+The [pipeline guide](PIPELINE.md) defines fitting, crop maintenance, alpha values,
+category output and generated artifact directories.
+
 ## Regenerate icons
 
 Edit a base SVG in `bases/`, then run:
 
 ```sh
-python3 scripts/generate_icons.py
+python3 scripts/generate_icons.py --from-metadata
 ```
 
-The generator reads `../supported-types.csv` and creates SVGs for every `file_type`
+The generator reads reviewed `../default theme/metadata.csv` and creates SVGs for every `file_type`
 and `uri_type` row under `../default theme/svg/`, plus a generic folder and common directory
 icons for Home, Desktop, Documents, Images/Pictures, Videos/Movies, Audio/Music,
 eBooks, Downloads, Archives, Apps, Camera/DCIM, Screenshots, Podcasts, Recordings,
 Ringtones, Notifications, Alarms, Wallpapers, Fonts, Themes, Templates, Shared,
 Public, Cloud, Offline, Recent, Temporary, Contacts, Calendar, Favorites, Projects,
 Backups, Trash, and the generic folder.
-The Android directory has its own robot silhouette stamp at 50% opacity.
+The Android directory has its own robot silhouette stamp at 85% opacity with a white outline.
 The folder base stays fully opaque.
 Media and Multimedia share a video/music stamp. Books shares the eBooks stamp;
 Audiobooks uses a book with headphones. These folder names match regardless of case.
@@ -49,8 +52,8 @@ MIME types and inventory details remain in `../default theme/metadata.csv`.
 The theme packager generates folder-name recognition from every `directory_type`
 row, so Ringtones, Notifications and the other declared roles reach their artwork
 in listings. Logical names are `folder-<role>` (for example `folder-ringtones`).
-Music/Audio and Movies/Videos keep their individual artwork instead of sharing
-an alias that hides one of the supplied stamps. Existing standard theme aliases
+CSV alias order determines the preferred artwork; explicit artwork aliases
+keep alternate sources available. Existing standard theme aliases
 and plain-folder fallbacks remain available.
 The generic folder uses the plain folder base. The artwork is built from original,
 hand-authored SVG paths and shapes. Regeneration replaces source art and refreshes
@@ -59,13 +62,13 @@ The build also compiles the canonical base SVGs and artwork associations into th
 app, so runtime fallback icons use these bases without file or network reads.
 After editing the palette or generator bases, regenerate the source icons.
 
-The pictogram bases in `bases/` are checked-in source artwork. The standalone
-folder badge SVGs in `place-category-artwork/folder-overlays/` are read directly
-by `scripts/build_icon_theme.py` when the app theme is packaged. The build emits
-scaled, 50%-opacity intermediates under
-`ui-android/build/generated/default-icon-theme/generated-overlays/` and creates
-both folder and category icons from each badge. Edits to those files do not
-require regenerating the default theme source files.
+The pictogram bases in `bases/` are checked-in source artwork. All ordinary
+folder/place/category marks live together in `place-category-artwork/` and use its
+CSV through the shared `scripts/artwork_catalog.py` reader. The first available
+source claims an alias; explicit outline variants remain addressable, with no
+separate folder-source workflow. New draft images are never searched by builds.
+Folder intermediates use 60% total size, file stamps 75%, at 85% artwork alpha
+with a 50%-alpha white outline. Categories use the same source at full size.
 
 `base-assignments.csv` stores a reviewed base-icon assignment for every file type,
 including its MIME type, inventory notes, source paths, and assignment rationale.
@@ -85,7 +88,7 @@ python3 scripts/generate_icons.py --directories-only
 
 This preserves existing file/URI/base artwork and custom directory rows while
 updating the generator's directory roles. It is useful when changing stamps
-without changing reviewed file assignments. The import layout and ZIP are rebuilt.
+without changing reviewed file assignments. The ZIP is rebuilt while the existing source alias layout is retained.
 The new storage roles and theme override keys are documented in the
 [default theme](../default%20theme/README.md#storage-and-application-locations).
 
@@ -113,17 +116,14 @@ fallback metadata.
 
 ## Place, category, and emulator artwork
 
-`place-category-artwork/` contains CSV-indexed source SVGs used by
-`scripts/build_icon_theme.py`. It creates raw `category-<alias>` icons and
-50%-opacity `folder-<alias>` overlays. Matching registered binary or disk ROM
-formats receive a reduced architecture stamp. Company variants in `corporate/`
-serve place overlays; `corporate alternates/` supplies category and release art.
-When CSV artwork is absent, a matching `folder-overlays/` SVG supplies its folder
-and category aliases. Aliases matching a registered folder role always retain that
-role's full-size folder badge; extra CSV place aliases use the smaller 50%-opacity
-place artwork. If neither source exists, packaging logs the missing file and keeps
-the normal fallback. Draft files remain in
-`place-category-artwork/drafts/` and are ignored by the packager.
+`place-category-artwork/` contains one CSV catalog for both folder/place and
+category images. Existing outline marks were moved into that directory; conflicting
+filenames use `-outline.svg` without replacing original artwork or proposals.
+First-available CSV priority supplies fallback sources, and explicit
+`folder-artwork-<stem>`/`category-artwork-<stem>` aliases preserve every variant.
+Company variants in `corporate/` and `corporate alternates/` retain their explicit
+place versus category/release distinction. Draft work stays in `drafts/`, twelve
+icons per review batch, and never enters production implicitly.
 
 ## Prepare the Freeicon submission bundle
 
@@ -139,11 +139,27 @@ handoff process. Upload is a manual contributor workflow.
 
 ## Contents
 
-- `bases/`: common pictograms, including the shared folder shape. Keep their SVG `viewBox` at `0 0 128 128`.
-- `place-category-artwork/folder-overlays/`: standalone SVG source for the built-in Home, Desktop, media, storage, and other folder badges. The packager layers these over `bases/folder.svg`.
+- `bases/`: tightly cropped common pictograms, including face-centered folder and binary shapes.
+- `place-category-artwork/`: unified CSV-driven sources for place, folder, category and architecture images.
+- `place-category-artwork/drafts/`: new review artwork, excluded from packaging.
 - `base-assignments.csv`: one explicit, traceable pictogram choice per supported file extension.
 - `scripts/`: deterministic generators and shared label palette; Python standard library only.
 - `../default theme/svg/`: source icons used directly by the app.
 - `scripts/build_icon_theme.py`: generate freedesktop aliases and `../exports/infinifolder-default.zip` for import.
-- `../default theme/scalable/`: disposable logical filename aliases; ZIP exports dereference them.
+- `../exports/infinifolder-default/`: generated importable layout matching the portable ZIP.
 - `freeicon-pack/`: submission-ready copy of the generated SVG set.
+
+## Shared composition
+
+`scripts/svg_artwork.py` is shared by every generator. Bases are tightly cropped
+and aspect-fitted on a square with no added padding or frame. The complete mark,
+including its white outline, fits within 60% of the canvas for folders and 75%
+for files. Folder and binary bases include intentional tab/stand balancing space. Mark artwork uses
+85% alpha and the white outline independently uses 50% alpha. Source colors and
+intrinsic transparency remain as authored. File labels are drawn last.
+
+Category images use the corresponding folder/place source, at full size and
+full artwork alpha on a transparent square, with a 50%-alpha white outline and
+no backing or label. The same CSV source supplies both aliases, except corporate variants.
+The original folder sources remain outline-only and use tight viewBoxes, just
+like newer artwork. See [PIPELINE.md](PIPELINE.md) for commands and exceptions.

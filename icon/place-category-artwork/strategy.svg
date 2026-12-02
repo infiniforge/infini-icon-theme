@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12.875 58.625 231.375 187.125"><title>Strategy — knight, rook and tactical grid</title><desc>A wooden chess knight and a contrasting rook stand over a tactical grid with directional arrows. Independently drawn vector; photographic form reference: https://royalchessmall.in/products/3-9-craftsman-series-staunton-chess-pieces-only-set-triple-weighted-ebony-wood</desc><defs><linearGradient id="lightwood" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#ecd2a0"/><stop offset="1" stop-color="#b79760"/></linearGradient><linearGradient id="stone" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#becab7"/><stop offset="1" stop-color="#81978b"/></linearGradient></defs><g stroke="#171a19" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M14 180 154 131 243 189 103 238Z" fill="#cad3b9"/>
+<path d="M14 180 103 238 243 189V196L103 245 14 187Z" fill="#a1b09a" stroke-width="1.3"/><path d="M49 167.75 138 225.75" fill="none" stroke="#94aa98" stroke-width="1"/><path d="M36.25 194.5 176.25 145.5" fill="none" stroke="#94aa98" stroke-width="1"/><path d="M84 155.5 173 213.5" fill="none" stroke="#94aa98" stroke-width="1"/><path d="M58.5 209 198.5 160" fill="none" stroke="#94aa98" stroke-width="1"/><path d="M119 143.25 208 201.25" fill="none" stroke="#94aa98" stroke-width="1"/><path d="M80.75 223.5 220.75 174.5" fill="none" stroke="#94aa98" stroke-width="1"/><path d="M45 211H100L127 195M119 193 127 195 124 203M128 160 159 146M150 145 159 146 155 154" fill="none" stroke="#4c7c7e" stroke-width="3"/>
+<path d="M54 151Q54 116 62 96L75 79 71 60 88 67 99 61Q115 72 122 91L117 105 102 104 93 95Q88 118 105 150Z" fill="url(#lightwood)"/>
+<circle cx="103" cy="79" r="2.2" fill="#5a593e" stroke="none"/>
+<path d="M112 94 118 95M64 104 72 98M60 116 69 109M58 128 68 120M57 140 68 131" fill="none" stroke="#9b7e51" stroke-width="1.1"/>
+<path d="M54 151H108V159H54Z" fill="url(#lightwood)"/>
+<path d="M62 159H100L109 181H53Z" fill="url(#lightwood)"/>
+<ellipse cx="81" cy="187" rx="36" ry="10" fill="url(#lightwood)"/>
+<ellipse cx="81" cy="181" rx="34" ry="9" fill="url(#lightwood)" stroke-width="1.3"/>
+<path d="M153 102V76H164V86H175V76H187V86H198V76H210V102Z" fill="url(#stone)"/>
+<path d="M156 102H207V110H156Z" fill="url(#stone)" stroke-width="1.4"/>
+<path d="M162 110H201L197 153 209 176H154L166 153Z" fill="url(#stone)"/>
+<path d="M169 116 172 153M194 116 191 153" fill="none" stroke="#d8ddc4" stroke-width="1.2"/>
+<ellipse cx="181.5" cy="184" rx="34" ry="10" fill="url(#stone)"/>
+<ellipse cx="181.5" cy="177" rx="31" ry="8" fill="url(#stone)" stroke-width="1.3"/></g></svg>

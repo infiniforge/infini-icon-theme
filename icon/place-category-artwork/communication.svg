@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35.375 17 210.375 219.375">
+<title>Communication — satellite dish</title>
+<desc>A pale offset satellite reflector with steel mounting bracket, mast, feed arm, receiver and blue radio waves. Independently drawn vector; Photographic form reference: https://schwaiger.de/en/products/aluminium-offset-antenne-o-88-cm</desc>
+<defs><linearGradient id="dish" x1="0" y1="0" x2="1" y2=".7"><stop offset="0" stop-color="#fbfbec" /><stop offset="0.5" stop-color="#d7ddda" /><stop offset="1" stop-color="#a1b0af" /></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f5e9" /><stop offset="1" stop-color="#9eaaa7" /></linearGradient><linearGradient id="steel" x1="0" y1="0" x2="1" y2=".7"><stop offset="0" stop-color="#ecf0e9" /><stop offset="0.5" stop-color="#879894" /><stop offset="1" stop-color="#c5d0c7" /></linearGradient><linearGradient id="receiver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dce2dd" /><stop offset="1" stop-color="#788c93" /></linearGradient></defs>
+<g stroke="#171a19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M78 112V235H91V111Z" fill="url(#steel)" />
+<path d="M69 151H100V165H69ZM70 181H100V193H70Z" fill="url(#steel)" stroke-width="1.5" />
+<path d="M89 126 116 112 126 155 94 177Z" fill="#8d9c99" />
+<ellipse cx="111" cy="111" rx="70" ry="96" transform="rotate(-22 111 111)" fill="url(#rim)" />
+<ellipse cx="115" cy="108" rx="64" ry="89" transform="rotate(-22 115 108)" fill="url(#dish)" stroke-width="1.3" />
+<path d="M67 48Q41 109 86 165" fill="none" stroke="#f9fbef" stroke-width="2" />
+<path d="M121 188 139 199 218 154 214 146 139 184 127 177Z" fill="url(#steel)" />
+<path d="M140 188 211 151" fill="none" stroke="#f5f6ed" stroke-width="1.4" />
+<path d="M210 151 217 132 227 132 229 149 217 157Z" fill="#6c7e80" stroke-width="1.7" />
+<g transform="translate(220 124) rotate(-24)">
+<rect x="-10" y="-15" width="20" height="30" rx="6" fill="url(#receiver)" />
+<ellipse cy="-13" rx="10" ry="5" fill="#eef0e4" stroke-width="1.4" />
+</g>
+<path d="M221 145 225 174 215 180" fill="none" stroke="#485b5b" stroke-width="1.5" />
+<path d="M207 80Q216 89 212 101M217 68Q233 83 228 102M226 55Q249 77 243 103" fill="none" stroke="#4290a3" stroke-width="3" />
+<circle cx="123" cy="127" r="2.5" fill="#667976" stroke-width=".8" />
+<circle cx="131" cy="151" r="2.5" fill="#667976" stroke-width=".8" />
+</g>
+</svg>

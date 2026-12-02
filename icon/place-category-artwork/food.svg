@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18.875 57.875 218.25 156.375">
+<title>Food — toasted hamburger</title>
+<desc>A toasted golden bun, ruffled green lettuce and a substantial grilled beef patty, with a rounded lower bun. Independently drawn vector; Photographic form reference: https://www.tysonfoodservice.com/recipes/by-protein/swicy-pickle-burger-recipe</desc>
+<defs><linearGradient id="bun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9d98c" /><stop offset="0.5" stop-color="#e7ac56" /><stop offset="1" stop-color="#ba7838" /></linearGradient><linearGradient id="bottom" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c476" /><stop offset="0.5" stop-color="#c78d44" /><stop offset="1" stop-color="#a96c31" /></linearGradient><linearGradient id="beef" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8e6041" /><stop offset="0.5" stop-color="#63412e" /><stop offset="1" stop-color="#392f25" /></linearGradient><linearGradient id="lettuce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aca52" /><stop offset="0.5" stop-color="#4b922f" /><stop offset="1" stop-color="#2e6429" /></linearGradient></defs>
+<g stroke="#171a19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 172Q128 166 232 172L229 195Q223 212 128 213Q33 212 27 195Z" fill="url(#bottom)" />
+<path d="M35 194Q125 205 221 194" fill="none" stroke="#f6d292" stroke-width="1.7" />
+<path d="M24 170Q35 159 49 165Q59 171 72 165Q85 159 99 166Q113 174 128 165Q143 158 157 165Q170 174 184 166Q199 160 211 167Q225 160 235 169Q226 181 212 178Q199 185 183 179Q171 188 156 179Q142 185 127 179Q113 188 98 179Q82 185 69 179Q53 184 42 178Q29 183 24 170Z" fill="url(#lettuce)" />
+<path d="M22 142Q30 130 47 133Q59 129 74 134Q87 128 103 134Q120 129 137 133Q153 128 170 134Q185 129 202 135Q218 131 233 142L232 161Q220 175 204 171Q189 176 174 171Q158 177 141 172Q124 178 107 172Q91 178 75 171Q60 177 44 171Q28 174 22 160Z" fill="url(#beef)" />
+<path d="M35 146Q44 141 52 143M63 151Q73 146 83 148M102 144Q110 141 119 143M135 151Q145 146 153 149M174 144Q185 142 194 146M205 155 217 151M46 164 59 160M91 163 101 160M159 164 170 161" fill="none" stroke="#a88255" stroke-width="1.4" />
+<path d="M22 121Q33 112 46 118Q58 124 71 117Q85 109 100 118Q113 126 127 118Q142 109 155 117Q169 125 183 118Q197 111 211 119Q226 111 236 121Q229 133 215 131Q202 142 188 133Q174 142 159 134Q144 142 129 134Q114 144 99 135Q85 141 71 134Q56 141 42 133Q29 136 22 121Z" fill="url(#lettuce)" />
+<path d="M37 124Q49 130 62 124M85 124 98 129 113 123M140 125 151 121 165 126M190 126 204 122 220 126" fill="none" stroke="#a7ce59" stroke-width="1.3" />
+<path d="M20 113C26 81 67 59 128 59C189 59 230 81 236 113Q230 124 128 125Q27 123 20 113Z" fill="url(#bun)" />
+<path d="M41 97Q72 72 122 71" fill="none" stroke="#ffe9b0" stroke-width="2.2" />
+<path d="M33 114Q128 122 223 114" fill="none" stroke="#b27b3e" stroke-width="1.2" />
+<g fill="#ffebbd" stroke="#d7a264" stroke-width=".5"><ellipse cx="81" cy="86" rx="3.5" ry="1.4" transform="rotate(-20 81 86)" /><ellipse cx="122" cy="76" rx="3.5" ry="1.4" transform="rotate(10 122 76)" /><ellipse cx="163" cy="85" rx="3.5" ry="1.4" transform="rotate(-14 163 85)" /><ellipse cx="194" cy="100" rx="3.5" ry="1.4" transform="rotate(20 194 100)" /></g></g></svg>

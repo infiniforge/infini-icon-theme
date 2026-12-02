@@ -119,108 +119,167 @@ zx81.svg,Final artwork: Sinclair ZX81: original black membrane-keyboard wedge.,z
 zx80.svg,"Final artwork: Sinclair ZX80: original white case, raised vent housing and blue membrane keyboard.",zx80,sinclairzx80
 amstradcpc.svg,Final artwork: Amstrad CPC 464: integral cassette keyboard and photographed color CRT configuration.,amstradcpc,cpc,schneidercpc,schneideramstradcpc,amstradcpc464,amstradcpc664,amstradcpc6128
 dreamcastvmu.svg,"Final artwork: Sega Dreamcast VMU: original opaque white unit, removable cap off, complete connector visible.",dreamcastvmu,vmu,segavmu,segadreamcastvmu,visualmemoryunit
-emulation.svg,Proposal: A quad flat-pack processor chip with gull-wing leads and a green grid of binary digits.,emulation,emu,emulators
-images.svg,Proposal: Three overlapping photographs with distinct landscape scenes.,images,graphics,pictures,illustrations
-beauty.svg,Proposal: Warm bright red lips paired with an angled lipstick tube.,beauty,makeup,cosmetics
-communication.svg,"Proposal: A residential satellite dish with reflector, feed arm, receiver, mounting bracket, and radio waves.",communication,communications,messaging,chat
-dating.svg,"Proposal: Two curvy, overlapping pink and red love hearts.",dating,relationships,matchmaking
-entertainment.svg,Proposal: Open red theater curtains framing an empty stage under warm spotlights.,entertainment,amusement
-food.svg,"Proposal: A carefully layered hamburger with toasted bun, lettuce, and grilled patty.",food,drink,cooking,recipes,restaurants,foodanddrink
-home.svg,"Proposal: A welcoming white cottage with a pitched tiled roof, framed windows, and front door.",home,house,houseandhome,realestate
-libraries.svg,Proposal: A row of books as if stacked on the Shelf ,libraries,library,demo,demos,librariesanddemo
-lifestyle.svg,Proposal: A comfortable reading chair beside a leafy houseplant and small lamp.,lifestyle,living
-maps.svg,Proposal: A folded road map with a clearly placed red location pin and route line.,maps,navigation,gps,mapsandnavigation
-news.svg,"Proposal: A folded newspaper with headline bars, columns, and a lead photograph panel.",news,magazines,newspapers,newsandmagazines
-parenting.svg,Proposal: Protective adult and child hands arranging bright wooden building blocks.,parenting,childcare
-personalization.svg,Proposal: A paintbrush crossing a fan of color swatches and a small settings control.,personalization,personalisation,customization,themes
-productivity.svg,"Proposal: A checked task sheet with pencil, calendar tab, and neatly organized notes.",productivity,office
-social.svg,Proposal: Three connected profile medallions arranged as a recognizable social network.,social,socialmedia,socialnetworking
-travel.svg,"Proposal: A compact travel suitcase with luggage tag, passport, and small globe.",travel,tourism,local,travelandlocal
-video.svg,Proposal: A striped film clapperboard overlapping a short curling filmstrip.,video,videos,movies,films,videoplayersandeditors
-projects.svg,"Proposal: An open project folder carrying code brackets, a gear, and a drafting ruler.",projects,development,dev,programming,coding,source,src,repositories,repos
-games.svg,"Proposal: A polished modern game controller with directional pad, sticks, and four face buttons.",games,gaming,videogames
-action.svg,Proposal: A dramatic explosion behind a running boot and bold motion streaks.,action,actiongames
-adventure.svg,"Proposal: A weathered treasure map with compass, dotted route, and mountain landmark.",adventure,adventures
-arcade.svg,"Proposal: An upright arcade cabinet with illuminated marquee, screen, joystick, and buttons.",arcade,coinop
-board.svg,"Proposal: A checkerboard corner with pawns, a die, and a small stack of game pieces.",board,boardgames
-card.svg,Proposal: A fanned hand of playing cards showing several suits and ranks.,card,cardgames
-casino.svg,"Proposal: A roulette wheel with ball, playing chips, and a pair of dice. ",casino,gambling
-casual.svg,Proposal: A friendly match-three grid of colorful gems with a relaxed sparkle treatment.,casual,casualgames
-educational.svg,"Proposal: An alphabet block, pencil, and open exercise book with a simple equation.",educational,educationalgames
-puzzle.svg,Proposal: Four interlocking jigsaw pieces with clearly measured tabs and sockets.,puzzle,puzzles
-racing.svg,Proposal: A racing helmet beside a checkered flag and angled tire with speed lines.,racing,driving
-rpg.svg,Proposal: A fantasy sword and shield beside a small twenty-sided die.,rpg,roleplaying,jrpg,arpg
-simulation.svg,"Proposal: A cockpit control panel with gauges, switches, and a horizon display.",simulation,sim,sims
-strategy.svg,Proposal: Chess knight and rook positioned over a tactical grid with directional arrows.,strategy,rts,tbs
-trivia.svg,"Proposal: A question card with a large question mark, answer buttons, and a buzzer.",trivia,quiz,quizzes
-word.svg,Proposal: Interlocking letter tiles spelling a short word on a small tile rack.,word,wordgames
-platformer.svg,"Proposal: A character-free arrangement of brick platforms, a spring, coin, and finish flag.",platformer,platformers
-shooter.svg,Proposal: A space fighter firing toward a target reticle with energetic projectile trails.,shooter,fps,tps,shmup
-fighting.svg,Proposal: Two padded fighting gloves colliding with a compact impact burst.,fighting,fighters
-rhythm.svg,Proposal: A drum pad and musical notes aligned to a pulsing beat track.,rhythm,rhythmgames
-console.svg,Proposal: A recognizable home console and dedicated controller shown together.,console,consoles
-handheld.svg,"Proposal: A complete portable game system with screen, directional control, and face buttons.",handheld,handhelds,portable
-computer.svg,"Proposal: A compact desktop computer with monitor, keyboard, mouse, and visible ports.",computer,computers
-fds.svg,Proposal: The original red-and-cream Famicom Disk System RAM Adapter controller and disk drive.,fds,famicomdisksystem,familycomputerdisksystem,familycomputerdiskdrivesystem,nintendofamicomdisksystem,nintendofds,nintendofamilycomputerdisksystem
-satellaview.svg,Proposal: The Super Famicom Satellaview base unit with its distinctive front bay and controls.,satellaview,bsx,nintendosatellaview,superfamicomsatellaview,bssatellaview,bsxsatellaview
-sufamiturbo.svg,Proposal: A Bandai Sufami Turbo cartridge adapter with its two labeled cartridge slots.,sufamiturbo,sufami,bandaisufamiturbo,superfamicomsufamiturbo
-n64dd.svg,Proposal: The Nintendo 64DD magnetic disk drive base with a matching Nintendo 64 controller.,n64dd,64dd,nintendo64dd,nintendo64diskdrive
-switch2.svg,Proposal: The original Nintendo Switch 2 controller configuration using its documented Joy-Con variant.,switch2,nintendoswitch2
-sg1000.svg,Proposal: The original Sega SG-1000 rectangular joystick controller with red action buttons.,sg1000,segasg1000,segagame1000,sg1000ii,segasg1000ii,segamarki,segamarkii
-sc3000.svg,Proposal: A Sega SC-3000 computer with its compact dark keyboard chassis and cartridge slot.,sc3000,segasc3000,sc3000h,segasc3000h,segacomputer3000
-segacd.svg,Proposal: The Sega CD Model 1 front-loading add-on paired with its matching Genesis base.,segacd,megacd,segamegacd,segacd2,megacd2,segacdii,megacdii,genesiscdx,segacdx,multimega,segamultimega,wondermega,jvcxeye
-sega32x.svg,Proposal: The Sega 32X mushroom-shaped cartridge add-on shown from a clear three-quarter view.,sega32x,32x,super32x,segasuper32x,genesis32x,segagenesis32x,megadrive32x,segamegadrive32x,mega32x
-segapico.svg,"Proposal: The Sega Pico learning console opened to show its drawing tablet, pen, and page controls.",segapico,pico,kidscomputerpico,segakidscomputerpico
-jaguarcd.svg,Proposal: The Atari Jaguar CD top-loading add-on mounted above an Atari Jaguar console.,jaguarcd,atarijaguarcd
-atarixegs.svg,Proposal: The Atari XEGS detachable keyboard computer with its original joystick and light gun.,atarixegs,xegs,atarixegamesystem,xegamesystem
-pcenginecd.svg,Proposal: The documented PC Engine CD-ROM² interface unit with console and disc drive assembled.,pcenginecd,pcecd,turbografxcd,tgcd,necpcenginecd,pcenginecdrom,pcenginecdrom2,cdrom2,supercdrom2,pcenginesupercdrom2,turboduo,necturboduo,pcengineduo,pcengineduor,pcengineduorx
-supergrafx.svg,Proposal: The NEC PC Engine SuperGrafx controller with its distinctive dark shell and orange accents.,supergrafx,sgx,pcenginesupergrafx,necsupergrafx,necpcenginesupergrafx
-pcfx.svg,Proposal: The NEC PC-FX six-button controller with its characteristic rounded rectangular body.,pcfx,necpcfx
-neogeo.svg,Proposal: The original Neo Geo AES arcade stick with red buttons and ball-top joystick.,neogeo,aes,mvs,snkneogeo,neogeoaes,neogeomvs,snkneogeoaes,snkneogeomvs
-odyssey.svg,Proposal: A Magnavox Odyssey controller with its twin rotary dials and tethered cable.,odyssey,magnavoxodyssey
-odyssey2.svg,"Proposal: The Magnavox Odyssey² joystick with its square base, tall stick, and red action button.",odyssey2,videopac,magnavoxodyssey2,philipsvideopac,philipsvideopacg7000,videopacg7000,g7000,philipsvideopacc52,philipsc52,videopacc52,odessei2,o2,videopacg7200,videopacg7400,videopacplus,jopac,brandtjopac,radiolajet25,schneider7000,sierag7000
-channelf.svg,"Proposal: A Fairchild Channel F hand controller with triangular grip, cap, and eight-way motion control.",channelf,fairchildchannelf,channelfsystemii,fairchildvideoentertainmentsystem,videoentertainmentsystem,ves,sabavideoplay,grandstandvideoentertainmentcomputer,admangrandstandvideoentertainmentcomputer,itttelematchprocessor,nordmendecolorteleplay,barcochallenger,dumonvideoplay,dumontvideoplay,emersonvideoplay,luxorvideoentertainmentsystem,luxorvideoentertainmentcomputer,luxortvdatorspel
-vectrex.svg,Proposal: The complete Vectrex tabletop console with integrated portrait display and docked controller.,vectrex,gcevectrex,miltonbradleyvectrex,bandaivectrex
-pandora.svg,"Proposal: The OpenPandora clamshell handheld opened to show its keyboard, screen, nubs, and gaming controls.",pandora,openpandora
-evercade.svg,Proposal: The original white Evercade handheld in a complete front-facing view.,evercade
-ouya.svg,"Proposal: The original Ouya controller with its touchpad, sticks, directional pad, and four labeled buttons.",ouya
-amigacd32.svg,Proposal: The original Amiga CD32 controller with its distinctive boomerang body and colored buttons.,amigacd32,cd32,commodoreamigacd32
-amigacdtv.svg,Proposal: The Commodore CDTV infrared remote with its numeric keypad and circular directional control.,amigacdtv,cdtv,commodorecdtv
-amstradpcw.svg,"Proposal: An Amstrad PCW 8256 with integrated monochrome display, separate keyboard, and disk drive.",amstradpcw,schneiderpcw,amstradjoyce,schneiderjoyce
-msx.svg,Proposal: A documented first-generation MSX computer with integrated keyboard and cartridge slots.,msx,msx1
-msx2.svg,"Proposal: A documented MSX2 computer with its characteristic keyboard, cursor cluster, and cartridge bays.",msx2
-msx2plus.svg,Proposal: A representative MSX2+ computer with expanded keyboard and dual cartridge slots.,msx2plus
-msxturbor.svg,Proposal: A Panasonic FS-A1GT MSX turbo R computer with its low-profile keyboard chassis.,msxturbor
-x68000.svg,"Proposal: A Sharp X68000 twin-tower computer with matching keyboard, mouse, and display.",x68000,sharpx68000,sharpx68000series
-x1.svg,Proposal: A representative Sharp X1 computer keyboard unit with its matching display and cassette deck.,x1,sharpx1,sharpx1series
-pc88.svg,"Proposal: An NEC PC-8801 computer with separate keyboard, dual disk drives, and period display.",pc88,necpc88,pc8801,necpc8801,pc8800series
-pc98.svg,"Proposal: An NEC PC-9801 desktop with separate keyboard, dual disk drives, and period monitor.",pc98,necpc98,pc9801,necpc9801,pc9821,necpc9821,pc9800series
-fmtowns.svg,"Proposal: A Fujitsu FM Towns desktop tower with vertical CD-ROM drive, keyboard, and mouse.",fmtowns,fujitsufmtowns,fmtownsmarty,fujitsufmtownsmarty
-apple2.svg,Proposal: An Apple IIe computer with its integrated beige keyboard case and period monitor.,apple2,appleii,appleiie,appleiic,appleiiplus,apple2plus
-apple2gs.svg,"Proposal: An Apple IIGS desktop with separate keyboard, mouse, monitor, and distinctive case vents.",apple2gs,appleiigs
-macintosh.svg,"Proposal: The original compact Macintosh with integrated display, keyboard, and single-button mouse.",macintosh,mac,classicmac
-dos.svg,"Proposal: A period IBM-compatible PC showing a DOS command prompt, keyboard, and floppy drive.",dos,msdos,pcdos,freedos
-tandy1000.svg,Proposal: A Tandy 1000 desktop computer with its original keyboard and RGB monitor.,tandy1000
-trs80.svg,Proposal: A TRS-80 Model I keyboard computer beside its monochrome display and expansion interface.,trs80
-coco.svg,Proposal: A TRS-80 Color Computer 2 with its compact white keyboard case and cartridge door.,coco,colorcomputer
-bbc.svg,Proposal: A BBC Micro Model B with its brown keyboard case and red function-key row.,bbc,bbcmicro,acornbbcmicro,bbcmicrocomputer
-acornarchimedes.svg,"Proposal: An Acorn Archimedes A3000 with integrated keyboard chassis, mouse, and period monitor.",acornarchimedes,archimedes
-acornelectron.svg,Proposal: The Acorn Electron compact cream computer with dark keyboard and rear expansion edge.,acornelectron,electron
-ti99.svg,Proposal: A TI-99/4A computer with silver-and-black keyboard case and cartridge bay.,ti99,ti994a,texasinstrumentsti994a,ti994
-oric.svg,Proposal: An Oric Atmos with its black-and-red keyboard and compact wedge-shaped case.,oric,oricatmos,oric1
-samcoupe.svg,"Proposal: The SAM Coupé computer with its light gray wedge case, colored keys, and side disk drive.",samcoupe,mgtsamcoupe
-mame.svg,Proposal: A classic arcade cabinet with visible control panel and a subtle multi-machine emulation motif.,mame
-fbneo.svg,Proposal: An arcade control panel and exposed board stack representing FinalBurn Neo emulation.,fbneo,finalburnneo,fba,finalburnalpha
-cps1.svg,"Proposal: A simple red steel pipe laid across a short brick street motif, referencing Final Fight without characters. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",cps1,capcomplaysystem
-cps2.svg,"Proposal: A compact angular blue fighter craft with a few clean concentric shield arcs, referencing Giga Wing. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",cps2
-cps3.svg,"Proposal: A pair of bold crossed energy streaks with a small impact spark, referencing the fast clashes of Street Fighter III: 3rd Strike without depicting people. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",cps3
-naomi.svg,"Proposal: A small yellow taxi with a checker stripe and roof sign, referencing Crazy Taxi. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",naomi,seganaomi
-naomi2.svg,"Proposal: Two simple red and blue boxing gloves meeting at a compact impact flash, referencing Virtua Fighter 4 without depicting people. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",naomi2,seganaomi2
-atomiswave.svg,"Proposal: A clean blue dolphin silhouette leaping through one curling wave, referencing Dolphin Blue. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",atomiswave,sammyatomiswave
-model1.svg,"Proposal: A low, angular red open-wheel race car in a simple three-quarter view, referencing Virtua Racing. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",model1,segamodel1
-model2.svg,"Proposal: Two compact pistols aimed toward a small circular target, referencing Virtua Cop without depicting people. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",model2,segamodel2
-model3.svg,"Proposal: A simple angular starfighter silhouette with a few trailing stars, referencing Star Wars Trilogy Arcade without a character or detailed scene. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",model3,segamodel3
-triforce.svg,"Proposal: A streamlined futuristic hover racer with three short colored speed trails, referencing F-Zero AX. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",triforce,segatriforce
-chihiro.svg,"Proposal: A compact shotgun silhouette beside a simple green claw mark, referencing The House of the Dead III without depicting a person or monster. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",chihiro,segachihiro
-hikaru.svg,"Proposal: A streamlined winged aircraft with two simple booster arcs, referencing Planet Harriers without characters or background scenery. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",hikaru,segahikaru
-taitotypex.svg,"Proposal: Two compact red and blue fighting gloves with a small impact spark, referencing The King of Fighters 2002 Unlimited Match without depicting people. Use the same thin black rounded rectangular frame and the same centered uppercase ARCADE lettering below the artwork as every other arcade-board icon.",taitotypex
+alarms.svg,"Final artwork: A classic brass alarm clock with black outlines and shaded metal; reuse its clock face later for Recent and its bells for Notifications.",alarms
+android.svg,"Final artwork: The Android robot rendered in the established colored style with black outlines.",android
+application-public.svg,"Final artwork: An application tile reused from Apps with an outgoing sharing arrow.",application-public
+apps.svg,"Final artwork: A compact set of colored application tiles with black outlines and gradients; reusable for application-public.",apps
+archives.svg,"Final artwork: A shaded archive box reused from the approved archive base. Existing approved source: ../bases/archive.svg.",archives
+audio.svg,"Final artwork: Illustrated compatibility copy of music.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",audio-outline,audio
+audiobooks.svg,"Final artwork: The approved open book combined with the approved padded headphones.",audiobooks
+backups.svg,"Final artwork: Two thick circular arrows with a colored gradient and black outlines for clear folder overlays.",backups
+books-outline.svg,"Final artwork: Illustrated compatibility copy of books.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",books-outline,books
+calendar.svg,"Final artwork: A bound paper calendar with a connected seven-column by four-row grid.",calendar
+camera.svg,"Final artwork: Illustrated compatibility copy of photography.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",camera-outline,camera
+cloud.svg,"Final artwork: The cloud component extracted from the approved Weather illustration.",cloud
+contacts.svg,"Final artwork: A profile medallion extracted from the approved Social illustration.",contacts
+dcim.svg,"Final artwork: The approved illustrated camera and lens reused for DCIM. Existing approved source: photography.svg.",dcim
+desktop.svg,"Final artwork: The approved desktop workstation with display and peripherals. Existing approved source: computer.svg.",desktop
+directory.svg,"Final artwork: The exact approved shaded folder base. Existing approved source: ../bases/folder.svg.",directory
+documents.svg,"Final artwork: The approved shaded document page base. Existing approved source: ../bases/document.svg.",documents
+downloads.svg,"Final artwork: A down arrow entering a physical wooden inbox tray with shaded walls and a curved front recess.",downloads
+ebooks.svg,"Final artwork: Illustrated compatibility copy of books.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",ebooks-outline,ebooks
+favorites.svg,"Final artwork: A dimensional golden star with black outline and a warm gradient.",favorites
+fonts.svg,"Final artwork: Large serif Tt letterforms with a shaded fill and black outlines; no page decoration.",fonts
+home-outline.svg,"Final artwork: Illustrated compatibility copy of home.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",home-outline,home
+images-outline.svg,"Final artwork: Illustrated compatibility copy of images.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",images-outline,images,image
+internal-storage.svg,"Final artwork: The shared shaded drive artwork with an internal-storage detail.",internal-storage
+media.svg,Final artwork: A composition of the approved headphones and digital-image artwork.,media
+movies.svg,"Final artwork: Illustrated compatibility copy of video.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",movies-outline,movies
+multimedia.svg,Final artwork: The approved media components composed with the video clapperboard.,multimedia
+music-outline.svg,"Final artwork: Illustrated compatibility copy of music.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",music-outline,music
+network-storage.svg,Final artwork: An exposed older hard disk with a visible platter and actuator arm; a large network-node symbol with thick branches and black outlines is centered over its face.,network-storage
+notifications.svg,Final artwork: A shaded brass bell with the clapper tucked inside the rim so only a semicircle is visible.,notifications
+offline.svg,Final artwork: The approved cloud component with an offline slash.,offline
+pictures.svg,"Final artwork: Illustrated compatibility copy of images.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",pictures-outline,pictures
+podcasts.svg,Final artwork: The approved headphones combined with broadcast arcs from Communication.,podcasts
+projects-outline.svg,"Final artwork: Illustrated compatibility copy of projects.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",projects-outline,projects
+public.svg,"Final artwork: A blue-and-green cartoon globe with broad continent shapes, shaded gradients and black outlines; Travel globe materials are reused.",public
+recent.svg,Final artwork: The clock face reused from Alarms without its alarm bells.,recent
+recordings.svg,Final artwork: A shaded microphone with a small record indicator; reusable for audio variants.,recordings
+removable-storage.svg,Final artwork: The same exposed older hard disk with a large triangle-and-bar eject symbol with thick black outlines centered over its face.,removable-storage
+ringtones.svg,"Final artwork: The shaded notification bell with a half-visible clapper, surrounded by four conventional eighth notes: a joined pair and two flagged singles with tall stems and oval heads.",ringtones
+screenshots.svg,Final artwork: The approved digital image artwork combined with crop-corner guides.,screenshots
+sd-card.svg,"Final artwork: A full-size memory card with clipped corner, side lock slider, dark blue-green molded casing and nine broad gold contacts.",sd-card
+shared.svg,"Final artwork: Two overlapping approved document pages connected by a bold double-headed arrow, representing files shared between locations.",shared
+templates.svg,Final artwork: The approved folded document page with a broad colored header and two layout panels instead of text lines.,templates
+temporary.svg,"Final artwork: The approved document page combined with the Recent clock face, with broad hands and four cardinal numerals.",temporary
+themes.svg,"Final artwork: Illustrated compatibility copy of personalization.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",themes-outline,themes
+trash.svg,"Final artwork: A tapered cylindrical wastebasket with a continuous elliptical rim, coarse lattice and two discarded paper scraps; muted metal gradients and black outlines.",trash
+usb-storage.svg,"Final artwork: The approved exposed hard disk with a centered USB trident, using the same thick descriptor outlines and branches as the other approved drive variants.",usb-storage
+videos.svg,"Final artwork: Illustrated compatibility copy of video.svg; colored gradients and black outlines, with the existing filename retained for compatibility.",videos-outline,videos
+wallpapers.svg,"Final artwork: The approved full-bleed digital image layers reused for wallpapers. Existing approved source: images.svg.",wallpapers
+emulation.svg,"Final artwork: A quad flat-pack processor viewed from the southwest, with formed gull-wing leads and a green binary grid.",emulation,emu,emulators
+images.svg,Final artwork: Three overlapping full-bleed digital image layers with distinct landscape scenes; no photographic print borders.,images,graphics,pictures,illustrations
+beauty.svg,"Final artwork: Warm bright red lips with balanced upper and lower volume, paired with an angled lipstick tube.",beauty,makeup,cosmetics
+communication.svg,"Final artwork: A residential satellite dish with reflector, feed arm, receiver, mounting bracket, and radio waves.",communication,communications,messaging,chat
+dating.svg,"Final artwork: Two curvy, overlapping pink and red love hearts.",dating,relationships,matchmaking
+entertainment.svg,Final artwork: Open red theater curtains framing an empty stage under warm spotlights.,entertainment,amusement
+food.svg,"Final artwork: A carefully layered hamburger with toasted bun, lettuce, and grilled patty.",food,drink,cooking,recipes,restaurants,foodanddrink
+home.svg,"Final artwork: A welcoming white cottage with a pitched tiled roof, framed windows, and front door.",home,house,houseandhome,realestate
+libraries.svg,"Final artwork: A row of books on a wooden shelf, with a separate leaning rightmost volume fully supported by the shelf.",libraries,library,demo,demos,librariesanddemo
+lifestyle.svg,Final artwork: A comfortable reading chair beside a leafy houseplant and small lamp.,lifestyle,living
+maps.svg,Final artwork: A folded road map with a clearly placed red location pin and route line.,maps,navigation,gps,mapsandnavigation
+news.svg,"Final artwork: A folded newspaper with headline bars, columns, and a lead photograph panel.",news,magazines,newspapers,newsandmagazines
+parenting.svg,Final artwork: Protective adult and child hands arranging bright wooden building blocks.,parenting,childcare
+personalization.svg,Final artwork: A paintbrush crossing a fan of color swatches and a small settings control.,personalization,personalisation,customization,themes
+productivity.svg,"Final artwork: A checked task sheet with pencil, calendar tab, and neatly organized notes.",productivity,office
+social.svg,Final artwork: Three connected profile medallions arranged as a recognizable social network.,social,socialmedia,socialnetworking
+travel.svg,"Final artwork: A wide latch-fastened suitcase with luggage tag, passport and miniature globe.",travel,tourism,local,travelandlocal
+video.svg,Final artwork: A striped film clapperboard overlapping a short curling filmstrip.,video,videos,movies,films,videoplayersandeditors
+projects.svg,"Final artwork: Shared folder-base geometry and palette with a code sheet, drafting ruler and gear.",projects,development,dev,programming,coding,source,src,repositories,repos
+games.svg,"Final artwork: A polished modern game controller with directional pad, sticks, and four face buttons.",games,gaming,videogames,game
+action.svg,Final artwork: A dramatic explosion behind a running boot and bold motion streaks.,action,actiongames
+adventure.svg,"Final artwork: A weathered treasure map with compass, dotted route, and mountain landmark.",adventure,adventures
+arcade.svg,"Final artwork: Neo Geo MVS-style upright cabinet with custom colors, ARCADE marquee, recessed CRT and two-player controls.",arcade,coinop
+board.svg,"Final artwork: A checkerboard corner with pawns, a die, and a small stack of game pieces.",board,boardgames
+card.svg,Final artwork: A fanned hand of playing cards showing several suits and ranks.,card,cardgames
+casino.svg,"Final artwork: A roulette wheel with ball, playing chips, and a pair of dice. ",casino,gambling
+casual.svg,Final artwork: A friendly match-three grid of colorful gems with a relaxed sparkle treatment.,casual,casualgames
+educational.svg,"Final artwork: An alphabet block, pencil, and open exercise book with a simple equation.",educational,educationalgames
+puzzle.svg,Final artwork: Four interlocking jigsaw pieces with clearly measured tabs and sockets.,puzzle,puzzles
+racing.svg,Final artwork: A racing helmet beside a checkered flag and angled tire with speed lines.,racing,driving
+rpg.svg,Final artwork: A fantasy sword and shield beside a small twenty-sided die.,rpg,roleplaying,jrpg,arpg
+simulation.svg,"Final artwork: A cockpit control panel with gauges, switches, and a horizon display.",simulation,sim,sims
+strategy.svg,Final artwork: Chess knight and rook positioned over a tactical grid with directional arrows.,strategy,rts,tbs
+trivia.svg,"Final artwork: A question card with a large question mark, answer buttons, and a buzzer.",trivia,quiz,quizzes
+word.svg,Final artwork: Interlocking letter tiles spelling a short word on a small tile rack.,word,wordgames
+platformer.svg,"Final artwork: A character-free arrangement of brick platforms, a spring, coin, and finish flag.",platformer,platformers
+shooter.svg,Final artwork: A space fighter firing toward a target reticle with energetic projectile trails.,shooter,fps,tps,shmup
+fighting.svg,Final artwork: Two padded fighting gloves colliding with a compact impact burst.,fighting,fighters
+rhythm.svg,Final artwork: A drum pad and musical notes aligned to a pulsing beat track.,rhythm,rhythmgames
+console.svg,Final artwork: An unbranded home console with an original low-profile enclosure and generic controller.,console,consoles
+handheld.svg,"Final artwork: A generic portable game system with an integrated landscape screen and directional and face controls.",handheld,handhelds,portable
+computer.svg,"Final artwork: A compact desktop computer with monitor, keyboard, mouse, and visible ports.",computer,computers
+fds.svg,Final artwork: The original red Famicom Disk System drive with black RAM Adapter and yellow eject control.,fds,famicomdisksystem,familycomputerdisksystem,familycomputerdiskdrivesystem,nintendofamicomdisksystem,nintendofds,nintendofamilycomputerdisksystem
+satellaview.svg,Final artwork: The Super Famicom Satellaview base unit with its distinctive front bay and controls.,satellaview,bsx,nintendosatellaview,superfamicomsatellaview,bssatellaview,bsxsatellaview
+sufamiturbo.svg,Final artwork: A Bandai Sufami Turbo cartridge adapter with its two labeled cartridge slots.,sufamiturbo,sufami,bandaisufamiturbo,superfamicomsufamiturbo
+n64dd.svg,Final artwork: The Nintendo 64DD magnetic disk drive base with a matching Nintendo 64 controller.,n64dd,64dd,nintendo64dd,nintendo64diskdrive
+switch2.svg,Final artwork: The original Nintendo Switch 2 controller configuration using its documented Joy-Con variant.,switch2,nintendoswitch2
+sg1000.svg,Final artwork: The original Sega SG-1000 rectangular joystick controller with red action buttons.,sg1000,segasg1000,segagame1000,sg1000ii,segasg1000ii,segamarki,segamarkii
+sc3000.svg,Final artwork: A Sega SC-3000 computer with its compact dark keyboard chassis and cartridge slot.,sc3000,segasc3000,sc3000h,segasc3000h,segacomputer3000
+segacd.svg,Final artwork: The Sega CD Model 1 front-loading add-on paired with its matching Genesis base.,segacd,megacd,segamegacd,segacd2,megacd2,segacdii,megacdii,genesiscdx,segacdx,multimega,segamultimega,wondermega,jvcxeye
+sega32x.svg,Final artwork: The original mushroom-shaped Sega 32X mounted on a Genesis Model 1 with its logo centered beneath the upper cartridge slot.,sega32x,32x,super32x,segasuper32x,genesis32x,segagenesis32x,megadrive32x,segamegadrive32x,mega32x
+segapico.svg,"Final artwork: The Sega Pico learning console opened to show its drawing tablet, pen, and page controls.",segapico,pico,kidscomputerpico,segakidscomputerpico
+jaguarcd.svg,Final artwork: The Atari Jaguar CD top-loading add-on mounted above an Atari Jaguar console.,jaguarcd,atarijaguarcd
+atarixegs.svg,Final artwork: The original Atari XEGS console alone with its diagonal ribs and pastel function buttons.,atarixegs,xegs,atarixegamesystem,xegamesystem
+pcenginecd.svg,Final artwork: The documented PC Engine CD-ROM² interface unit with console and disc drive assembled.,pcenginecd,pcecd,turbografxcd,tgcd,necpcenginecd,pcenginecdrom,pcenginecdrom2,cdrom2,supercdrom2,pcenginesupercdrom2,turboduo,necturboduo,pcengineduo,pcengineduor,pcengineduorx
+supergrafx.svg,Final artwork: The NEC PC Engine SuperGrafx PI-PD6 controller with its distinctive dark shell and blue accents.,supergrafx,sgx,pcenginesupergrafx,necsupergrafx,necpcenginesupergrafx
+pcfx.svg,Final artwork: The NEC PC-FX six-button controller with its characteristic rounded rectangular body.,pcfx,necpcfx
+neogeo.svg,Final artwork: The original Neo Geo AES arcade stick with four dark action buttons and a black ball-top joystick.,neogeo,aes,mvs,snkneogeo,neogeoaes,neogeomvs,snkneogeoaes,snkneogeomvs
+odyssey.svg,Final artwork: The original Magnavox Odyssey controller with its side rotary dials and coaxial control.,odyssey,magnavoxodyssey
+odyssey2.svg,"Final artwork: The Magnavox Odyssey² joystick with its square base, tall stick, and red action button.",odyssey2,videopac,magnavoxodyssey2,philipsvideopac,philipsvideopacg7000,videopacg7000,g7000,philipsvideopacc52,philipsc52,videopacc52,odessei2,o2,videopacg7200,videopacg7400,videopacplus,jopac,brandtjopac,radiolajet25,schneider7000,sierag7000
+channelf.svg,"Final artwork: The original Fairchild Channel F hand controller with a long ribbed black grip, short shaft and rounded triangular eight-way/twist/push-pull cap.",channelf,fairchildchannelf,channelfsystemii,fairchildvideoentertainmentsystem,videoentertainmentsystem,ves,sabavideoplay,grandstandvideoentertainmentcomputer,admangrandstandvideoentertainmentcomputer,itttelematchprocessor,nordmendecolorteleplay,barcochallenger,dumonvideoplay,dumontvideoplay,emersonvideoplay,luxorvideoentertainmentsystem,luxorvideoentertainmentcomputer,luxortvdatorspel
+vectrex.svg,"Final artwork: The complete Vectrex tabletop console with recessed portrait CRT, sculpted dark bezel and attached lower controller deck with joystick and four buttons.",vectrex,gcevectrex,miltonbradleyvectrex,bandaivectrex
+pandora.svg,"Final artwork: The open OpenPandora clamshell with a wide inactive LCD, twin speakers, directional pad, dual nubs, original black Y/A/B/X buttons, numeric row and three alpha-key rows.",pandora,openpandora
+evercade.svg,"Final artwork: The original cream-white Evercade handheld with red trim, inactive 16:9 display, gray D-pad and four red lettered action buttons, shown frontally.",evercade
+ouya.svg,"Final artwork: The original Ouya controller with silver grip plates, central black touchpad, staggered analog sticks, D-pad and yellow Y / blue U / red A / green O buttons.",ouya
+amigacd32.svg,"Final artwork: The original dark Amiga CD32 boomerang controller with raised shoulders, round directional control, offset green/yellow/red/blue buttons and front play/pause control.",amigacd32,cd32,commodoreamigacd32
+amigacdtv.svg,"Final artwork: The original wide horizontal Commodore CDTV infrared remote with directional keys, numeric keypad, transport controls, power/volume column and round A/B controls.",amigacdtv,cdtv,commodorecdtv
+amstradpcw.svg,"Final artwork: The beige Amstrad PCW 8256 with green-tinted nearly square CRT, integrated vertical disk drive and separate keyboard with numeric pad.",amstradpcw,schneiderpcw,amstradjoyce,schneiderjoyce
+msx.svg,"Final artwork: A first-generation Sony Hit Bit HB-10 integrated-keyboard computer with black case, pale keys, top cartridge bay and separate broad white cursor cluster.",msx,msx1
+msx2.svg,"Final artwork: A Sony HB-F1XD MSX2 computer with red rear-right FDD housing, left vents, cartridge bay, twin front sliders, dark keyboard and numeric/cursor groups.",msx2
+msx2plus.svg,"Final artwork: A Panasonic FS-A1WX MSX2+ computer with dark wedge case, rear vent ribs, cartridge cover, raised black control strip, pale keyboard and separate numeric/cursor groups.",msx2plus
+msxturbor.svg,"Final artwork: The Panasonic FS-A1GT MSX turbo R with light-gray integrated-keyboard case, cartridge cover, rear vents, black A1 GT / PCM MIDI strip and pale keyboard.",msxturbor
+x68000.svg,"Final artwork: An original light Sharp X68000 twin-tower workstation with matching CRT, keyboard and mouse; both long vertical floppy slots are in the left tower, with status indicators in the right.",x68000,sharpx68000,sharpx68000series
+x1.svg,"Final artwork: A red original Sharp X1 CZ-800C system with matching CRT, separate cassette-bearing desktop unit and a red keyboard with dark keys and numeric pad.",x1,sharpx1,sharpx1series
+pc88.svg,"Final artwork: A representative NEC PC-8801mkII-family desktop with two side-by-side front floppy drives, a period CRT and separate keyboard with numeric pad.",pc88,necpc88,pc8801,necpc8801,pc8800series
+pc98.svg,"Final artwork: An NEC PC-9801VM desktop with two stacked right-side floppy drives, left horizontal vents, period CRT and separate keyboard with numeric pad.",pc98,necpc98,pc9801,necpc9801,pc9821,necpc9821,pc9800series
+fmtowns.svg,"Final artwork: A blue-gray Fujitsu FM Towns tower with two upper floppy drives and a large circular vertical CD-ROM door, paired with a pale keyboard and mouse.",fmtowns,fujitsufmtowns,fmtownsmarty,fujitsufmtownsmarty
+apple2.svg,Final artwork: A beige Apple IIe with sloped integrated brown-key keyboard and a period Apple Monitor III with separate right-hand controls.,apple2,appleii,appleiie,appleiic,appleiiplus,apple2plus
+apple2gs.svg,"Final artwork: An Apple IIGS low pale desktop case with vents and rainbow badge, matching period color CRT, separate keyboard and single-button mouse; external disk drives omitted.",apple2gs,appleiigs
+macintosh.svg,"Final artwork: The original compact Macintosh with integrated CRT, lower-right floppy slot and left speaker grille, plus a short M0110-style keyboard without numeric pad and a single-button mouse.",macintosh,mac,classicmac
+dos.svg,"Final artwork: A period IBM PC-compatible desktop showing a DOS C:\> prompt on a monochrome CRT, with two dark front floppy drives and a Model F-style keyboard with left function-key block and right numeric pad.",dos,msdos,pcdos,freedos
+tandy1000.svg,"Final artwork: The original Tandy 1000 desktop with matching RGB monitor, pale keyboard, two stacked right-side dark floppy drives and lower front connection ports.",tandy1000
+trs80.svg,"Final artwork: A silver-and-black TRS-80 Model I system with monochrome CRT, expansion-interface box and integrated keyboard computer; optional external floppy-drive stacks omitted.",trs80
+coco.svg,"Final artwork: A compact white TRS-80 Color Computer 2 with broad rear vents, pale keys in a dark recess, red BREAK key and a right-edge cartridge opening.",coco,colorcomputer
+bbc.svg,"Final artwork: A BBC Micro Model B with deep cream case, black keyboard deck and ten red function keys.",bbc,bbcmicro,acornbbcmicro,bbcmicrocomputer
+acornarchimedes.svg,"Final artwork: An Acorn Archimedes A3000 with pale integrated keyboard, red function row, matching CRT on a bridge stand and mouse.",acornarchimedes,archimedes
+acornelectron.svg,"Final artwork: A compact cream Acorn Electron with pale keys and olive printed function-guide strip, following the original physical reference.",acornelectron,electron
+ti99.svg,"Final artwork: The silver-and-black TI-99/4A with dark keyboard, upper right ventilation and broad cartridge bay to the right.",ti99,ti994a,texasinstrumentsti994a,ti994
+oric.svg,Final artwork: A compact dark Oric Atmos with red lower edge and modifier/cursor keys around a black main keyboard and spacebar.,oric,oricatmos,oric1
+samcoupe.svg,"Final artwork: A pale SAM Coupe wedge with inset gray keyboard, right key group, blue branding and front disk-module openings.",samcoupe,mgtsamcoupe
+mame.svg,Final artwork: The approved custom-colored upright arcade cabinet with a MAME marquee and three varied screen tiles for multi-machine emulation.,mame
+fbneo.svg,Final artwork: The approved Neo Geo AES arcade stick below a green arcade-board stack containing the approved QFP Emulation chip.,fbneo,finalburnneo,fba,finalburnalpha
+cps1.svg,"Final artwork: A substantial red steel pipe over a short brick-street fragment, inspired by Final Fight without characters; colored gradients, black object outlines and centered ARCADE lettering, without a surrounding frame.",cps1,capcomplaysystem
+cps2.svg,"Final artwork: An original blue angular fighter with broad open shield arcs, inspired by Giga Wing; colored gradients, black object outlines and centered ARCADE lettering, without a surrounding frame.",cps2
+cps3.svg,"Final artwork: Two substantial blue and warm-gold energy streaks meeting at a compact clash spark, inspired by Street Fighter III: 3rd Strike without people; black outlines and centered ARCADE lettering, without a surrounding frame.",cps3
+naomi.svg,"Final artwork: A classic yellow taxi with checker stripe, TAXI roof sign and large round wheels, inspired by Crazy Taxi without people or a HUD; black outlines and centered ARCADE lettering, without a surrounding frame.",naomi,seganaomi
+naomi2.svg,"Final artwork: Two broad red and blue closed boxing gloves meeting at a compact clash spark, inspired by Virtua Fighter 4 without people; colored gradients, black outlines and shared ARCADE lettering, without a canvas frame.",naomi2,seganaomi2
+atomiswave.svg,"Final artwork: A blue dolphin leaping above one broad curling wave, inspired by Dolphin Blue; substantial fins, flukes and rostrum, colored gradients, black outlines and shared ARCADE lettering, without a canvas frame.",atomiswave,sammyatomiswave
+model1.svg,"Final artwork: A low angular red open-wheel racing car inspired by Virtua Racing, with four tires, suspension, cockpit, narrow nose and two wings on one consistent projected plane; shared ARCADE lettering and no canvas frame.",model1,segamodel1
+model2.svg,"Final artwork: Two compact arcade light-gun silhouettes aimed at a concentric target, inspired by Virtua Cop without people; broad receiver/grip/trigger-guard shapes, shared ARCADE lettering and no canvas frame.",model2,segamodel2
+model3.svg,"Final artwork: The approved swept-wing Shooter starfighter reused with a few trailing stars for a Star Wars Trilogy Arcade-inspired space-battle motif, without franchise marks or characters; shared ARCADE lettering and no canvas frame.",model3,segamodel3
+triforce.svg,"Final artwork: A streamlined low blue hover racer with glazed cockpit, swept rear fins, yellow trim and three short colored speed trails, inspired by F-Zero AX; shared ARCADE lettering and no canvas frame.",triforce,segatriforce
+chihiro.svg,"Final artwork: A compact pump-action arcade shotgun controller beside three green claw slashes, inspired by The House of the Dead III without a person or monster; shared ARCADE lettering and no canvas frame.",chihiro,segachihiro
+hikaru.svg,"Final artwork: The approved CPS2 aircraft reused with green materials and two colored rear-booster arcs, inspired by Planet Harriers without characters; shared ARCADE lettering and no canvas frame.",hikaru,segahikaru
+taitotypex.svg,"Final artwork: Red and blue fingerless fighting gloves with empty finger loops and thumb apertures around a small clash spark, inspired by The King of Fighters 2002 Unlimited Match; shared ARCADE lettering and no canvas frame.",taitotypex
+accessibility.svg,"Final artwork: A clear symmetric pale accessibility figure with open arms and separated legs inside a shaded blue circle, with substantial black object outlines.",accessibility,accessible,assistive,a11y
+system.svg,Final artwork: A shaded metal gear with twelve broad teeth around a green circuit-board hub and the approved QFP Emulation chip.,system,systemapps,systemapplications
+other.svg,Final artwork: An open warm-colored storage box with four flaps and three unlabeled document pages; adapts approved archive-box faces and gradients and reuses the approved document artwork.,other,uncategorized,uncategorised,undefined
+3d-printer.svg,"Final artwork: A generic open-frame filament 3D printer with gantry, fan/extruder head, spool, print bed and small layered cube.",3d-printer,3dprinters,3dprinting,additivemanufacturing
+3d-model.svg,"Final artwork: A low-poly icosahedral 3D mesh with mathematically shared vertices, shaded blue triangular faces and a few vertex handles.",3d-model,3dmodels,models,meshes,meshmodels
+cad.svg,Final artwork: The approved folded document page with a broad blue dimensioned mechanical plate/hole drawing and approved drafting pencil; no tiny dimension numbers.,cad,computeraideddesign,technicaldrawings,drafting
+cnc.svg,"Final artwork: A substantial CNC milling column and spindle carriage above a small machined block on a broad T-slot worktable, with a mounted simplified control panel.",cnc,cncmachining,milling,machining
+laser-cutting.svg,Final artwork: A rail-mounted cylindrical laser head with nozzle and short focused beam above a flat material sheet with one broad cut contour.,laser-cutting,lasercutter,laserengraving
+electronics.svg,"Final artwork: A green circuit board with broad traces, visible edge, substantial capacitors and a resistor, reusing the approved QFP chip with all leads placed inside the board.",electronics,circuits,circuitboards,electronicprojects
+robotics.svg,"Final artwork: A generic articulated robot arm with substantial links, three clear joints and a two-finger gripper holding a small cube.",robotics,robots,roboticprojects

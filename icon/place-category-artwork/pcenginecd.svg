@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3.00012207 23 255.8748779 178.875"><title>PC Engine CD-ROM² — assembled interface system</title><desc>The original IFU-30 interface dock with its dark rear control strip and pale CD-ROM² drive on the left, PC Engine console on the right. The top-loading circular CD cover, curved black CD controls and visible HuCard distinguish the assembled system from later integrated models. Individually drawn native SVG. Inspected physical form reference: https://www.ebay.com/itm/375448565732</desc><defs><linearGradient id="cream" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#eee6c4"/><stop offset="1" stop-color="#bfcaac"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#c0c9a9"/><stop offset="1" stop-color="#8ca487"/></linearGradient><linearGradient id="dock" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#7c9080"/><stop offset="1" stop-color="#435d4d"/></linearGradient><linearGradient id="disc" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#dfe4bf"/><stop offset="1" stop-color="#b6c8a6"/></linearGradient></defs><g stroke="#171a19" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 189H232V201H4Z" fill="url(#edge)" stroke-width="1.5"/>
+<path d="M232 189 258 24V36L232 201Z" fill="#93a68a" stroke-width="1.5"/>
+<g transform="matrix(1 0 -.12 .75 30 24)"><rect width="228" height="220" rx="5" fill="url(#edge)"/>
+<rect x="2" y="2" width="224" height="51" rx="2" fill="url(#dock)" stroke-width="1.5"/>
+<path d="M84 3V51M140 3V51" fill="none" stroke="#223f2d" stroke-width="1.3"/>
+<rect x="2" y="57" width="110" height="157" rx="5" fill="url(#cream)" stroke-width="1.5"/>
+<circle cx="57" cy="113" r="50" fill="url(#disc)" stroke-width="1.2"/>
+<path d="M8 159Q57 139 106 159Q103 195 57 204Q13 195 8 159Z" fill="#3a5944" stroke-width="1.1"/>
+<path d="M16 165Q57 151 98 165" fill="none" stroke="#88a681" stroke-width=".8"/>
+<circle cx="12" cy="193" r="6" fill="#2a4e35" stroke-width="1"/>
+<circle cx="100" cy="181" r="3.5" fill="#dae1b7" stroke-width=".8"/>
+<circle cx="99" cy="193" r="4.5" fill="#dae1b7" stroke-width=".8"/>
+<path d="M20 208H27M80 207H89" fill="none" stroke="#5a7c55" stroke-width="2"/>
+<rect x="116" y="57" width="110" height="157" rx="5" fill="url(#cream)" stroke-width="1.5"/>
+<path d="M121 64H219V206H121" fill="none" stroke="#879d7d" stroke-width="1"/>
+<path d="M145 141H201V211H145Z" fill="#496a46" stroke-width="1"/>
+<path d="M149 144H197V203H149Z" fill="#233e31" stroke-width="1"/>
+<ellipse cx="173" cy="171" rx="15" ry="20" transform="rotate(30 173 171)" fill="#7bafb1" stroke="none"/>
+<path d="M156 189 187 151 182 187Z" fill="#d4b868" stroke="none"/>
+<path d="M142 68H201" fill="none" stroke="#9cac83" stroke-width="1"/><text x="43" y="22" font-family="DejaVu Sans,sans-serif" font-size="6" fill="#c3d0b5" stroke="none" text-anchor="middle">INTERFACE UNIT</text><text x="172" y="111" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#b17458" stroke="none" text-anchor="middle">PC Engine</text><text x="57" y="123" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#6d865e" stroke="none" text-anchor="middle">CD-ROM²</text><text x="173" y="35" font-family="DejaVu Sans,sans-serif" font-size="10" fill="#8bb8bb" stroke="none" text-anchor="middle">HE</text><path d="M121 153H139" fill="none" stroke="#728b68" stroke-width="1.2"/><path d="M121 159H139" fill="none" stroke="#728b68" stroke-width="1.2"/><path d="M121 165H139" fill="none" stroke="#728b68" stroke-width="1.2"/><path d="M121 171H139" fill="none" stroke="#728b68" stroke-width="1.2"/><rect x="198" y="17" width="12" height="5" fill="#223f2d" stroke-width=".8"/><rect x="204" y="18" width="5" height="3" fill="#8fbd8d" stroke="none"/>
+</g></g></svg>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14.75 34.625 218.625 195.75"><title>Adventure — treasure map and compass</title><desc>A weathered treasure map with mountain landmark, dotted route, destination cross and small brass compass. Independently drawn vector; photographic form reference: https://massive00.tistory.com/21</desc><defs><linearGradient id="parchment" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#f3deaf" /><stop offset="1" stop-color="#d7b87e" /></linearGradient><linearGradient id="brass" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#edce80" /><stop offset="1" stop-color="#a28245" /></linearGradient></defs><g stroke="#171a19" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M25 49Q43 36 65 44L210 36Q221 47 212 61L228 211Q208 222 187 213L48 226Q35 219 29 207L17 62Z" fill="url(#parchment)" />
+<path d="M25 49Q37 55 32 68L17 69Q12 57 25 49ZM210 36Q201 48 208 57L219 56Q224 44 210 36Z" fill="#b99b66" stroke-width="1.2" />
+<path d="M42 67 49 204 185 195M63 49 70 213M153 43 165 208" fill="none" stroke="#c4aa77" stroke-width=".9" />
+<path d="M83 128 109 78 137 127Z" fill="#a58d63" stroke-width="1.2" />
+<path d="M113 128 139 87 167 128Z" fill="#b29a6d" stroke-width="1.2" />
+<path d="M101 95 109 78 119 97 109 94ZM131 99 139 87 149 102 140 98Z" fill="#f3e4be" stroke="none" />
+<path d="M56 199 83 178 69 152 108 143 147 155 183 121" fill="none" stroke="#a15442" stroke-width="3" stroke-dasharray="4 7" />
+<path d="M176 112 190 128M190 112 176 128" fill="none" stroke="#8a493c" stroke-width="3" />
+<path d="M39 111Q50 101 62 111M38 118Q51 109 64 119M184 72Q196 64 206 74" fill="none" stroke="#829482" stroke-width="1.3" />
+<circle cx="199" cy="196" r="33" fill="url(#brass)" />
+<circle cx="199" cy="196" r="26" fill="#f2e6c3" stroke-width="1.3" />
+<path d="M199 172V177M199 215V220M175 196H180M218 196H223M182 179 186 183M212 209 216 213M182 213 186 209M212 183 216 179" fill="none" stroke="#86724a" stroke-width="1.2" />
+<path d="M199 175 191 196 199 217 207 196Z" fill="#e2d1a3" stroke-width="1.2" />
+<path d="M199 175 191 196H207Z" fill="#b85d4c" stroke-width="1.1" />
+<circle cx="199" cy="196" r="3" fill="#796844" stroke-width=".8" /></g></svg>

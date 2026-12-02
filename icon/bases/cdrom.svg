@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="23 12 82 82" width="512" height="512">
   <defs>
     <radialGradient id="disc-face" cx="35%" cy="28%" r="78%"><stop stop-color="#ffffff"/><stop offset=".35" stop-color="#dbe5e9"/><stop offset=".72" stop-color="#a9bac2"/><stop offset="1" stop-color="#667a85"/></radialGradient>
     <linearGradient id="disc-sheen" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#43b3cf" stop-opacity=".55"/><stop offset=".34" stop-color="#b3c5e8" stop-opacity=".2"/><stop offset=".62" stop-color="#e5a7ca" stop-opacity=".42"/><stop offset="1" stop-color="#f3cd76" stop-opacity=".48"/></linearGradient>

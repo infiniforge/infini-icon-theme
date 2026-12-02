@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="13.625 37.6875 230.9375 195.625"><title>Travel — luggage, passport and globe</title><desc>A wide vintage-style suitcase with short carrying handle, twin brass latches, lid seam, reinforced corners and luggage tag; passport and miniature globe. Independently drawn vector. Case form reference: https://s16home.com/products/vintage-leather-luggage-c-1941</desc><defs><linearGradient id="case" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#8db8be" /><stop offset="1" stop-color="#467a8b" /></linearGradient><linearGradient id="passport" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#9c5f64" /><stop offset="1" stop-color="#623643" /></linearGradient><linearGradient id="sea" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#8ac6ca" /><stop offset="1" stop-color="#4e8eac" /></linearGradient><linearGradient id="land" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#b7c287" /><stop offset="1" stop-color="#739361" /></linearGradient><linearGradient id="brass" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#f2dc9a" /><stop offset="1" stop-color="#af8f51" /></linearGradient></defs><g stroke="#171a19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M75 106V89Q75 80 85 80H133Q143 80 143 89V106H134V93Q134 90 131 90H87Q84 90 84 93V106Z" fill="#394b50" />
+<rect x="24" y="104" width="174" height="114" rx="12" fill="url(#case)" />
+<path d="M25 132H197" fill="none" stroke="#2f5e6c" stroke-width="2" />
+<path d="M34 113H186M34 209H187" fill="none" stroke="#c0d6cc" stroke-width="1.1" />
+<path d="M25 117Q25 105 38 105H46V112H39Q33 112 33 119V126H25ZM176 105H185Q197 105 197 118V126H189V119Q189 112 183 112H176Z" fill="#3b6a78" stroke-width="1.2" />
+<path d="M25 196H33V202Q33 210 40 210H47V217H38Q25 217 25 205ZM189 196H197V205Q197 217 184 217H176V210H183Q189 210 189 203Z" fill="#3b6a78" stroke-width="1.2" />
+<path d="M48 122H68V155H48ZM151 122H171V155H151Z" fill="url(#brass)" stroke-width="1.4" />
+<path d="M52 125H64V133H52ZM155 125H167V133H155Z" fill="#f4d58d" stroke-width="1" />
+<rect x="53" y="138" width="10" height="11" rx="2" fill="#9d8655" stroke-width="1" /><rect x="156" y="138" width="10" height="11" rx="2" fill="#9d8655" stroke-width="1" />
+<path d="M58 142V145M161 142V145" fill="none" stroke="#394b48" stroke-width="1.2" />
+<path d="M70 102 37 122" fill="none" stroke="#80634a" stroke-width="2.5" />
+<g transform="rotate(-14 32 137)"><rect x="19" y="116" width="26" height="43" rx="3" fill="#d9be80" />
+<rect x="24" y="128" width="16" height="21" fill="#f2e7c8" stroke-width=".8" />
+<path d="M27 134H37M27 140H35" fill="none" stroke="#938264" stroke-width=".9" />
+<circle cx="32" cy="121" r="1.6" fill="#8d7853" stroke-width=".7" /></g>
+<circle cx="207" cy="75" r="36" fill="url(#sea)" />
+<path d="M184 49 195 44 207 45 211 56 202 64 204 72 191 74 184 64 178 60ZM213 77 225 78 233 88 226 101 213 106 209 96 202 89Z" fill="url(#land)" stroke-width="1" />
+<path d="M172 74H242M207 40Q186 74 207 110M207 40Q228 74 207 110" fill="none" stroke="#d2e0bd" stroke-width=".9" />
+<g transform="rotate(8 208 185)"><rect x="178" y="141" width="60" height="88" rx="4" fill="url(#passport)" />
+<path d="M184 146V223" fill="none" stroke="#c18a7a" stroke-width="1.1" />
+<path d="M191 157H226" fill="none" stroke="#debf7d" stroke-width="2.3" />
+<circle cx="208" cy="185" r="12" fill="none" stroke="#d5b77c" stroke-width="1.3" />
+<path d="M196 185H220M208 173Q198 185 208 197M208 173Q218 185 208 197M191 214H225" fill="none" stroke="#d5b77c" stroke-width="1" />
+</g></g></svg>

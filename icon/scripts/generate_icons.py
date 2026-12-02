@@ -10,7 +10,9 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from icon_style import DEFAULT_APPEARANCE, DEFAULT_PALETTE, display_label, resolve_icon_style
+from icon_style import DEFAULT_APPEARANCE, DEFAULT_PALETTE, display_label, resolve_icon_style, LABEL_RECT, LABEL_BASELINE
+from svg_artwork import svg_artwork, svg_overlay, artwork_document
+from artwork_catalog import ARTWORK_DIR, load_artwork_catalog, preferred_sources, normalized_alias
 
 
 HERE = Path(__file__).resolve().parent
@@ -22,8 +24,6 @@ THEME_DIR = ICON_DIR.parent / "default theme"
 OUTPUT_DIR = THEME_DIR / "svg"
 SVG_NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG_NS)
-
-FOLDER_OVERLAY_DIR = ICON_DIR / "place-category-artwork" / "folder-overlays"
 
 DIRECTORIES = [
     ('internal-storage', 'INTERNAL STORAGE'),
@@ -78,24 +78,14 @@ DIRECTORIES = [
 ]
 
 
-def load_folder_overlay(directory: str, opacity: float = 0.5, overlay_dir: Path = FOLDER_OVERLAY_DIR) -> str:
-    path = overlay_dir / f"{directory}.svg"
-    if not path.is_file():
-        raise FileNotFoundError(f"Missing folder overlay artwork: {path}")
-    root = ET.parse(path).getroot()
-    if root.tag.rsplit("}", 1)[-1] != "svg":
-        raise ValueError(f"Folder overlay root element is not svg: {path}")
-    if root.attrib.get("viewBox", "").replace(",", " ").split() != ["0", "0", "128", "128"]:
-        raise ValueError(f"Folder overlay must use viewBox 0 0 128 128: {path}")
-    fragments = [
-        ET.tostring(child, encoding="unicode")
-        for child in root
-        if child.tag.rsplit("}", 1)[-1] not in {"defs", "title", "desc"}
-    ]
-    if not fragments:
-        raise ValueError(f"Folder overlay has no artwork: {path}")
-    return f'<g opacity="{opacity:.4g}">{"".join(fragments)}</g>'
-
+def load_directory_marker(directory: str, sources, style=None) -> str:
+    source = sources.get(normalized_alias(directory))
+    if source is None:
+        return ""
+    style = style or resolve_icon_style()
+    size = 128.0 * style.overlay_scale
+    inset = (128.0 - size) / 2
+    return svg_overlay(source["place_data"], source["filename"], inset, inset, size, size, style=style)
 
 
 def slug(value: str) -> str:
@@ -136,18 +126,18 @@ def load_base_assignments(file_rows: list[dict[str, str]]) -> dict[str, dict[str
 
 def svg_for(row: dict[str, str], base_svg: str, label: str, marker: str = "", style=None) -> str:
     style = style or resolve_icon_style()
-    root = ET.fromstring(base_svg)
-    art = "".join(ET.tostring(child, encoding="unicode") for child in root)
+    art = svg_artwork(base_svg, "base.svg", 0, 0, 128, 128, 1.0, style)
     visible_label = display_label(label)
     safe_label = html.escape(visible_label, quote=True)
     color = style.label_color(visible_label)
     safe_title = html.escape(row["identifier"])
     # Callers supply directory markers from preprocessed appearance overlays.
     marker_art = marker
+    label_x, label_y, label_width, label_height = LABEL_RECT
     # Folder variants are identified by their pictogram stamp. Keep the bottom
     # description plaque for file extensions and URI schemes only.
-    badge = "" if row["category"] == "directory_type" else f'''  <rect x="5" y="96" width="118" height="27" rx="8" fill="{color}" stroke="{style.label_outline}" stroke-width="1.5"/>
-  <text x="64" y="115" text-anchor="middle" fill="{style.label_foreground}" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700">{safe_label}</text>
+    badge = "" if row["category"] == "directory_type" else f'''  <rect x="{label_x:g}" y="{label_y:g}" width="{label_width:g}" height="{label_height:g}" rx="8" fill="{color}" stroke="{style.label_outline}" stroke-width="1.5" stroke-opacity="{style.overlay_outline_opacity:g}"/>
+  <text x="64" y="{LABEL_BASELINE:g}" text-anchor="middle" fill="{style.label_foreground}" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700">{safe_label}</text>
 '''
     return f'''<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="{SVG_NS}" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
@@ -159,14 +149,18 @@ def svg_for(row: dict[str, str], base_svg: str, label: str, marker: str = "", st
     </linearGradient>
   </defs>
   {art}
-  {marker_art}
+{marker_art}
 {badge}</svg>
 '''
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--directories-only", action="store_true",
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--from-inventory", action="store_true", help="Use a reviewed legacy type inventory")
+    mode.add_argument("--from-metadata", action="store_true",
+                        help="Recompose all reviewed icons without changing type assignments")
+    mode.add_argument("--directories-only", action="store_true",
                         help="Regenerate directory stamps, preserving existing file/URI artwork and assignments")
     parser.add_argument("--theme-dir", type=Path, default=THEME_DIR,
                         help="Theme source/output directory (defaults to the canonical theme)")
@@ -180,22 +174,52 @@ def main() -> int:
                         help="Registered appearance profile (currently: default)")
     parser.add_argument("--palette", default=DEFAULT_PALETTE,
                         help="Registered label palette (currently: default)")
-    parser.add_argument("--folder-overlays-dir", type=Path, default=FOLDER_OVERLAY_DIR,
-                        help="Source directory for folder badge SVGs")
+    parser.add_argument("--artwork-dir", type=Path, default=ARTWORK_DIR,
+                        help="Unified place/category source directory containing the alias CSV")
     args = parser.parse_args()
     style = resolve_icon_style(args.appearance, args.palette)
+    sources = preferred_sources(load_artwork_catalog(args.artwork_dir))
     theme_dir = args.theme_dir
     output_dir = theme_dir / "svg"
     base_dir = args.base_dir
-    if not CSV_PATH.is_file():
-        print(f"Supported type CSV not found: {CSV_PATH}", file=sys.stderr)
-        return 2
-    with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as source:
-        rows = [row for row in csv.DictReader(source) if row["category"] in {"file_type", "uri_type"}]
-    file_rows = [row for row in rows if row["category"] == "file_type"]
-    if not file_rows:
-        print("No file_type or uri_type rows found.", file=sys.stderr)
-        return 2
+    if not args.directories_only and not args.from_inventory:
+        metadata_path = theme_dir / "metadata.csv"
+        with metadata_path.open(encoding="utf-8-sig", newline="") as source:
+            metadata = list(csv.DictReader(source))
+        output_dir.mkdir(parents=True, exist_ok=True)
+        for row in metadata:
+            base_path = base_dir / Path(row["base_artwork"]).name
+            base = base_path.read_text(encoding="utf-8")
+            role = row["identifier"].removeprefix("directory:")
+            if row["category"] == "base_fallback" or (row["category"] == "directory_type" and role == "directory"):
+                art = artwork_document(base, base_path.name, style=style)
+            else:
+                marker = ""
+                if row["category"] == "directory_type":
+                    marker = load_directory_marker(role, sources, style=style)
+                art = svg_for(row, base, row["display_label"], marker, style).encode("utf-8")
+            (output_dir / row["filename"]).write_bytes(art)
+        from build_icon_theme import main as package_theme
+        package_theme(["--no-layout", "--theme-source", str(theme_dir), "--base-source", str(base_dir), "--artwork-dir", str(args.artwork_dir),
+                       "--theme-id", args.theme_id, "--theme-name", args.theme_name,
+                       "--appearance", args.appearance, "--palette", args.palette])
+        print(f"Recomposed {len(metadata)} reviewed icons without changing metadata")
+        return 0
+
+    rows = []
+    file_rows = []
+    # Directory-only regeneration keeps the reviewed file/URI metadata in place
+    # and must not depend on the independently evolving runtime inventory CSV.
+    if not args.directories_only:
+        if not CSV_PATH.is_file():
+            print(f"Supported type CSV not found: {CSV_PATH}", file=sys.stderr)
+            return 2
+        with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as source:
+            rows = [row for row in csv.DictReader(source) if row["category"] in {"file_type", "uri_type"}]
+        file_rows = [row for row in rows if row["category"] == "file_type"]
+        if not file_rows:
+            print("No file_type or uri_type rows found.", file=sys.stderr)
+            return 2
     assignments = {} if args.directories_only else load_base_assignments(file_rows)
 
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -215,7 +239,7 @@ def main() -> int:
     used_names: set[str] = set()
     jobs = [] if args.directories_only else [(row, row["extensions"] or row["identifier"], None) for row in rows]
     for directory, label in DIRECTORIES:
-        marker = load_folder_overlay(directory, opacity=style.folder_overlay_opacity, overlay_dir=args.folder_overlays_dir)
+        marker = load_directory_marker(directory, sources, style=style)
         jobs.append(({
             "category": "directory_type",
             "identifier": f"directory:{directory}",
@@ -289,7 +313,8 @@ def main() -> int:
         writer.writerows(metadata)
     print(f"Generated {len(metadata)} SVG icons in {output_dir}")
     from build_icon_theme import main as package_theme
-    package_theme(["--theme-source", str(theme_dir), "--base-source", str(base_dir),
+    package_theme([*(["--no-layout"] if args.directories_only else []),
+                   "--theme-source", str(theme_dir), "--base-source", str(base_dir), "--artwork-dir", str(args.artwork_dir),
                    "--theme-id", args.theme_id, "--theme-name", args.theme_name,
                    "--appearance", args.appearance, "--palette", args.palette])
     return 0

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.25 37.625 247.5 204.375"><title>Famicom Disk System — drive and RAM Adapter</title><desc>The original red disk-drive housing has a black front disk slot and yellow eject control. Beside it sits the black ribbed RAM Adapter with its attached cable and connector. The adapter is shown as the original cartridge-shaped unit, rather than an invented gamepad. Independently drawn native vectors; photographic form reference: https://www.ebay.com/itm/365326461037</desc><defs><linearGradient id="red" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#b76968"/><stop offset="1" stop-color="#873d4e"/></linearGradient><linearGradient id="frontRed" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#a95459"/><stop offset="1" stop-color="#71333f"/></linearGradient><linearGradient id="black" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#566260"/><stop offset="1" stop-color="#293630"/></linearGradient><linearGradient id="yellow" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#e4c572"/><stop offset="1" stop-color="#b48a3b"/></linearGradient></defs><g stroke="#171a19" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M49 99C32 51 79 47 102 80C123 113 94 124 68 130" fill="none" stroke="#293934" stroke-width="3.5"/>
+<path d="M93 113 111 39H246L228 113Z" fill="url(#red)"/>
+<path d="M228 113 246 39V104L228 178Z" fill="#753844"/>
+<path d="M93 113H228V178H93Z" fill="url(#frontRed)"/>
+<g transform="matrix(1 0 -.243243 1 111 39)"><path d="M8 3H127V45H8Z" fill="none" stroke="#703845" stroke-width="1.2"/>
+<path d="M51 40H79V44H51Z" fill="none" stroke="#703845" stroke-width="1.2"/>
+<path d="M13 8H121" fill="none" stroke="#cb8a7f" stroke-width=".7"/></g>
+<path d="M96 122H225V169H96Z" fill="url(#black)" stroke-width="1.2"/>
+<rect x="103" y="130" width="101" height="27" rx="1" fill="#172b28" stroke-width="1.1"/>
+<path d="M108 137H198V150H108Z" fill="#0f201e" stroke="#5a6760" stroke-width="1.1"/>
+<path d="M181 144H199L202 154H184Z" fill="url(#yellow)" stroke-width="1.1"/>
+<path d="M104 161H149M104 164H139" fill="none" stroke="#9ca99a" stroke-width=".9"/>
+<path d="M212 131H220M212 136H220M212 141H220M212 146H220M98 168H222" fill="none" stroke="#9da995" stroke-width=".65"/>
+<g transform="rotate(-8 47 148)">
+<path d="M10 96H84V208H10Z" fill="url(#black)"/>
+<path d="M10 96 14 91H88L84 96Z" fill="#64726a" stroke-width="1.2"/>
+<path d="M84 96 88 91V203L84 208Z" fill="#202f2c" stroke-width="1.2"/>
+<path d="M15 103H78M15 126H78" fill="none" stroke="#758077" stroke-width=".8"/>
+<text x="47" y="147" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="8" fill="#c4cbb6" stroke="none">RAM ADAPTER</text><path d="M11 111H83" fill="none" stroke="#162b25" stroke-width="1.8"/><path d="M11 115H83" fill="none" stroke="#162b25" stroke-width="1.8"/><path d="M11 119H83" fill="none" stroke="#162b25" stroke-width="1.8"/><path d="M11 123H83" fill="none" stroke="#162b25" stroke-width="1.8"/><path d="M11 127H83" fill="none" stroke="#162b25" stroke-width="1.8"/><path d="M20 180H72M20 185H61" fill="none" stroke="#6c7d6d" stroke-width=".65"/></g>
+<path d="M16 165C-12 179 3 221 44 228" fill="none" stroke="#293934" stroke-width="3.5"/>
+<path d="M44 218 77 226 73 241 40 234Z" fill="#2c3b34" stroke-width="1.5"/>
+<path d="M50 221 47 234M56 223 53 235" fill="none" stroke="#637064" stroke-width="1.1"/></g></svg>

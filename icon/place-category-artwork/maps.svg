@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15.875 18.875 222.375 206.25">
+<title>Maps — folded road map and location pin</title>
+<desc>An accordion-folded paper road map with colored terrain, roads, a dashed red route and a prominent red location pin. Independently drawn vector; Photographic form reference: https://www.ebay.com/itm/267534810550</desc>
+<defs><linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf1d0" /><stop offset="1" stop-color="#e3d9b4" /></linearGradient><linearGradient id="pin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f88062" /><stop offset="0.5" stop-color="#d7433d" /><stop offset="1" stop-color="#a72736" /></linearGradient></defs>
+<g stroke="#171a19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M17 72 81 49 143 68 210 44 237 198 171 221 108 201 44 224Z" fill="url(#paper)" />
+<path d="M81 49 108 201 171 221 143 68Z" fill="#d4d8b5" stroke-width="1.1" />
+<path d="M210 44 143 68 171 221 237 198Z" fill="#f7edca" stroke-width="1.1" />
+<path d="M31 93 59 84 76 117 63 144 87 180 64 210 44 217 29 134Z" fill="#b2c79c" stroke="none" />
+<path d="M126 91 159 83 165 106 158 125 171 148 168 169 142 160 135 137 116 120Z" fill="#a6bf8b" stroke="none" />
+<path d="M220 111 198 119 194 145 214 152 225 176 232 182Z" fill="#b9cf9c" stroke="none" />
+<path d="M41 101Q102 89 119 127T212 191" fill="none" stroke="#fdfaf0" stroke-width="9" />
+<path d="M36 166 99 145 159 168 226 140M67 63 85 118 109 201M170 61 186 114 169 193" fill="none" stroke="#a8a18b" stroke-width="3.2" />
+<path d="M36 166 99 145 159 168 226 140M67 63 85 118 109 201M170 61 186 114 169 193" fill="none" stroke="#fff9e7" stroke-width="1.8" />
+<path d="M41 101Q102 89 119 127T212 191" fill="none" stroke="#85b8ba" stroke-width="5" />
+<path d="M49 187 84 174 101 181 125 160 136 132 165 122 178 105" fill="none" stroke="#e15b43" stroke-width="4" stroke-dasharray="5 7" />
+<circle cx="49" cy="187" r="4" fill="#f5eee0" stroke="#a64b3d" stroke-width="1.4" />
+<path d="M81 50 108 201M143 69 171 220" fill="none" stroke="#9da48c" stroke-width="1.2" />
+<path d="M178 20C157 20 142 35 142 54C142 77 164 100 179 120C195 97 215 76 215 54C215 34 199 20 178 20Z" fill="url(#pin)" />
+<circle cx="179" cy="54" r="13" fill="#f7e8cb" stroke="#9e3b35" stroke-width="1.5" />
+<path d="M155 48Q159 31 175 29" fill="none" stroke="#ffb496" stroke-width="2" />
+</g>
+</svg>

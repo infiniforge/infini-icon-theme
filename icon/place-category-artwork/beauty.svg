@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12.875 53.75 212.625 189.375">
+<title>Beauty — red lips and lipstick</title>
+<desc>Warm bright-red lips above a diagonally held dark lipstick tube with gold collar and slanted red bullet. Independently drawn vector; Photographic form reference: https://ibacosmetics.com/products/iba-matte-forever-non-transfer-lipstick</desc>
+<defs><linearGradient id="lips" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fa7565" /><stop offset="0.5" stop-color="#ed413e" /><stop offset="1" stop-color="#b82035" /></linearGradient><linearGradient id="lowerlip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2635b" /><stop offset="0.5" stop-color="#dd3443" /><stop offset="1" stop-color="#a52138" /></linearGradient><linearGradient id="tube" x1="0" y1="0" x2="1" y2=".7"><stop offset="0" stop-color="#454149" /><stop offset="0.5" stop-color="#11161c" /><stop offset="1" stop-color="#39343f" /></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe4a0" /><stop offset="0.5" stop-color="#b1853c" /><stop offset="1" stop-color="#edcb75" /></linearGradient><linearGradient id="lipstick" x1="0" y1="0" x2="1" y2=".7"><stop offset="0" stop-color="#ff7661" /><stop offset="0.5" stop-color="#dc313d" /><stop offset="1" stop-color="#992135" /></linearGradient></defs>
+<g stroke="#171a19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 91C35 81 48 54 70 55C83 55 87 65 96 65C105 65 112 56 125 58C146 62 158 81 177 91C152 95 131 101 97 102C63 102 39 96 14 91Z" fill="url(#lips)" />
+<path d="M14 91C42 94 67 93 96 95C124 97 151 93 177 91C156 122 132 137 99 138C66 139 39 123 14 91Z" fill="url(#lowerlip)" />
+<path d="M18 92C48 95 66 89 95 93C124 97 150 94 173 92C145 99 125 105 98 104C65 104 41 98 18 92Z" fill="#6d2934" stroke-width=".8" />
+<path d="M42 80Q61 61 74 65M52 119Q76 131 107 128" fill="none" stroke="#ff9c83" stroke-width="1.7" />
+<g transform="translate(185 167) rotate(22)">
+<path d="M-12-32V-79Q-12-86-7-88Q3-86 12-75V-32Z" fill="url(#lipstick)" />
+<path d="M-12-79Q-12-86-7-88Q6-83 12-75Q2-69-12-79Z" fill="#ff8c77" stroke-width="1.1" />
+<path d="M-7-73V-38" fill="none" stroke="#f57d70" stroke-width="1.3" />
+<path d="M-16-34H16V-11H-16Z" fill="url(#gold)" />
+<path d="M-12-30V-15M12-30V-15" fill="none" stroke="#9c7336" stroke-width="1" />
+<rect x="-22" y="-13" width="44" height="86" rx="3" fill="url(#tube)" />
+<path d="M-21-5H21M-21 65H21" fill="none" stroke="url(#gold)" stroke-width="2.2" />
+<path d="M-14 2V56" fill="none" stroke="#68616a" stroke-width="1.8" />
+</g></g></svg>

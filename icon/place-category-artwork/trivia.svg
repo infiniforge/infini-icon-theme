@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="32.75 14.75 205.5 217.125"><title>Trivia — question card and buzzer</title><desc>A large question card with three answer buttons beside a red tabletop buzzer. Independently drawn vector; photographic form reference: https://www.hema.nl/cadeau/interesse/spelletjes/party-buzzer-game-wie-is-de-slimste%3F--61160341.html</desc><defs><linearGradient id="paper" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#fff9e6"/><stop offset="1" stop-color="#dcd9c1"/></linearGradient><linearGradient id="red" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#ef9a7d"/><stop offset="1" stop-color="#bf5958"/></linearGradient><linearGradient id="base" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#7c9188"/><stop offset="1" stop-color="#405b56"/></linearGradient></defs><g stroke="#171a19" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-6 123 120)"><rect x="43" y="23" width="157" height="193" rx="6" fill="url(#paper)"/>
+<path d="M60 45H180" fill="none" stroke="#71998d" stroke-width="7"/>
+<path d="M93 91C93 62 142 62 145 88C148 108 121 110 121 131" fill="none" stroke="#4d7877" stroke-width="9"/>
+<circle cx="121" cy="147" r="5.8" fill="#4d7877" stroke="none"/>
+<rect x="59" y="172" width="31" height="17" rx="4" fill="#96b79a" stroke-width="1.2"/><rect x="104" y="172" width="31" height="17" rx="4" fill="#d5b775" stroke-width="1.2"/><rect x="149" y="172" width="31" height="17" rx="4" fill="#87a9b3" stroke-width="1.2"/>
+</g>
+<path d="M163 202V219Q200 242 237 219V202Z" fill="url(#base)"/>
+<ellipse cx="200" cy="202" rx="37" ry="13" fill="#59736a" stroke-width="1.5"/>
+<path d="M171 190V201Q200 216 229 201V190Z" fill="#b75858" stroke-width="1.5"/>
+<ellipse cx="200" cy="190" rx="29" ry="16" fill="url(#red)"/>
+<path d="M180 185Q191 176 208 181" fill="none" stroke="#fac5a1" stroke-width="2"/></g></svg>

@@ -7,13 +7,25 @@
       <stop offset="1" stop-color="#ffffff" stop-opacity="0.08"/>
     </linearGradient>
   </defs>
-  <defs xmlns="http://www.w3.org/2000/svg"><linearGradient id="case" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#c9b9f5" /><stop offset="1" stop-color="#8067c5" /></linearGradient><linearGradient id="panel" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#fff" /><stop offset="1" stop-color="#f0ebfb" /></linearGradient></defs>
-  <path xmlns="http://www.w3.org/2000/svg" d="M25 18h65l15 15v78H25z" fill="url(#case)" stroke="#000000" stroke-width="4" stroke-linejoin="round" />
-  <path xmlns="http://www.w3.org/2000/svg" d="M42 19v31h43V19M43 111V70h44v41" fill="url(#panel)" stroke="#000000" stroke-width="3.5" stroke-linejoin="round" />
-  <circle xmlns="http://www.w3.org/2000/svg" cx="65" cy="88" r="8" fill="#55bea0" stroke="#000000" stroke-width="3" />
-  <path xmlns="http://www.w3.org/2000/svg" d="M48 77h15" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+  <g data-composition="base" transform="matrix(1.0801688 0 0 1.0801688 -5.1308017 -3.5105485)"><g xmlns="http://www.w3.org/2000/svg" data-overlay-artwork="original" opacity="1"><g><defs>
+    <linearGradient id="icon-base-floppy-case" x2=".9" y2="1"><stop stop-color="#667ac9" /><stop offset="1" stop-color="#263655" /></linearGradient>
+    <linearGradient id="icon-base-floppy-metal" x2="1" y2="1"><stop stop-color="#f6fafc" /><stop offset=".45" stop-color="#b3c2cd" /><stop offset="1" stop-color="#718592" /></linearGradient>
+    <linearGradient id="icon-base-floppy-infini" x2="1" y2="0"><stop stop-color="#21a6b6" /><stop offset=".5" stop-color="#5f5acb" /><stop offset="1" stop-color="#c052ae" /></linearGradient>
+  </defs>
+  <path d="M10 5h92l16 16v99H10z" fill="url(#icon-base-floppy-case)" stroke="#14212e" stroke-width="3.5" stroke-linejoin="round" />
+  <path d="M29 6h60v33a4 4 0 0 1-4 4H33a4 4 0 0 1-4-4z" fill="url(#icon-base-floppy-metal)" stroke="#172936" stroke-width="2.5" />
+  <path d="M68 11h13v24H68z" fill="#263b4b" stroke="#eef5f8" stroke-width="1.5" />
+  <path d="M35 11h4v25h-4z" fill="#f3f7fa" opacity=".7" />
+  <rect x="23" y="56" width="82" height="51" rx="3" fill="#faf7eb" stroke="#152635" stroke-width="2.5" />
+  <path d="M24 58h80v7H24z" fill="#e5d9b7" />
+  <g id="icon-base-infinity-logo" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 80C53 65 41 68 41 79S53 94 64 80C75 66 87 65 87 79S75 95 64 80" stroke="#ffffff" stroke-width="5.5" />
+    <path d="M64 80C53 65 41 68 41 79S53 94 64 80C75 66 87 65 87 79S75 95 64 80" stroke="url(#icon-base-floppy-infini)" stroke-width="3.2" />
+  </g>
+  <path d="M32 98h64" stroke="#c8bfa8" stroke-width="1.5" />
+  <path d="M17 112h8v5h-8zm86 0h8v5h-8z" fill="#152635" />
+</g></g></g>
 
-  
-  <rect x="5" y="96" width="118" height="27" rx="8" fill="#a63a3a" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="64" y="115" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700">UFS2</text>
+  <rect x="0.75" y="100.75" width="126.5" height="26.5" rx="8" fill="#a63a3a" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5"/>
+  <text x="64" y="120" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700">UFS2</text>
 </svg>

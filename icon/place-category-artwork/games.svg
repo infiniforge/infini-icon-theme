@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="7.25 48.875 241.5 147.6903974"><title>Games — modern controller</title><desc>A balanced modern game controller with directional pad, twin sticks, touchpad and four face buttons. Independently drawn vector; photographic form reference: https://www.xzone.de/konsole-playstation-5-slim-1-tb-weiss</desc><defs><linearGradient id="shell" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#f0f0e8" /><stop offset="1" stop-color="#c6d0ca" /></linearGradient><linearGradient id="grip" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#454e50" /><stop offset="1" stop-color="#202a30" /></linearGradient><linearGradient id="stick" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#626d6a" /><stop offset="1" stop-color="#293337" /></linearGradient></defs><g stroke="#171a19" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M41 66V56Q41 50 48 50H87V68M169 68V50H208Q215 50 215 57V66" fill="#455054" />
+<path d="M41 66C25 76 20 102 14 133L9 171C5 194 24 203 41 188L82 157C97 146 159 146 174 157L215 188C232 203 251 194 247 171L242 133C236 102 231 76 215 66C197 56 176 57 159 61H97C80 57 59 56 41 66Z" fill="url(#shell)" />
+<path d="M58 137 29 182Q23 194 13 186M198 137 227 182Q233 194 243 186" fill="none" stroke="#9eaea9" stroke-width="2" />
+<path d="M90 102Q128 96 166 102L181 148Q167 164 151 158H105Q89 164 75 148Z" fill="url(#grip)" />
+<rect x="91" y="68" width="74" height="39" rx="5" fill="#cdd6d0" stroke-width="1.4" />
+<path d="M96 72H160" fill="none" stroke="#f7f8ee" stroke-width="1.3" />
+<path d="M58 94H72V104H82V118H72V128H58V118H48V104H58Z" fill="url(#stick)" stroke-width="1.3" />
+<circle cx="97" cy="136" r="20" fill="#1b282d" /><circle cx="97" cy="136" r="14" fill="url(#stick)" stroke-width="1.2" />
+<circle cx="159" cy="136" r="20" fill="#1b282d" /><circle cx="159" cy="136" r="14" fill="url(#stick)" stroke-width="1.2" />
+<g stroke-width="1.3"><circle cx="195" cy="98" r="7" fill="#8fb391" /><circle cx="182" cy="111" r="7" fill="#83a5bf" /><circle cx="208" cy="111" r="7" fill="#cd7e72" /><circle cx="195" cy="124" r="7" fill="#d6b66e" /></g>
+<path d="M121 124H135M121 130H135" fill="none" stroke="#9baaa3" stroke-width="1.2" />
+<circle cx="128" cy="136" r="5" fill="#a4b7ac" stroke-width="1" /></g></svg>

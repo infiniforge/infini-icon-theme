@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="9.125 29 237.75 193.125"><title>Sufami Turbo — dual-slot adapter</title><desc>The original grey cartridge adapter with its wide flared shoulders, two independent recessed cartridge sockets labelled A and B, central printed panel and projecting lower cartridge section. Colours are taken from a physical grey unit, not the purple promotional rendering. Independently drawn native vectors; photographic form reference: https://shopee.tw/SFC-%E8%B6%85%E4%BB%BB-%E8%B6%85%E7%B4%9A%E7%B4%85%E7%99%BD%E6%A9%9F-%E8%90%AC%E4%BB%A3Bandai-SUFAMI-TURBO-%E8%BD%89%E6%8E%A5%E5%8D%A1-%E8%BD%89%E6%8F%9B%E5%99%A8-%E5%8E%9F%E5%BB%A0%E9%80%B1%E9%82%8A-%E6%AD%A3%E7%89%88%E9%85%8D%E4%BB%B6-%E6%97%A5%E7%89%88%E9%81%A9%E7%94%A8-i.252445604.22985700962</desc><defs><linearGradient id="grey" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#a9b3a3"/><stop offset="1" stop-color="#758978"/></linearGradient><linearGradient id="front" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#95a591"/><stop offset="1" stop-color="#6d806c"/></linearGradient><linearGradient id="slot" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="#536c57"/><stop offset="1" stop-color="#2e4937"/></linearGradient></defs><g stroke="#171a19" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M35 141H220V221H35Z" fill="url(#front)"/>
+<path d="M35 151H220" fill="none" stroke="#aeb9a1" stroke-width="1.2"/>
+<rect x="73" y="175" width="110" height="12" rx="5" fill="#394f3e" stroke="#b2bba5" stroke-width="1.5"/>
+<path d="M79 178H178M111 176V185M145 176V185" fill="none" stroke="#71836d" stroke-width=".9"/>
+<path d="M26 32H231L245 100Q248 109 238 120L234 145H22L18 120Q8 109 11 100Z" fill="url(#grey)"/>
+<path d="M26 32 19 95Q15 104 21 114L26 134H231L236 114Q241 104 237 95L231 32" fill="none" stroke="#bbc4ac" stroke-width="1.2"/>
+<path d="M34 36H117V76Q77 88 34 76Z" fill="url(#slot)" stroke-width="1.4"/>
+<path d="M138 36H221V76Q179 88 138 76Z" fill="url(#slot)" stroke-width="1.4"/>
+<path d="M42 39V71Q78 79 110 71M145 39V71Q181 79 214 71" fill="none" stroke="#8e9e86" stroke-width="1.1"/>
+<path d="M27 30H38L43 77H31ZM119 30H135V79H120ZM220 30H231L227 77H215Z" fill="#a5b39b" stroke-width="1.3"/>
+<text x="77" y="61" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#b8c4a9" stroke="none">A</text>
+<text x="180" y="61" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#b8c4a9" stroke="none">B</text>
+<rect x="68" y="98" width="121" height="33" rx="4" fill="none" stroke="#6d836b" stroke-width="1"/>
+<text x="128" y="119" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="13" fill="#e1e5ce" stroke="none">SUFAMI TURBO</text></g></svg>

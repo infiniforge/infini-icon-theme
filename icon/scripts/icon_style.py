@@ -5,6 +5,9 @@ from dataclasses import dataclass
 
 DEFAULT_PALETTE = "default"
 DEFAULT_APPEARANCE = "default"
+# Label stroke ends at the square canvas boundary; no extra bottom margin.
+LABEL_RECT = (0.75, 100.75, 126.5, 26.5)
+LABEL_BASELINE = 120.0
 
 # New palettes can be registered here without changing icon composition.
 PALETTES = {
@@ -20,11 +23,16 @@ APPEARANCE_STYLES = {
     DEFAULT_APPEARANCE: {
         "label_foreground": "#ffffff",
         "label_outline": "#ffffff",
-        "place_overlay_opacity": 0.5,
-        "category_overlay_opacity": 0.5,
-        "folder_overlay_opacity": 0.5,
-        "file_overlay_opacity": 1.0,
+        "place_overlay_opacity": 0.85,
+        "category_overlay_opacity": 0.85,
+        "folder_overlay_opacity": 0.85,
+        "file_overlay_opacity": 0.85,
         "file_overlay_scale": 0.75,
+        "overlay_scale": 0.60,
+        "overlay_opacity": 0.85,
+        "overlay_outline": "#ffffff",
+        "overlay_outline_width": 2.0,
+        "overlay_outline_opacity": 0.5,
         "folder_highlight_start": 0.42,
         "folder_highlight_end": 0.08,
     },
@@ -43,6 +51,11 @@ class IconStyle:
     folder_overlay_opacity: float
     file_overlay_opacity: float
     file_overlay_scale: float
+    overlay_scale: float
+    overlay_opacity: float
+    overlay_outline: str
+    overlay_outline_width: float
+    overlay_outline_opacity: float
     folder_highlight_start: float
     folder_highlight_end: float
 
@@ -78,6 +91,11 @@ def resolve_icon_style(
         folder_overlay_opacity=values["folder_overlay_opacity"],
         file_overlay_opacity=values["file_overlay_opacity"],
         file_overlay_scale=values["file_overlay_scale"],
+        overlay_scale=values["overlay_scale"],
+        overlay_opacity=values["overlay_opacity"],
+        overlay_outline=values["overlay_outline"],
+        overlay_outline_width=values["overlay_outline_width"],
+        overlay_outline_opacity=values["overlay_outline_opacity"],
         folder_highlight_start=values["folder_highlight_start"],
         folder_highlight_end=values["folder_highlight_end"],
     )
@@ -104,3 +122,7 @@ def label_color(label: str, palette: str = DEFAULT_PALETTE) -> str:
     except KeyError as error:
         raise ValueError(f"Unknown icon palette {palette!r}") from error
     return _label_color(label, colors)
+
+
+# Compatibility export; composition lives separately from appearance profiles.
+from svg_artwork import svg_overlay
