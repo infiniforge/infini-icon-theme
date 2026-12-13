@@ -13,6 +13,7 @@ from pathlib import Path
 from icon_style import DEFAULT_APPEARANCE, DEFAULT_PALETTE, display_label, resolve_icon_style, LABEL_RECT, LABEL_BASELINE
 from svg_artwork import svg_artwork, svg_overlay, artwork_document
 from artwork_catalog import ARTWORK_DIR, load_artwork_catalog, preferred_sources, normalized_alias
+from optimize_icons import optimize_icons
 
 
 HERE = Path(__file__).resolve().parent
@@ -182,11 +183,11 @@ def main() -> int:
     theme_dir = args.theme_dir
     output_dir = theme_dir / "svg"
     base_dir = args.base_dir
+    icons = {}
     if not args.directories_only and not args.from_inventory:
         metadata_path = theme_dir / "metadata.csv"
         with metadata_path.open(encoding="utf-8-sig", newline="") as source:
             metadata = list(csv.DictReader(source))
-        output_dir.mkdir(parents=True, exist_ok=True)
         for row in metadata:
             base_path = base_dir / Path(row["base_artwork"]).name
             base = base_path.read_text(encoding="utf-8")
@@ -198,7 +199,11 @@ def main() -> int:
                 if row["category"] == "directory_type":
                     marker = load_directory_marker(role, sources, style=style)
                 art = svg_for(row, base, row["display_label"], marker, style).encode("utf-8")
-            (output_dir / row["filename"]).write_bytes(art)
+            icons[row["filename"]] = art
+        optimize_icons(icons)
+        output_dir.mkdir(parents=True, exist_ok=True)
+        for filename, data in icons.items():
+            (output_dir / filename).write_bytes(data)
         from build_icon_theme import main as package_theme
         package_theme(["--no-layout", "--theme-source", str(theme_dir), "--base-source", str(base_dir), "--artwork-dir", str(args.artwork_dir),
                        "--theme-id", args.theme_id, "--theme-name", args.theme_name,
@@ -230,10 +235,6 @@ def main() -> int:
     if metadata_path.is_file():
         with metadata_path.open("r", encoding="utf-8-sig", newline="") as previous:
             previous_metadata = list(csv.DictReader(previous))
-            for old_row in ([] if args.directories_only else previous_metadata):
-                old_icon = output_dir / old_row.get("filename", "")
-                if old_icon.parent == output_dir and old_icon.suffix == ".svg":
-                    old_icon.unlink(missing_ok=True)
     bases: dict[str, str] = {}
     metadata: list[dict[str, str]] = []
     used_names: set[str] = set()
@@ -277,7 +278,7 @@ def main() -> int:
         used_names.add(stem)
         filename = f"{stem}.svg"
         art = bases[base_name] if row["identifier"] == "directory:directory" else svg_for(row, bases[base_name], label, marker or "", style=style)
-        (output_dir / filename).write_text(art, encoding="utf-8")
+        icons[filename] = art.encode("utf-8")
         metadata.append({
             "filename": filename,
             "base_artwork": f"bases/{base_name}.svg",
@@ -294,18 +295,26 @@ def main() -> int:
         })
     for base_path in ([] if args.directories_only else sorted(base_dir.glob("*.svg"))):
         filename = f"base-fallback-{base_path.stem}.svg"
-        (output_dir / filename).write_bytes(base_path.read_bytes())
+        icons[filename] = base_path.read_bytes()
         metadata.append(dict.fromkeys(metadata[0], "") | {
             "filename": filename, "base_artwork": f"bases/{base_path.name}",
             "category": "base_fallback", "identifier": f"base:{base_path.stem}",
             "display_label": f"{base_path.stem.title()} base fallback",
             "support_level": "base icon fallback", "module": "Infinifolder icon set",
         })
+    optimize_icons(icons)
     if args.directories_only:
         # Replace the generated roles in place; retain custom roles and all file/URI aliases.
         merged = {row["filename"]: row for row in previous_metadata}
         merged.update({row["filename"]: row for row in metadata})
         metadata = list(merged.values())
+    else:
+        for old_row in previous_metadata:
+            old_icon = output_dir / old_row.get("filename", "")
+            if old_icon.parent == output_dir and old_icon.suffix == ".svg":
+                old_icon.unlink(missing_ok=True)
+    for filename, data in icons.items():
+        (output_dir / filename).write_bytes(data)
     with metadata_path.open("w", encoding="utf-8-sig", newline="") as target:
         fields = list(metadata[0])
         writer = csv.DictWriter(target, fieldnames=fields)

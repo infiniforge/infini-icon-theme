@@ -29,7 +29,7 @@ This writes `exports/infinifolder-default.zip` and the matching importable
 directory `exports/infinifolder-default/`. The export contains the same payload
 as the ZIP; generated links never point into missing source files. To prepare the bundled Android
 assets and generated Kotlin sources, pass `--assets-dir` and `--kotlin-dir`;
-the InfiniScribe and InfiniFolder viewer builds do this automatically.
+libinfiniui consumers prepare these outputs automatically during their Android build.
 
 To regenerate the artwork from the checked-in bases and reviewed inventory:
 
@@ -47,7 +47,8 @@ these rows into file icons and emits scaled overlay SVGs under
 ui-android/build/generated/default-icon-theme/generated-overlays/. The
 icon/bases/cdrom.svg base is used for generic .bin, .cue, ISO and other
 optical-disc images; rows with a recognized system MIME add that system's
-artwork. All composed overlays occupy 75% of the icon canvas including the white outline. Artwork uses 85% alpha;
+artwork. File overlays occupy 75% of the icon canvas, folder/place overlays 60%,
+including the white outline. Artwork uses 85% alpha;
 white outlines independently use 50% alpha. File label plaques are drawn in front of the overlay. Empty or missing overlay images keep the selected base
 icon, with missing sources reported in the build output. Unambiguous extension
 aliases with an overlay point to the stamped artwork, removing the plain alias from
@@ -110,3 +111,5 @@ The generated bundle content revision is a runtime Kotlin getter. Do not make it
 `const`: incremental compilation can retain an old inlined hash in the theme
 loader and silently reuse extracted artwork from an earlier build. See the
 runtime revision verification notes in [the pipeline guide](icon/PIPELINE.md).
+
+[Documentation index](docs/README.md) · [Development guidance](AGENTS.md).

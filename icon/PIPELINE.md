@@ -68,8 +68,7 @@ This requires `rsvg-convert` and ImageMagick's `magick`. It measures rendered
 alpha bounds and updates only SVG viewBoxes; SVG paths remain vector artwork.
 Drafts are excluded by default. Use `--include-drafts` with the selected draft
 paths when preparing a review batch. Commit the resulting source SVGs. Ordinary theme/Android
-packaging uses those checked-in sources with Python 3 only and does not invoke
-these external maintenance tools.
+packaging uses those checked-in sources and requires Python 3.
 
 ## Compose and package
 
@@ -85,6 +84,11 @@ python3 scripts/build_icon_theme.py
 Plain `generate_icons.py` also uses reviewed metadata. Legacy inventory-driven
 regeneration is available explicitly with `--from-inventory` and requires its
 reviewed inventory schema; runtime capability lists are not theme assignments.
+
+When `svgo` is on PATH, regeneration and packaging run it with `--multipass`
+for every distinct output SVG. The shared configuration preserves viewBoxes,
+titles, and paint references. Both commands also run without SVGO. The Android
+build tracks the available SVGO version as a packaging input.
 
 Build outputs are grouped beside one another under the selected build root:
 `generated-bases/`, `generated-overlays/`, `generated-categories/`, `assets/`,

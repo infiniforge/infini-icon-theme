@@ -19,6 +19,7 @@ from icon_style import DEFAULT_APPEARANCE, DEFAULT_PALETTE, resolve_icon_style, 
 from svg_artwork import svg_overlay, artwork_document
 from generate_icons import load_directory_marker, svg_for
 from artwork_catalog import load_artwork_catalog, preferred_sources, normalized_alias
+from optimize_icons import optimize_icons
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "default theme"
@@ -150,15 +151,9 @@ def main(argv=None):
                           ROOT / "exports" / "generated-overlays")
     base_output_dir = overlay_output_dir.parent / "generated-bases"
     category_output_dir = overlay_output_dir.parent / "generated-categories"
-    for output in (base_output_dir, category_output_dir):
-        output.mkdir(parents=True, exist_ok=True)
-        for previous in output.glob("*.svg"):
-            previous.unlink()
-    for path in base_source.glob("*.svg"):
-        (base_output_dir / path.name).write_bytes(artwork_document(path.read_bytes(), path.name, style=style))
-    overlay_output_dir.mkdir(parents=True, exist_ok=True)
-    for previous in overlay_output_dir.glob("*.svg"):
-        previous.unlink()
+    bases = {path.name: artwork_document(path.read_bytes(), path.name, style=style)
+             for path in sorted(base_source.glob("*.svg"))}
+    overlays = {}
 
     def write_overlay_source(filename, fragment, include_directory_gradient=False):
         title = html.escape(Path(filename).stem, quote=True)
@@ -167,7 +162,7 @@ def main(argv=None):
         document = (f'<?xml version="1.0" encoding="UTF-8"?>\n'
                     f'<svg xmlns="{SVG_NS}" width="128" height="128" viewBox="0 0 128 128" '
                     f'role="img" aria-labelledby="title"><title id="title">{title}</title>{definitions}{fragment}</svg>\n')
-        (overlay_output_dir / filename).write_text(document, encoding="utf-8")
+        overlays[filename] = document.encode("utf-8")
     with (theme_source / "metadata.csv").open(encoding="utf-8-sig", newline="") as source:
         rows = list(csv.DictReader(source))
     extension_mimes = {}
@@ -452,6 +447,17 @@ def main(argv=None):
         else:
             alias(match_value.replace("/", "-"), file_name, replace=True)
 
+    optimize_icons(artwork, bases, overlays)
+    categories = {filename: data for filename, data in artwork.items()
+                  if filename.startswith(("generated-category-", "generated-folder-category-"))}
+    for output, icons in ((base_output_dir, bases), (overlay_output_dir, overlays),
+                          (category_output_dir, categories)):
+        output.mkdir(parents=True, exist_ok=True)
+        for previous in output.glob("*.svg"):
+            previous.unlink()
+        for filename, data in icons.items():
+            (output / filename).write_bytes(data)
+
     index = f"""[Icon Theme]
 Name={theme_name}
 Comment=File, directory and URI artwork supplied with InfiniFolder
@@ -487,9 +493,6 @@ MaxSize=1024
             symlink_entries.add(link_name)
     else:
         files.update({f"scalable/{name}.svg": artwork[filename] for name, filename in aliases.items()})
-    for filename, data in artwork.items():
-        if filename.startswith(("generated-category-", "generated-folder-category-")):
-            (category_output_dir / filename).write_bytes(data)
     revision = hashlib.sha256()
     for name, data in sorted(files.items()):
         revision.update(name.encode() + b"\0" + hashlib.sha256(data).digest())
